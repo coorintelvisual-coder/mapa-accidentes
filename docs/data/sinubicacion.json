@@ -68,11 +68,110 @@
    {
     "n": "Diario de Yucatán",
     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZC1zVTZGUF9rbXZUWlE5eUhFT3lOdUNBS1NPQWdXLVpETVljUzExNkY1c25mOHZGUTVaYUxBU09qRWVWQVRlSklGQU1naGs1cmpYejU1ejdLTTRfV2Yyb1M0b3lwV2Z3S3h2U0dWVjlzQ0paaUY5MFhpdXFBNzJDNDhhQjZzQUl0NTBaN1JCZFpWVGw5dDlXSGtaMkpobE1qOURVOVJTWUJHdU5RT244?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmpzNC02QjQ3c2hnR0xMa2p2Ml9RdWttQi1zX25wejRSd2FfeEVfRmtESGloNGNER3VFdUxRN0ducFhTdW5yYkRIZDFEZDdMTHVKOTB2VDQ2MHlNcGRmdkRfRGNTUWowUmx6S3FzLWRlWEh0c2xNSUEwNDFsbVFGNGpKVlhiZkVpYWhWX1JKb1Q?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
   "metodo": "reglas",
   "id": "2026-11-28_tizimin"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Choque entre auto y camión del KOOX provoca congestionamiento vial en Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/11/28/choque-auto-camion-ko-ox-provoca-congestionamiento-vial-campeche.html"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_campeche"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Vinculan a proceso a conductor por muerte de motociclista en la carretera Teya-Peto de Yucatán",
+  "p": "Carretera Teya-Peto de Yucatán",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/11/28/vinculan-proceso-conductor-muerte-motociclista-carretera-teya-peto-yucatan.html"
+   },
+   {
+    "n": "Quadratín Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSXpReU1GaGNYTXdCaXRfSUI4QzJ2TW90ZGNnRzY0blRNRk1mR1NFT0tUcVBhR3EtQzZBRWI5X1FaeUt6WllyTXJtWTdTVGkwQlB6ZXhldjF5emZ5bVk0WXNlNzJzVjcwV2RLcEtOSEkzaXlyVTBXZGlNMlkxVlJBZTktVFA3MEMyNGNvYlZ0bHZneFhNVlFsOU5tVlZnWjJmWEVTakx3bnBwTTl6WnZhc2Z3TWRFR2FIMFZONmlkTQ?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "clave_lugar": "teya peto yucatan",
+  "id": "2026-11-28_carretera-teya-peto-de-yucatan"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Pareja muere por intoxicación de dióxido de carbono en Umán, Yucatán",
+  "p": "Umán",
+  "estado": "Yucatán",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "El Universal",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQUM3WnlZWW1jS1dBSjJLMUhQTExna25MVFlNTm82VHhTcnN4Tms2V29KcU5mcUhpZDRiMm0wVUhPYWhWdUJZbUVZSU1yOEJqQWFEWF9kY0xQeHZocDlwajNIY1VYVGxYeWZYVlFZTng0VFVsZXhENE13dWdYSmFjMzhhTkJqQUUxTl8yRkdtWHgzY0ljaG45WjMwaWtOTG5nOEhIRTRpOU1DcC00NlpjNnkwdGRnN1dBVXliZDd4T040endSRWVZZDlmTndNWHlMRVFHY1VGcmU4RFRqNHVfNFpzYzBxNWPSAfsBQVVfeXFMUHNyN2FSNWw5Nk9MQkxReUtGOVY5cjRoeHktdWhPVExjbjR4aDgyNnBxa0lUcTZqNDNiaXJZX3p1OHZxYkFVNFE3SWtxMVhVZjRzS3M1bjRxQ0pqeXdRQUlqU1Q0TFZCbG02Q0pTQnppZDV5OHhkZFVJcWhOenlnMTVXTXBOTDZlSWc0M0t3cHAyOTVXck8ydVZocUpxS256ZDBIeXExRlZfTDFnTnhZWVhaTUk0QXctSDZpNUNRNzlSdmk3cy1uV1N6anhWQ1oyY0dhUWZkVzQ1U0RHcjFOYkhIWW9EVElpN0tSWGJkMks5cWhrdTluLTB0ZGc?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_uman"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Jorge Arturo C.P. enfrentará un proceso por el accidente que cobró la vida de un motociclista en Yucatán.",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Congresista",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkMtQ2pzYk9UYkR5NkQ4T0sybTZzQlpfcFdLYmNXR05qMXFnYlFGY2prVkUwcUpSa3BsaENjcTQ4TzNadU5QSGRRS2RlRzgyeWJtclBMQTNqWTFmSTRPODRJR1BySTBib2g2UVhvajV5MXBHYkNkNFRtVkthOFRTRkVneHpnc1I5a3BTeXVjVlg2YzZ2QUJaQnJpcm8?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_jorge-arturo-c-p-enfrentara-un-proceso-por-el-ac"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Última hora reportan incendio en conocida plaza al norte de mérida hoy, 28 de noviembre",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhRbEFsRU00XzdMa0dWd0xyRGhEWjJtOUVUWXpOQmNxNVFmdnpsQnpjanVFSEJTS3Naem11TlFQSjdXRU96WFN2dF94TjZ5dkNZb0YyTzRlUm8tU3hXSlZGNDJWM1RoOWFZMXJzdUNBaTY5SWJlUXhwbm9WRWhzelJURjNfdERyZVR5WEN6TmJXdl9faVMwNlNFOG9NZEYyV3VTdXEzRXpBN05pR1VPdHM0a2ZaZFpUc3JkS2trdTAtcEpG?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_merida"
  },
  {
   "d": "2026-11-28",
@@ -86,6 +185,10 @@
    {
     "n": "El Congresista",
     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1NpaEJqNi0tVHZ1MW8xaVlfMkNwM2dEclJpM2J0YzhXS3owbUpxOTJKN3VldEVrVkYzWGdYM0t6aUxpXzFIaklwLVRuYjhhUUVIR0RuMmxiS1diaVJkZ3gtSWFnb1ZKbHFJMDNYOF9wSWw4b3dhTXV5QmFWcDZtdTJLX19QeVk4ckU2aWxKR1Z1NExaTWRz?oc=5"
+   },
+   {
+    "n": "www.salrevista.com",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeV9walJRcGFMUU9hS0h3Nlppek1kNDd1dW04SE0tNDhlUUhJWXRpX194TWJnMnlNNVhkSm5MdnFTRnBKNVFwUGNTNWFiMnBzRFJHclpjeXhZLURlZ2xiZ3RyYUJkTEV3YWhGcl9QVTVLdnJpc1lXMWt0M2F1Z2Zqb1RNdw?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
@@ -127,6 +230,42 @@
   "creado": "2026-11-28T18:49:14Z",
   "metodo": "reglas",
   "id": "2026-11-28_playa-del-carmen"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Accidente vial en Chetumal deja una mujer lesionada",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWGRDcFZTZzVMRlB2c3dxM3M2V1ViQWJXdXg3WVJaS18tbzZUczFaMUxuZDZDWGhXRExrdWNhT1ZRZXBHX2dFS1ZFeGJOZ3Y0aFIzSkFUbThteWdsTkotT2dwelhCYjVDT0M0OFZvZDRuUThrUzdsNUxzRDYzQmNEZ3hiUTNZclE?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_chetumal"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Hombre recibe descarga eléctrica mientras pintaba una casa en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUZ4TnF2anBkSkRzeWduZXQ2d3ZLb2FpNDdiSnVPa01oN1J3RjVJNm5sWWQyYnBaZGdRSmFlajVnX3FYRTIwc0NodVNFQlo3SzVZSjkwaHFUX0cwTWxydWZfTDUzaVpQVHd1eHYyUXMxSnZVSFozVVRpWWZzVFdZbTd1UDNlY091VDU5Yjh4WVhFR1BwUW84M2xLcVRYaTdHUGRSMVBZR0JkR3dteC10V2JPMGPSAbQBQVVfeXFMUFVGeE5xdmpwZEpEc3lnbmV0Nnd2S29haTQ3Ykp1T2tNaDdSd0Y1STZubFlkMmJwWmRnUUphZWo1Z19xWEUyMHNDaHVTRUJaN0s1WUo5MGhxVF9HME1scnVmX0w1M2laUFR3dXh2MlFzMUp2VUhaM1VUaVlmc1RXWW03dVAzZWNPdVQ1OWI4eFlYRUdQcFFvODNsS3FUWGk3R1BkUjFQWUdCZEd3bXgtdFdiTzBj?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_chetumal-2"
  },
  {
   "d": "2026-11-27",
@@ -406,6 +545,10 @@
    {
     "n": "TV Azteca Yucatán",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT256SjFRekNfbm1rRmE5eHI5X2JLWUlUMHhQY25BVkJocURGVzBzWjl6VTZLaWc3eEU5ZmQta2RQbFYwNHZqellfeUJzaWFLdDMtN2JvVFAxUkhtaEprVGQ5VTVKUHF3VmRIaktBQ3pFM2lNY2VmcWt3UE5rQmhfMzhzT2t1c1hnX3BrdXFjamdKeUFkV2RFcGdMV0hxQW50QXBldTdsNHRLVEduWUFyMkFyUVVPQy05MlgyeE1henVXZw?oc=5"
+   },
+   {
+    "n": "El Congresista",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdldWa0NVS2ZIYzItTnhmQjd4eTFYSlhQSUZWaktseUZ2NS0weDZCNm5RN3BURTFxUThQWHYwb2M0Zk1vVW9QVzFvSjcyWWlpNndIWjJ6SFdkbDlHUzhvQ3pqeXFRaHZ6ajJ6U3lNTEJqRFpUbDlsRTllRW03THJzdVk3SlNfbnVvRkZR?oc=5"
    }
   ],
   "creado": "2026-11-28T10:11:15Z",

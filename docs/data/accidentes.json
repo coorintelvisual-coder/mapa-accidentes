@@ -2,6 +2,32 @@
  {
   "d": "2026-11-28",
   "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Accidente en Colonia de Ciudad del Carmen Deja Cuantiosos Daños Materiales; una Mujer Detenida",
+  "p": "Colonia, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO 22",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcllwV2QzY3RXYjBtUHJ3Tk9vTm16amxYa2lyeFowWTJ3QVB5aHlPZFFvZXRaNjkwaE1MQ2FnaU9VVlRFbnkzcTZQS2UwdlpYS0xCUmlkVkczSG9feGlQUHV1SmFCam1LTlRkTjRlX1c2cUt6LVZ1YkYxakI3Rjl0OFlQQUl5bFZXSU02dnhJYXRHaUxGSlpxQjg4eDQwUlRiZEZsa3ZBZmdOMEpwMWxMSE9iYVJJejNaV3VadQ?oc=5"
+   },
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUdGRkdpUHc5QTdnZ3Rzb2E2ZEpLU0hBbXhxdWl5ZmR5bm03cGFEXzM0aG1zY0p0WGJlWGozaTdEem9JbE53SDJnbEpTV0pYZFd4dndfZkczbUdUd3VKZ3VxUVJHZk9kT1hxaDZRLTRpWUw0WWJRV1gxNXhLSG1XLThWano2VEJfbHE1eHVLUXJFUGJBX3NkTUd0VExtYlFOZHpaeVk1TlhWbV9nWFJUVER3?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T00:27:16Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_colonia-ciudad-del-carmen",
+  "lat": 18.641022,
+  "lon": -91.828354,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
   "ts": "2026-11-28T12:00:00-05:00",
   "t": "Conductor en presunto estado de ebriedad choca contra un taxi en la avenida Maxuxac de Chetumal",
   "p": "Avenida Maxuxac, Chetumal",
@@ -34,6 +60,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/quintana-roo/sucesos/2026/11/28/automovil-se-incendia-chocar-remolque-estacionado-chetumal.html"
+   },
+   {
+    "n": "Diario CAMBIO 22",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjhWeW9KcG5qYi1CVlYxTkNKRUZvWGp5d19xUUdldVZiNi1DWndmd1c2bl83UUlOZmRwZEFNWWxoRV81VzduWE9DUENkWFBhYUxwakEwUV9FVmpqczVFcEVUWi1VUjV3QUxrOFBocnBrUU5FWlg5Z1FURFBza1hkN28tWUxLSEw2bWlWWFFvOG9WaWVYNlpyZA?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
