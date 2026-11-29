@@ -1,5 +1,159 @@
 [
  {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-06:00",
+  "t": "Camioneta se estrella contra una vivienda en Escárcega; reportan tres personas gravemente lesionadas",
+  "p": "Glorieta del Monumento a los Niños Héroes, Escárcega",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/11/29/camioneta-se-estrella-vivienda-escarcega-reportan-tres-personas-gravemente-lesionadas.html"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "clave_lugar": "glorieta monumento a ninos heroes",
+  "id": "2026-11-29_glorieta-del-monumento-a-los-ninos-heroes-escarc"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-06:00",
+  "t": "Motociclista resulta lesionado tras chocar contra camioneta estacionada en Hecelchakán",
+  "p": "Hecelchakán",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/11/29/motociclista-resulta-lesionado-chocar-camioneta-estacionada-hecelchakan-2.html"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_hecelchakan"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-06:00",
+  "t": "Muere una persona cada 26 horas en accidentes de tránsito en Yucatán",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1FBdlg5QUU5MjA5YTBVcHhSTDBBYW1xdUFueTVZSkIxclRPSi1SUWJhaGU5QjVmdUpDQzc5WDd2V2ZZM3pGQWlOVHlWb2VWQTBzSmloc2tuLXhielBldDV0ZFlUOGxscjhCVk1YbmJBeXQzQXdGeW5JN1hMOWxiQk16R1VKWkMyNllWdUdYRmFZbGFuLWE0NTZ6UVV0Z9IBowFBVV95cUxQM2RaNlp1VmhqUTZYTXQ2YktGLXUzU01YdXZVTUdDQnVaT3BxQ0s0OFpTX0k5ZzRvRmlQWVFhXzY0RzBnU3Ywa3NtMS05TktuTHc1Q2xlSi1ud3Z1dmU2bVh6YV9KajJmXzBZQTd6SzI0ZGt2QkFmWFgwdVlkZWwyVW1DdUdsYzByLWNubzVNejNnU1YxODlIS1c1MFo3R09XdzM4?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_muere-una-persona-cada-26-horas-en-accidentes-de"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Accidente en la carretera federal 307 dejó una mujer lesionada en Playa del Carmen",
+  "p": "Carretera federal 307, Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/11/29/accidente-carretera-federal-dejo-mujer-lesionada-playa-carmen.html"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0dkNDI1V1ZiSjlHZzVVTFFZUEhRVWpvUDI1dXNzM3hoZGkydFFod09xX2dNNWxwQXF5eThmVnQ4WFFXM2Fhak04X1lTZjVUalJSa0hKbG04ZmRxUmU2cmxFRkNhQmhnYXFBVm1vdG5FYmFTYXl6ZEkyMDhBcUtTS1VxVHhJX2l3OW5NcG1WUFIzUU5vbEd2VUtKTERtNFJCMzlBY2MxMjBhamdDdE1iX1hFeEJ4aFEtMEpyakFYRQ?oc=5"
+   },
+   {
+    "n": "El Congresista",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVhwNmVqTlBteTNLTkdLOFRhdkM0cFBHUTU3UXRJYW05Q3oxb1RhNldpTzlQc0ZXT1hBamIwcjdsZHozYXNnWjBqMW03U0JrZk96VVhUcEZIVTE0V0QyMm1sdWMtQ0NmRjhqcXNZLVRkdGRYYzY0N0gtalctVWJwZHdncFltbFFYTE11ajF2c1daVW8?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal 307",
+  "id": "2026-11-29_carretera-federal-307-playa-del-carmen"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Conductor embiste mototaxi y escapa en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00Ml9BYTV4ekJKV0hHcy1uc3AwZW56SjdLQnJBZEZqZGV6MTdKT051ZFhnaUZSM2FISmtRRC1zN25CS2JRemFSOTNNV05GbFI5ZDdMRzNQRG5vSEc2Y29pbTQwYWNaQmlrZXFXNWt4dG9RdnpScHRScFVsQmLSAYQBQVVfeXFMUGU5Wmktb0hKZzd6SWVSZGl2eGloLVZVUGszVWVpRVpYQTA1VFVfdmozaG8wZVZDeUlJa1pPdUpGZWJpZHJDcVhOM3JWWHBlWmthS3dqLTdEbWlacUp3RUx4QUxtRmx2eVU4aC00R2FGZXczSW9TSE1jLTZhZXlwMUViRjly?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_cancun"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Atropella motociclista a adulto mayor en cruce de chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Inspector Nocturno",
+    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pd181UEl4S1YyTjlTamFJS2Qwd1dfN1RZaWVkM2tLOEd6RFBVckROOXJvMFNlYTVlejZ5U2JwZ1hrZi1DWGVZZFMwak9oOTdNY0pvXw?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_chetumal"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Automovilista embiste a pareja de motociclistas en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVFVFeGcxUi1yems4Zk9EbFdxZi1PM09NNmJRR1hGRC1idnZTSTU4XzRiOWt5ZjJjV1Z1RDhQVUZGSzZwMlU3bklqV0tidGx5TUdkUmE2X1FsVllqeU1qZjRWZEFWYWJXcnpMMFh4aW8tN1VFOG5ScVBLYTZWZXgyODRfQjhNYm9IVW1BcnBfTdIBlwFBVV95cUxQTDNJcE44aURHVFRxSGZwWWl4RWtGR1lIX29zX3RWSDNlRnBnS1d6YUhhWk1NWlNhVTJVWG9WSDhXY2h2UHNYOWVITUlsWkNJUlJYSTBjRTI0Qjhtd2tYalhGcExVcVNDVmdEYWJXVWl2ZWZiZndSN3YzS19GWGhSM2xTVFFyNFpaeWZzVmQzMmMwLU5LaG5Z?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_chetumal-2"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Auto choca contra remolque y termina incendiado en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGJsemJfRkVCellOOXRJX2JNTVdWQjFKV2dUQkI2MWJUOS1rSmF3eGo0aXh2cExuRGtPNjdBaDFmYmNFY2c4d004eWlFU0p1UVFSTVFQX0hLbEpYcXQ1RUpPRGpYMzdJZV9sckhKQXhsMG9lQVY0R3BQMUw1U3o0cmEzWHBGaHVIN3ZDTDQ4NNIBlwFBVV95cUxQUldXa3lNdUhMcmt1U1lnY2ljN25PNWEwZV84OVJIYm00ZHRNeEp0Q3FNUUROQ28xcDNtYTF0am9Lck9ENk5sZWF0QXV3Wk8wV2FuY1ZWQVE1cTRfZlZENzVpYWotR0czOUtpdFBsbHJycGlxT05LckcxYmVDc1J6blpjMmtjaXptbm5ySk1jMlVod2Flby1v?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T17:39:45Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_chetumal-3"
+ },
+ {
   "d": "2026-11-28",
   "h": "",
   "ts": "2026-11-28T12:00:00-06:00",
@@ -72,6 +226,10 @@
    {
     "n": "TV Azteca Yucatán",
     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmpzNC02QjQ3c2hnR0xMa2p2Ml9RdWttQi1zX25wejRSd2FfeEVfRmtESGloNGNER3VFdUxRN0ducFhTdW5yYkRIZDFEZDdMTHVKOTB2VDQ2MHlNcGRmdkRfRGNTUWowUmx6S3FzLWRlWEh0c2xNSUEwNDFsbVFGNGpKVlhiZkVpYWhWX1JKb1Q?oc=5"
+   },
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UZDBfcHVncGVmUzR3elU2U0lZVlE2RE1BYTRMN29RSlE4RHJ3c0pBNldsMk1RSjhYYnc4V2ZxYktmdWtnX2V1SzJsNV9JVHNtVjhCZFg3TGlNVXZFYmJVblhJVktJUlFy?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
@@ -131,6 +289,10 @@
    {
     "n": "El Universal",
     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQUM3WnlZWW1jS1dBSjJLMUhQTExna25MVFlNTm82VHhTcnN4Tms2V29KcU5mcUhpZDRiMm0wVUhPYWhWdUJZbUVZSU1yOEJqQWFEWF9kY0xQeHZocDlwajNIY1VYVGxYeWZYVlFZTng0VFVsZXhENE13dWdYSmFjMzhhTkJqQUUxTl8yRkdtWHgzY0ljaG45WjMwaWtOTG5nOEhIRTRpOU1DcC00NlpjNnkwdGRnN1dBVXliZDd4T040endSRWVZZDlmTndNWHlMRVFHY1VGcmU4RFRqNHVfNFpzYzBxNWPSAfsBQVVfeXFMUHNyN2FSNWw5Nk9MQkxReUtGOVY5cjRoeHktdWhPVExjbjR4aDgyNnBxa0lUcTZqNDNiaXJZX3p1OHZxYkFVNFE3SWtxMVhVZjRzS3M1bjRxQ0pqeXdRQUlqU1Q0TFZCbG02Q0pTQnppZDV5OHhkZFVJcWhOenlnMTVXTXBOTDZlSWc0M0t3cHAyOTVXck8ydVZocUpxS256ZDBIeXExRlZfTDFnTnhZWVhaTUk0QXctSDZpNUNRNzlSdmk3cy1uV1N6anhWQ1oyY0dhUWZkVzQ1U0RHcjFOYkhIWW9EVElpN0tSWGJkMks5cWhrdTluLTB0ZGc?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/11/29/confirman-muerte-dos-jovenes-intoxicacion-monoxido-carbono-uman-yucatan-2.html"
    }
   ],
   "creado": "2026-11-29T00:27:16Z",
@@ -233,6 +395,10 @@
    {
     "n": "Gobierno del Estado de Quintana Roo",
     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON2I2TkVSRUN4eV9iWEJpWWVPeE0wTFk5TEV3b3M2TkMzLUtRNWtUUGlxYUJ1cjdtUGUwUzBNOVhqT0syU3hvaDhuRGdnTnpPWFFySzFudjFNX19EcHlrWjNaN2lGSFI2c3RDNWRxVHV2ejZ2encwV3QwWGRMS3ZpaUJ2M1R6Qko0cnlQWDIwQmptOGplQ281elRPdjdTSU83dGhwcFJvTEFjVExUYmF1em5IZXZoZGFnTktYTlRoVk8xN2duYjlqQXNLcFc2bUJKUEc3WEJqakozNHplNVJqdFlR?oc=5"
+   },
+   {
+    "n": "Diario CAMBIO 22",
+    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaDZLUHZPQno5YVJ1UnFRWTB5RzZZTFU0ekVxMXU3R0x6U000NXF2eDJack1OVzFFeVVmczZ2dlRtdkJtZU5JenZ0WlFobTRiYk9OSHRWNU0xZ1QtMXA0RXd3a1JkMVdISUxqMU1GdkNsdHBSM3BmT1JudTFpamRYSjExWWItUGZQOFozYjdTSGJpekV1SW5VckN0M1FWdHc5OThxU2lGTlNQNk9xVUtWUEZ2TXlMc2JtYUM2cnk0NnV5WDlUUUtuM0cxaXJNczdmRkNNck9WejFCcFF1OGRGdmxDelc?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
@@ -16327,136 +16493,5 @@
   "creado": "2026-10-26T10:58:04Z",
   "metodo": "reglas",
   "id": "2026-10-25_tragedia-reportan-fatidico-accidente-en-yucatan"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Motociclista resulta gravemente lesionado tras chocar contra un automóvil en Playa del Carmen",
-  "p": "Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/10/25/motociclista-resulta-gravemente-lesionado-chocar-automovil-playa-carmen.html"
-   }
-  ],
-  "creado": "2026-10-25T18:54:26Z",
-  "metodo": "reglas",
-  "id": "2026-10-25_playa-del-carmen"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Incendio destruye restaurante en Cancún; presunta extorsión en investigación",
-  "p": "Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Columna Digital",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVOeFJSZ2VjeW9RSG8yOHpLWEhEcXU1NzAtaE9KV09sWmxpakRsVG04bUx1cktBSVhCb3VWWWxDa0FGWW94cUxJbU53UjVuTjFIR1VaM0RmY3ZIMTlpd3NqMWdsbzJvSWV2OHdFV0lMaFBSUWtXRmVUS2FMOExhTGdUU2FqTnFwMHp3Y0NBellrV2R4TURZaG1ScWh3Zw?oc=5"
-   }
-  ],
-  "creado": "2026-10-25T21:39:21Z",
-  "metodo": "reglas",
-  "id": "2026-10-25_cancun"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Bacalar suma 74 accidentes viales en diez meses",
-  "p": "Bacalar",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Periódico Sol Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uXzh3QThkaVBLaHFFMlFQdzlpd1Y2TGpJNVRheWNVNXhwNmlEcE03SGFtVmNLR1JSVjIxSjByaWxLRnM1WUx4d2J6Vm9UaGFxUkxfS2xxU2VRUVdDOVFzdENrX0Y4RUtUS3BTWFVOcF9kZk9LX2tEUEF1RkxPRnPSAYcBQVVfeXFMT0pZZVVKMnR2dHNVYzNreU42MEJvaHR1OWNKS0UtTHBESEsxeklPOU9zTUI4a1VIdGdTVFNzanZMZUg1MjVxVzlVeDBpZGQ2NmVtaFpzVmRaVE01SDFIUXFLa093eHMtOXg1cVBoWTFWR0JFbkVfWmt4YXJudDI5NTc1Rk1Ja1JR?oc=5"
-   }
-  ],
-  "creado": "2026-10-25T21:39:21Z",
-  "metodo": "reglas",
-  "id": "2026-10-25_bacalar"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Derrapa motociclista tras intentar esquivar a otra moto en Chetumal",
-  "p": "Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2R4N0FaZ0tsU01XS0RFdzVOeWh3NGk0aHZYeUhRVXlzLTRzT2FxRDR0c2xnaUs3dmNCNHF2cnBucExyU3B0LWlORDBJcHBnQWdPeTFEU3JhLTR1MENDbDhBUXlCVzNBQ2xBSmZ2LW5vSjZtMnBqUDB0WWdtaFNWNjhFN0l6Z2FEekZpOHRDdE9Jd0xaWHhsYmJiLU0?oc=5"
-   }
-  ],
-  "creado": "2026-10-26T00:06:58Z",
-  "metodo": "reglas",
-  "id": "2026-10-25_chetumal"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Atropellan a peatón en zona de invasión en Playa del Carmen; el motociclista responsable logró escapar",
-  "p": "Colonia irregular “Las Torres” de la CFE, Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/10/25/atropellan-peaton-zona-invasion-playa-carmen-motociclista-responsable-logro-escapar.html"
-   },
-   {
-    "n": "Noticaribe",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ29INFJjWFo2VlVPa2VnWnhLVnIySjVrTVhxTlJsc00tXzNsREZzNHZLZ01FY05WcnRoZmRQYk5mTEc5U3l0bnZ5U05vWEhiMjdWTFJKVURZdlc0REtlbU9rWkV2cXBBNTJ2ckthdUQtVTRmMXpZV3JXTklLMzRRTXZVOEtDY0hkYWxDX2dheGY5MFFfY2xlcXpOZzdtMTlyN01pM3F6WmRTLXlZTTMxSFBlQ1NieUtHMjNZMi1vNHNIU1FXT0E?oc=5"
-   }
-  ],
-  "creado": "2026-10-26T04:38:07Z",
-  "metodo": "reglas",
-  "clave_lugar": "irregular torres cfe",
-  "id": "2026-10-25_colonia-irregular-las-torres-de-la-cfe-playa-del"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Motociclista atropella a un hombre y huye en Las Torres de la CFE, en Playa del Carmen",
-  "p": "Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelBlNldxM1FpZW04cTR3aThuc0dHMThyYVJuTW9EQWZJZHJ0blI2ckZ3Nld1V1lYWkFKY016Wkp4bS1aT3ZuYXhxWjBzbFhlWHVHNFBkNnIxWnNaUXo2S2hYbHNKU3NObThBclV1NFdmZ0FSaVdFMWhDYnZmNlV2ak5neTcyZXJ1clYwZjdLWE1RTFRybEpidzdyZ0NCMzJVa2lEX3FDUGNNZkQ3RUFoMnQ4d0FVM3EyT3B1T09IQ3J2UQ?oc=5"
-   }
-  ],
-  "creado": "2026-10-26T10:58:04Z",
-  "metodo": "reglas",
-  "id": "2026-10-25_playa-del-carmen-2"
- },
- {
-  "d": "2026-10-25",
-  "h": "",
-  "ts": "2026-10-25T12:00:00-05:00",
-  "t": "Colapsa fachada de edificio en la Quinta Avenida y desata alarma en Playa del Carmen",
-  "p": "Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Periódico Sol Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUk9YY0RJQzhweWF3dVQwX3dfVUticUx2a3BmUTdMMmZzTUI3Sm1rRXNsZFR6TTVFWjFIWGktSUNzZGtIUTU5MS1VdHlDRnNYbnVBN1NZVmF6NXRkWXg4alk3Z09lVU9FZHMzc2JHOU1xWjB2ejNjclhSMFJXbS1CdkhGNm0wcWx0djV4M25JVnBZZ1k1aXJoQTlCYjdKUkpYTUdzTjFiWmpsUlRCWG83TNIBuAFBVV95cUxOU0NjZ0FSbF9oalQ1TXozaXJ1RzJqLUVNSmxIT3llQUY1TzBITmNfaUE0N21kdXlBRnQtRkY3ZTBuUC1MSWNoWXg2TF8wUVhCNFhWa1lZN2NURDRSdVNPRGlSTUFjRGc0cDJHeENTTWVEbndpc3BPZWFyLS1XYnhWQjZKWV8wWTBwZzA5RGFJWGc4RTFRLUM1NlhXbzJJYXZ4MjBsQWdtWTBfUDZFTGZLS0VTbE9vSVJs?oc=5"
-   }
-  ],
-  "creado": "2026-10-26T10:58:04Z",
-  "metodo": "reglas",
-  "id": "2026-10-25_playa-del-carmen-3"
  }
 ]
