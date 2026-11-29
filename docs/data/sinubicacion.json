@@ -176,6 +176,24 @@
  {
   "d": "2026-11-28",
   "h": "",
+  "ts": "2026-11-28T12:00:00-06:00",
+  "t": "Automóvil Choca contra un Inmueble y un Poste de Luz en el Centro de Mérida, Yucatán",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "N+",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeF9EbExHeDlHc05wSmFWX2w0VmNvamdRSmJ6RlRYQU5aRlBFYWdFcE0zNmtvZ3BhZy1CeE5icFRudEx6amtnS2pGamxXTjMxSmZVb1l1eHMtMnJ2eTBhVlRaTTFnVGtEeHNqb0F3MEN5bUFNeS1Kb1J4Y01YM21mYlBaZnQxU3dLYW1FeGptay1WTEkwUW5NU3ZsZDJGaEdrRjB2X25LeGZtdnUxaEFaSDUxeEJDY2thWTV0NU4xcV9ROW1CNmIzblVRT0ZlUkhpUmJxa0hjQ01DTWN3d0FBLUxUMU1ndw?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_merida-2"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
   "ts": "2026-11-28T12:00:00-05:00",
   "t": "Quintana Roo registró 41% menos incendios forestales en 2026, de 29 a 17, y redujo en 77% la superficie afecta",
   "p": "",
@@ -189,6 +207,14 @@
    {
     "n": "www.salrevista.com",
     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeV9walJRcGFMUU9hS0h3Nlppek1kNDd1dW04SE0tNDhlUUhJWXRpX194TWJnMnlNNVhkSm5MdnFTRnBKNVFwUGNTNWFiMnBzRFJHclpjeXhZLURlZ2xiZ3RyYUJkTEV3YWhGcl9QVTVLdnJpc1lXMWt0M2F1Z2Zqb1RNdw?oc=5"
+   },
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWpsVDMwZDIzRkdTck1WUjZaZXhIRllBOUFoOEtUT19SVThfbHBtUnBZdzdiSkdDQlB6VnFBeU5UME5ZMFhqMzY4R2lZNm1zN2w5MEwtaWlBT1VfT2lGS216YU1fVTduTFpnQTRscE5mVEFJYTV3U1NwMWJ5VXJ4YVdxaXdER2xxQnBDaGxsMGlIaWh5TXc?oc=5"
+   },
+   {
+    "n": "cancunmio",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3VYOG1ZdlNlSFBZcFR0NUlSX3FiN0txTkJHX180ZmVPMWFXWXFaeWpjQXMwclk3Y3RXU3Ywa0tqODluS2FTRlJmVm5VazIycGpJb1A3cFVNakJ2SGVHa0tTY0FVMGJOS3llWlBNRTk4YVJPb2VfSXlPZkZUYWVrZnI5dHdfNVZ6UFRmbVZVSlc0UG9CVmpGR0pwaHd3OUVTbFlTZWVqSm04THBpZEtjdnhidjFFWThZSVZR0gG7AUFVX3lxTFBTdVg4bVl2U2VIUFlwVHQ1SVJfcWI3S3FOQkdfXzRmZU8xYVdZcVp5amNBczByWTdjdFdTdjBrS2o4OW5LYVNGUmZWblVrMjJwaklvUDdwVU1qQnZIZUdrS1NjQVUwYk5LeWVaUE1FOThhUk9vZV9JeU9mRlRhZWtmcjl0d181VnpQVGZtVlVKVzRQb0JWakZHSnBod3c5RVNsWVNlZWpKbThMcGlkS2N2eGJ2MUVZOFlJVlE?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
@@ -261,11 +287,87 @@
    {
     "n": "sipse.com",
     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUZ4TnF2anBkSkRzeWduZXQ2d3ZLb2FpNDdiSnVPa01oN1J3RjVJNm5sWWQyYnBaZGdRSmFlajVnX3FYRTIwc0NodVNFQlo3SzVZSjkwaHFUX0cwTWxydWZfTDUzaVpQVHd1eHYyUXMxSnZVSFozVVRpWWZzVFdZbTd1UDNlY091VDU5Yjh4WVhFR1BwUW84M2xLcVRYaTdHUGRSMVBZR0JkR3dteC10V2JPMGPSAbQBQVVfeXFMUFVGeE5xdmpwZEpEc3lnbmV0Nnd2S29haTQ3Ykp1T2tNaDdSd0Y1STZubFlkMmJwWmRnUUphZWo1Z19xWEUyMHNDaHVTRUJaN0s1WUo5MGhxVF9HME1scnVmX0w1M2laUFR3dXh2MlFzMUp2VUhaM1VUaVlmc1RXWW03dVAzZWNPdVQ1OWI4eFlYRUdQcFFvODNsS3FUWGk3R1BkUjFQWUdCZEd3bXgtdFdiTzBj?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckFsRFZERTUyU1FrNHFyUzZLTVJvMlVZQXl3NWt0ODhxdFpZQVpEVm9ZR1c3TE1tR3Z3bDl3cFZWWk5mWElQb0hkSWQ1ZkxwV0tWeURkSWc5bE0xMVJTN2FqLUF1M3pGeUtZaHE5djNjRmVNSHJMWnFLNDU2SHp5ZUg4MS1zak8tUnp1NFlvMFg5RWc?oc=5"
    }
   ],
   "creado": "2026-11-29T00:27:16Z",
   "metodo": "reglas",
   "id": "2026-11-28_chetumal-2"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Conductor vuelca y termina derribando un árbol en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHJINzl4T3UyWEQzNDJfTlpDUzloeVRYY0ZaQVdfSUM1MjNNYXpFVVRjd0tlemc3RFZTUnR0OEFGRnpaUEo4NmJFXzd4LXFBQU9SLTZaM1BOY0pZR01XN0d0Ti14U1JIVVAxdHMtOV9aM3QtVXA4elhQaWRCX05rdEFGb3NWdkRCWDdYMlM4QzV5bkU?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_cancun"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Muere pintor tras sufrir descarga eléctrica y caer de un segundo piso en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYTA1TkIyT0xuNTgwZldYOFhoSWNqSnBQTDNqbzQ0TWNQRm5MUlp0Z2QzeDlTc0IyU193WnFLOU9qVTcwb1pKU2ctLW9oNDZEbEFiVUFFTjd0SF9HV3dsRUpzbk54emxPRU9aaHNoVk1DWWk0VEV2NlM4UmZYamU3T0xveG04ZTdiMHhsSW5Bd0VsdnJmb0hEUUVZQ0ptWEtYOW0tWTQxRHdfdDhvNXh4QkRRTEdLb1M1OHBTOFlHV0FvYkkyQ3JMMmNjd9IBywFBVV95cUxPYTA1TkIyT0xuNTgwZldYOFhoSWNqSnBQTDNqbzQ0TWNQRm5MUlp0Z2QzeDlTc0IyU193WnFLOU9qVTcwb1pKU2ctLW9oNDZEbEFiVUFFTjd0SF9HV3dsRUpzbk54emxPRU9aaHNoVk1DWWk0VEV2NlM4UmZYamU3T0xveG04ZTdiMHhsSW5Bd0VsdnJmb0hEUUVZQ0ptWEtYOW0tWTQxRHdfdDhvNXh4QkRRTEdLb1M1OHBTOFlHV0FvYkkyQ3JMMmNjdw?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_chetumal-3"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Motociclista arrolla a peatón en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01ZE5tN2l0dUh0TmVnSmhJaG1YbHZJTk1WTGhDY2tYNHhjRV82YXFhZG9GM0JSdXJRYUlXY2NHVHhYUnBGVzhad1N0QVU5T1hDRDlDUENwbmd2SEFzLVZ4WThNM0ppUE94anVwbTV6cmtoSUIz0gF8QVVfeXFMUGdBRkxUSjNXU210M0NkWnQ0a0tSUkdCQy1QVEdWMnBMUkprTFd3QnN3X1lJLU10ZTJQYkN2UG5LYk1hVDZibkVUenpvaXo5RGxGa0V2cm9ZaEcyakg5Z0NiWEg4a0hhWFF2dGgxbjAtSnZMZzNmVVdhQzdXTg?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_cancun-2"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Persona lesionada en Valle Verde, Cancún: movilizan a policías y paramédicos tras reporte al 911",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWoxNlB0cnlYVFd5VXUtRFVORnFFNW5pMGtwV3lCUDFod0RlUEhGV3BvTzV2MHZIMHljOW5nQ1VaY1h2bEZJV3E5TEY1QlR2clQ0cVdQVHFidXN5ZUFJX3lBMFFLenFScEVSd1ViRzVCRlBKYUR5cElhWksta2Q5MWRLR1RMSnBuQXk0eVVRT21mbWxYcGFJdWJoT2lRdThTbjZzcVQtZTFMcHhzdXg5Q1R2bnplb3ROVm1vU3JFdE9qMWo4VE9SY3N4VXFjQ0dn0gHWAUFVX3lxTFBVbFVIS0FYTGFLampvWUpKRWlCZnhhVk81MTJ1bUU5TUVNQWNaQ1gzQnp4NzRkM1lrTlRCOW8wNWNiUHpKODJYcmpMVk5nNW5sNzlyVjMwNDBVUkR4YWRNSE9ha0Z6bFVZckthcnQ5bXJySE5hMmhCajhUaFRMZlIxS2c1Qk9oQVp4WmlUSlJlcmg3Q1JlbWh4NDhTMU5EM3AzenlpYjVDTUw4SHlQVnNEeDRYQzU4YmRHUzB2ZG91ZFdoWEFhU0hDb3FnY3BsRzlTdWxiVmc?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "id": "2026-11-28_cancun-3"
  },
  {
   "d": "2026-11-27",

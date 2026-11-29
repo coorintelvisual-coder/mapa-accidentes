@@ -64,6 +64,10 @@
    {
     "n": "Diario CAMBIO 22",
     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjhWeW9KcG5qYi1CVlYxTkNKRUZvWGp5d19xUUdldVZiNi1DWndmd1c2bl83UUlOZmRwZEFNWWxoRV81VzduWE9DUENkWFBhYUxwakEwUV9FVmpqczVFcEVUWi1VUjV3QUxrOFBocnBrUU5FWlg5Z1FURFBza1hkN28tWUxLSEw2bWlWWFFvOG9WaWVYNlpyZA?oc=5"
+   },
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUJQa3ZzczhkVzZiVm80M1dsWTdld3NtMFVDS3lfSUtxOHNTWE9iLWdPWERkTC1xU3A1VC02UnZGd0NrMGNHcUNyaXBtOEp4bVRLOXVLSGRjWEIydmwtYWt1RDR4OTVCMzlWY1o4UzRtbWNOZDBmU0xuRmFkS2I1Zk0xZ0haOTJNSjhqcmtmS05yODQ2NFJpbm9fOV90VV9sX3BtRXhhVUFVS1BremtkZDFFMzNKMmtmMWc?oc=5"
    }
   ],
   "creado": "2026-11-28T18:49:14Z",
@@ -73,6 +77,56 @@
   "lat": 18.50428,
   "lon": -88.297645,
   "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Se registra aparatoso accidente en la avenida Puerto Juárez, en Cancún",
+  "p": "Avenida Puerto Juárez, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLU5RZ2daLWhFekVjR2EzbEQxVFJ3ZGV6VEhBaHlweTl1aWZQbWtVVE44OThlMTlKcXBuZHJndFBjc2FFY1d4TWlRQ0F1ZjRlUGViRTRxdGFuamJDNmpkYi1BQnVJZTlUdHJIZWVrTlJYTXBlbXNPX2xQcnpBLXYydVZBUVI4amNpVkluZjBwS2tmX2tNWENLbU5vVGRNS3lRWVUxMHNvaXZhYk9sUHYxZk5ucDlFV2k5bmJIVkI3VUQ1d9IBwgFBVV95cUxOLU5RZ2daLWhFekVjR2EzbEQxVFJ3ZGV6VEhBaHlweTl1aWZQbWtVVE44OThlMTlKcXBuZHJndFBjc2FFY1d4TWlRQ0F1ZjRlUGViRTRxdGFuamJDNmpkYi1BQnVJZTlUdHJIZWVrTlJYTXBlbXNPX2xQcnpBLXYydVZBUVI4amNpVkluZjBwS2tmX2tNWENLbU5vVGRNS3lRWVUxMHNvaXZhYk9sUHYxZk5ucDlFV2k5bmJIVkI3VUQ1dw?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "clave_lugar": "puerto juarez",
+  "id": "2026-11-28_avenida-puerto-juarez-cancun",
+  "lat": 21.176816,
+  "lon": -86.842766,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-11-28",
+  "h": "",
+  "ts": "2026-11-28T12:00:00-05:00",
+  "t": "Choque entre motocicleta y bicicleta deja dos lesionados en la Región 227 de Cancún",
+  "p": "Región 227, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUWlUdmttTnFabnB1b2Y5NGRibTBxM2hKNmhFanFnbktNRlJ5YXJqdTBpMDVjeXFrYll5TVhKWFhPTXVyUm5TelZScU5keVp4d0hxbGpKbXJpdnhjenlwejI5anNRV2RwbG9QYkpQOWtRb0VrVUpMdGhHSEU5RnVDdzZKNnpDQzY4cTRsZ1VHejhrOFFqZV96aHJoQndHVlZvY0FwWVRLNzdsc1dHTGtQdy1NaWRlM0NLaG5hZjZ4YzlvaTFL0gHEAUFVX3lxTFBRaVR2a21OcVpucHVvZjk0ZGJtMHEzaEo2aEVqcWduS01GUnlhcmp1MGkwNWN5cWtiWXlNWEpYWE9NdXJSblN6VlJxTmR5Wnh3SHFsakptcml2eGN6eXB6Mjlqc1FXZHBsb1BiSlA5a1FvRWtVSkx0aEdIRTlGdUN3Nko2ekNDNjhxNGxnVUd6OGs4UWplX3pocmhCd0dWVm9jQXBZVEs3N2xzV0dMa1B3LU1pZGUzQ0tobmFmNnhjOW9pMUs?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHQ5bGM0aEhzOHA1aXd1T1lmTEtCTDJWWXNzeGtXQXFRaFdNXzZ6bUZSYUNOX2VQUk13a2dhSUVRT2ctVkFFSGFUWlZrS3g5LXVCakhsTXBaUjNSREtvdTVsX0pDSWx5c3RVZFR1QUNIRG9Vbk8zQ1p4b1dSZi1tTzQ0dTM1NEQzY3h6SmpHdFNleUk?oc=5"
+   }
+  ],
+  "creado": "2026-11-29T08:36:56Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 227",
+  "id": "2026-11-28_region-227-cancun",
+  "lat": 21.149141,
+  "lon": -86.881346,
+  "pr": "colonia",
   "sev": "les"
  },
  {
