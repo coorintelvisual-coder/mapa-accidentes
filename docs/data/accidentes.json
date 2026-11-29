@@ -2,6 +2,29 @@
  {
   "d": "2026-11-29",
   "h": "",
+  "ts": "2026-11-29T12:00:00-06:00",
+  "t": "Localizan a un hombre sin vida tras incendio en predio del Centro de Mérida",
+  "p": "Calle 68, Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/11/29/localizan-hombre-vida-incendio-predio-centro-merida-2.html"
+   }
+  ],
+  "creado": "2026-11-29T23:57:47Z",
+  "metodo": "reglas",
+  "clave_lugar": "68",
+  "id": "2026-11-29_calle-68-merida",
+  "lat": 20.998912,
+  "lon": -89.5925,
+  "pr": "tramo",
+  "sev": "fatal"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
   "ts": "2026-11-29T12:00:00-05:00",
   "t": "Vuelca camioneta sobre la avenida Talleres de Cancún",
   "p": "Avenida Talleres, Cancún",
@@ -15,6 +38,18 @@
    {
     "n": "Periódico Sol Quintana Roo",
     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUtaa2JpUW5OdzloMmtGRGZ3eXBkQkVlTEFNeU43MUhUOS1uLU1XUnpvTjlJQWk4aGhRNUM4RkR1dndPZVpWMzluRmhzT19tYzR5RDJCaGVjOHBYNVlJTk9sSmxKYUhvc2ZDd2toSGhIYnkxMmpmZC1LZmZLWUp4bTZZSG9MRzh3emlQYkRTYU5DVVhLWEEwTmNXcWLSAaQBQVVfeXFMUHd0Sjk2d3d0SzRpczJpTWNYeW9pTVpDZ1hPSUZlV0hRbFNwNTN3dnNFSHpKLVNuUWkxMkI5VFBuTDh5RlB4YjdISU9OcXhWSmhCQXoxZWdyVnpJelhFalJfaGc1akhYNlVrOXNfbFdxX21URjNxT0JxekluS0RDZzdiblBISEJoSjZ6cmFpcXZucmo2Tnh5Qm9fM045aXpSOElDTlo?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/11/29/motociclista-sufre-grave-lesion-cabeza-chocar-camioneta-arco-norte-cancun.html"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRW9Za2gzZUxQYmdHMS11MC14ZDJFMVoyZ1BnRmhsTDJiOHJGZnYtUHlKNkZRQ1hTV0dmaHFINEd2TzhSa0RuQWRIRmNJS2tFR3BCZGI4bm9GajlJdnpzNVYxTl9SX2pTQ2dCbXZzM1BJN2VVdWdRQUZaTHlGdzFnUmN6X2ltZm9LZzJURnQ3azk2b05UZWxFaHAxTHdMcXdLOF85bVdWYVNoVTB0R2QzbA?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb2pLdC1fbjZQaENLdTBRTmVkNHI2RE5GVXYzLWh5VHpoeE9Sbk8yT2JFalNvbWxQWXhkZVpUVEVyNmZNT0Iyam5wTEkzQmEyMm9CZlRYMExxYjRJTi12VWZtRmk4Um5VcGdpSlpoUmhRRE03MzhtVmZ4WkpyN2VqYkZBczlRQVVEdnk1QnVsb2RqbDZnampURVdLeFh2TXEzZUt5ci1vanNMR195eUJ0RmxuQVNJTUJBZE5fNzh5azFCZw?oc=5"
    }
   ],
   "creado": "2026-11-29T17:39:45Z",
@@ -24,7 +59,7 @@
   "lat": 21.155594,
   "lon": -86.885582,
   "pr": "tramo",
-  "sev": "sd"
+  "sev": "les"
  },
  {
   "d": "2026-11-28",
