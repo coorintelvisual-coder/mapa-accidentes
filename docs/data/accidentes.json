@@ -1,5 +1,50 @@
 [
  {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Aparatoso choque en el puente Zacatal de Ciudad del Carmen deja tres lesionados",
+  "p": "Puente Zacatal, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2I0c0Z3VFlBbk9JTEE0SVIwZXFfQUI4a2NEYXgwQ1RHSDNpNWFrTXlTMGpEd3lOcWR4a0VjcUxhVWF3S1ZNVHEwS2N1cU04dWhkb1NLeEV4QWlaRmJhOEozVnJNUUR3X2ZlV3ZrWjViQjdOZDhPd0x3bzB1OWRlQXVWaEFjUDlZMktuYUQ0TE1vSnZGT2ttQ3dtV0x4bU92UlBBRW9KaGZBU1Bla2VJMDJIdWtQbS1JazhaWm10U23SAcYBQVVfeXFMTzZITnJ5dE1JM1RseGlqcnFsb2RXSldhbXhkZVlfYmhmdnVuVWJWMERidjloWHIyU1pKTzZkMnpjSHpYNzl4ZHBoZU9FZEZhOWxublVmMUppeVFJSnUwVUdxdEQzUmNRQUVZNHlSbmlUUUhRSlFoMFVZVVFZenU3NjZEWTNjTHFSTDNkRTdsNGVzYWJsZy1DcmJnM0RvLWtqSzNWZHRKMHhfc1RBamVzQ2piVWFaWF8tUElYb2k4Z2hwM3NwSTdn?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T21:12:53Z",
+  "metodo": "reglas",
+  "clave_lugar": "puente zacatal",
+  "id": "2026-11-30_puente-zacatal-ciudad-del-carmen",
+  "lat": 18.62114,
+  "lon": -91.841642,
+  "pr": "lugar",
+  "sev": "les"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Automóvil termina llantas arriba tras volcar en avenida de mérida; ¿hay heridos?",
+  "p": "Avenida, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb0ZTcjdaR1ZKdGNxZHRRVEI5WGpKbnFWeDVFbGtFbGplYjdQUW54S2NxdzUtdGV5OGVDclZrTkt1dUdYZ0NhU3NhNEZNdWF4WGp1RnZUeGxERXU1M0V0cFRhRXQ0Y2NlZHdKeXZrbHFmQS1VLWc5V2cwUEdkb0E3S2xiWEVreDhJWFFPa002eWp4NGhRNVlYOV80NVBQOVRSajJuQjV5VVZUVVFyV3F3R1dmSkZOUDd6RUE?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T21:12:53Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_avenida-merida",
+  "lat": 21.002943,
+  "lon": -89.614163,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-11-29",
   "h": "",
   "ts": "2026-11-29T12:00:00-06:00",
@@ -11,6 +56,14 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/yucatan/sucesos/2026/11/29/localizan-hombre-vida-incendio-predio-centro-merida-2.html"
+   },
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1TjBhaGl4VWgyeFhJWnhSVi1YZ0VOWWJfYmp3X1FpU3oxZ1lWNlVuaE9BcmJLRTJKOUdQZ004a19xZ3RzTHNWaE0wN2ZxU00xeFhabjJQOEpJVDEtdVZjVzNUUVJGczFYczJF?oc=5"
+   },
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RV2IzQ0xNbTZVdzhRWXBUVVkxWnp0YVZrQ3ZpbU51Y3dELXlnSXBKMm9leW9pRnRjSVI4OFlRLVhsaG5sMHNzbUdnV2VxbFpoNUlORTVTNy04Y1FkV29vUlE5RzFrZGJqSzNkYVF0aw?oc=5"
    }
   ],
   "creado": "2026-11-29T23:57:47Z",
@@ -1981,28 +2034,5 @@
   "lon": -86.825096,
   "pr": "tramo",
   "sev": "sd"
- },
- {
-  "d": "2026-10-26",
-  "h": "",
-  "ts": "2026-10-26T12:00:00-06:00",
-  "t": "Fuga de gas LP en camioneta repartidora moviliza a bomberos en Campeche; temían una explosión",
-  "p": "Calle 108, Campeche",
-  "estado": "Campeche",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/10/26/fuga-gas-lp-camioneta-repartidora-moviliza-bomberos-campeche-temian-explosion.html"
-   }
-  ],
-  "creado": "2026-10-26T22:35:17Z",
-  "metodo": "reglas",
-  "clave_lugar": "108",
-  "id": "2026-10-26_calle-108-campeche",
-  "lat": 19.844614,
-  "lon": -90.514188,
-  "pr": "tramo",
-  "sev": "les"
  }
 ]
