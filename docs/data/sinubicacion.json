@@ -229,6 +229,42 @@
  {
   "d": "2026-11-29",
   "h": "",
+  "ts": "2026-11-29T12:00:00-06:00",
+  "t": "Temen accidente en la Progreso por poste de luz a punto de caer",
+  "p": "Progreso",
+  "estado": "Yucatán",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "TV Azteca Guerrero",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkNfWnEwQlZCem9xWkRDVTMtTjhFcnlfbjJ5Q0FNQ0xxQWw0LXQ3ZlVwaUZYSFFfQ3dVREN4a2twUmIzQmt5ekZYTHVqOWdhV1FjNHV6bUc4eDJETVNERFhSUDZPbmdfZXBybGlmdy1OX2pKclk1Um85ZFV0dWN1a24xY3M1bzV0Y3k1UXc5UnFBRElwNWZuOGVnNmtjRy1yRVZ4NDVzcw?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_progreso"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-06:00",
+  "t": "Mueren dos personas por intoxicación en un baño de Umán",
+  "p": "Umán",
+  "estado": "Yucatán",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "La Tarde de Reynosa",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEY1RTRUQUFjdGlSZVJoZ0V0RUdxQW9rNjR2RzBjV3dDU0ZiZDdjV3BPU25sUmJzbGlIZjRfNXVrV0QwS3lfQUN0V2RHNTc0bS1QNXBYNk1GM2Z4UEc3QXlYSjRVOC1XZEd0ZEtZUWpySEEwdEgwTmZSSzhuYnVhcDRzYkF1WTZvQkgySmtTdmJ6QzNqVWtIYXRFeXTSAaIBQVVfeXFMT0kxa3Z6QnRQRGZ1aDVoRGx6ZXJlWHdGU3kwZ2d1OGU0dk1uTzBveDN4Y0RfSjVlMkM5X2k5S3NBSUFkdWFVMmd3SUtURnRTNTBFRWtVMWtKN1FsU3pVREFsZmRWMjFSRXZlYnJOdEJkWmQ5VVBWRl9DdzN5MGVCRWtVR2ctWXJDYVZCZUVhUEdQSjZXTU4zNHp0TWF3ZlZmZ2NB?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_uman"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
   "ts": "2026-11-29T12:00:00-05:00",
   "t": "Accidente en la carretera federal 307 dejó una mujer lesionada en Playa del Carmen",
   "p": "Carretera federal 307, Playa del Carmen",
@@ -381,6 +417,10 @@
    {
     "n": "Quintana Roo Hoy",
     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdG0tNUIydTJOMkFtcnVDSnlrV2lhRUt0VGZydTRUWXNNcFpvelBFenUzVThUV1FsU1hXbU9zRU10blNqMG9HMkZ0ZU5KQWMtZGhrdC1STVlMNndIV1BGX3ZXMy1JeXpjd1hBR2JLc2M5TUx1NUxkY0Zpb3hwa2ptWHl3V1pNaDdJcmVvYWpXcFh2QQ?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GX0FtOGQ4ZVptVkkzMlVMRnNyNnY5WExBQ0xZMllwN3BMUTVRZVQ2TzZzQnZBTkJzbnZkNmtlNXAwemgtY2NIN0NKZHdxeTdyTDRvb0ZCcjBUVGZlM3N6ZXdrUXpraXMzRXRVeFlRRno3NXZSQnfSAX5BVV95cUxQeUlTTWQ0ZFE4N0thTVVKM0sxSUhtUVpLMi1MbEtoZHMyMHg4al96UVo5WGl2NE5GaDBFUXpyQjUtNXhvcXBDNnQ1QWpWRnhWQS1CUkF2OEVIa3ZwQnNweldoOGN0VHFQWV9KRFFlNWRjQzh5Ynk0U1lCdUdxdEE?oc=5"
    }
   ],
   "creado": "2026-11-29T23:57:47Z",
@@ -423,6 +463,96 @@
   "creado": "2026-11-29T23:57:47Z",
   "metodo": "reglas",
   "id": "2026-11-29_felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Muere Pintor Tras Recibir Descarga Eléctrica y Caer de un Segundo Piso en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO 22",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHo2dW1zeVFDSVhsRmxVbEwxeUpXU2pWcFlLZFVfbXNtVUJUaXFQcGVyQ3MtaEc5OVZ3SkFsSmYzNlJJS2FrOW54c1lGWHFMV2pFT3VaSmplZkoyZ2pYVzdTa2duS08wc254aV9sZ0w2eDRCbzh4dXBQM1Y2aHNFeklSZjFJWnlhOUZjRW1UcXAxdnpTMkxCM24xUGZGRkJWOGNRaVpDd1hEOXZ4V1E?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_chetumal-4"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Choque múltiple sobre la López Portillo deja personas atrapadas",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmlSemI1VXVnRmVaRlFjbFhUbndCYThHRWdHZGJ5ODhGUkRNY3J5bFdUS0tQQzB3STlEZzBUQzUyTlFlYWQ2QWV0T0hfc0dyNjJxekptY2oxcUlSVWZKbFJLaXFhUFp0aE5zcV93VEw3MFhqY19wLUFrc251Mnp5Ukc2QndtbEhzTjd2QTc4bVY2X2JC0gGcAUFVX3lxTE1xa2JMQ3hpR1hmVXZGUTVBUlhhQmJHMjMwUm9pc0ZPS01mOTNQZXc5bE9ZRGVYQlhpQVNRWEktWG9ERFFxMVFwTUdGMGN3OUhpWXM5SzJBTVR2eElacVp4SWh5Zi1kSjBReHdGOUE5alRLQ2ZKSUlUZm9jdHJPR21vVV90Q2pkd2ZFRHJJeE12WU52RkdvcVBMSnA0NQ?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_choque-multiple-sobre-la-lopez-portillo-deja-per"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Vehículo queda calcinado tras impactarse contra remolque en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYTBtcnI5djNDRzJQSzJQUkx0bDNqdV9oTmVtV01qU0s1UTJjYXpXQmt1VVVyc0RuVEFMNDlnQXpRVU52RnBMUmtqRDJIV3habU83UkFhd21FdmtPcVVMeUc5dDhlQm9FUTFhQ2pNdFlyOFoybmw1NDA0SFE4TWF6WmExS25IRFRoWEFDX3EyNEJYbTlRbGhyekozVU1wbEhVdUhV?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_chetumal-5"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Quintana roo reduce 77% la superficie afectada por incendios forestales durante 2026",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "5toPoder",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQlFnbkdlbFpJdENlOF9LQkptQy1NT095LVFkVkZQOXR1MnZBWlY0M2h2WDNJeGJ6dno3OEhONFdoX00ycV9vQjJSUFRTVVVMeXFNLXo0ZmxBRXlKc0p6bFZiNGMtcUVoRFZZSHZIRHRweThqeklIZDMzMXl1WEtQeU5zYzVwdldMX1lHMUh3dVhlSkNsczVia05yazdLaHZqaWtZamdodXM2emM1MTV1ZDFxTjlyR3poaUFuMDdwYw?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_quintana-roo-reduce-77-la-superficie-afectada-po"
+ },
+ {
+  "d": "2026-11-29",
+  "h": "",
+  "ts": "2026-11-29T12:00:00-05:00",
+  "t": "Sufre descarga eléctrica trabajador estatal al pintar vivienda en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "laboral",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjRKejctQXZkajVlazFHMU9wc1F1N1p3WG5EWE1WRXlTRkhtOUVnZzFYOVlRby1WdWxsNXpKLU8zM1c0SWJ1UC1iZjlncDVBYzBDMTJma0syX1pWZEh1X0VCVlJ5RGc0OERwTU5tU3BBUFNlN0ZDRGp3YklLaTd4RzUzN2hmcVotVVYtdGFmX01JcjRrdE1ra1lNQVMxNzdySDVr0gGrAUFVX3lxTE9VWnNmbkRObElVR1lHMURuamUxVWpBa2tqTVg3OVE3TkNtZFFfQkdhNUNfNEJWY3Fmbko4d3ZxNGJoTE8zWXljOVFNdnQ0MGpQTUw3cTZKdXFZX1pDOGdzQWZTdGJZTmhIQ1hfLWhJUEthUk5fUFRTU3h3ZVJvQXo3cEVOZm85bXdVRjlmVEtGaTM1eVYyMmFHY1NDQ0lKalFuVXdIZHUtRng5cw?oc=5"
+   }
+  ],
+  "creado": "2026-11-30T07:55:09Z",
+  "metodo": "reglas",
+  "id": "2026-11-29_chetumal-6"
  },
  {
   "d": "2026-11-28",
