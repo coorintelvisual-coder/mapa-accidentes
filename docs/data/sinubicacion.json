@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-01",
+  "h": "",
+  "ts": "2026-12-01T12:00:00-05:00",
+  "t": "Repartidor sufre fractura en hombro tras ser atropellado por automovilista que huyo en Cancun",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1lQQWJVd3hKT3FMajh5NlZVS3A5d1EtdXhtYzNCWHl4dGIzZGV4dEp1a1dUbG1CMEVseGg3YzVkMkxrdEtHcW9rQURDZXhTbzdWY2RRQ291MlQzQ0ZreVBHVzJEN0V5OHZUVUN1eDQ5bllKZ2FQNG1CZkNsS3JINXhTZmh5RHEtOVVwSFcteVluVnhGMGkxUmxxYnp1SzEzTGhUZG43Vk1kMWpUdTlSTmdEQWZwdU1YNGxsa2VYMlk4QQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-01_cancun"
+ },
+ {
   "d": "2026-11-30",
   "h": "",
   "ts": "2026-11-30T12:00:00-06:00",
@@ -29,6 +47,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVA1V3llQlNaMXEya3UxNlBUUjJJSkJNZ2dRQTY5TFo4Z05RNkRHRzN2TERBS3pCSWdyTHlRd1FiOENLNmJKSmJncjhpWU5sdGJmcUlBNkRvWTlJZVBHekl2eTBoMmlaVFJ1YmdLbUtMc080NnN6YUxWLXJISTdZZllXQmVUNWt2RmlVZ1lvWXotU2ZwcDFRRWFWLTJnMHg2aGZZOE9XZ0FpbzhsV0t6c9IBsAFBVV95cUxNdVA1V3llQlNaMXEya3UxNlBUUjJJSkJNZ2dRQTY5TFo4Z05RNkRHRzN2TERBS3pCSWdyTHlRd1FiOENLNmJKSmJncjhpWU5sdGJmcUlBNkRvWTlJZVBHekl2eTBoMmlaVFJ1YmdLbUtMc080NnN6YUxWLXJISTdZZllXQmVUNWt2RmlVZ1lvWXotU2ZwcDFRRWFWLTJnMHg2aGZZOE9XZ0FpbzhsV0t6cw?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU1FuRUsxOFJCQkRIbXhiR0h4cm9aa3l5OTB1VkF6dzZWZElINldzRFNlZGsydXFXZnJCV3p6WUVIaE5pX01aWDJwU3JmUEdpMmtDU3pTSXFhT25CRXM0NDM2SEs1bXlzY2wwQzhPWnNFNlpYT3BOVVNHTjA3Y3hWV0hjZThtM3NiYWRhMnZGUTZKTi1ncWxZbTFqOHBhSC1Na010VUc3YWFtVE5lcW5iM0ZnY18xVGdCU25OdTZfNVdKdw?oc=5"
    }
   ],
   "creado": "2026-11-30T21:12:53Z",
@@ -187,6 +209,136 @@
  {
   "d": "2026-11-30",
   "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Conductor invade sentido contrario y provoca choque frontal en Ciudad del Carmen",
+  "p": "Colonia Caleta, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/11/30/conductor-invade-sentido-contrario-provoca-choque-frontal-ciudad-carmen.html"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "caleta",
+  "id": "2026-11-30_colonia-caleta-ciudad-del-carmen"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Cae motociclista con dos envoltorios de presuntas drogas en Hecelchakán",
+  "p": "Supermanzana 26 de Cancún moviliza al Heroico Cuerpo de Bomberos Un hombr, Hecelchakán",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/11/30/cae-motociclista-dos-envoltorios-presuntas-drogas-hecelchakan.html"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 26 cancun moviliza al heroico cuerpo bomberos un hombr",
+  "id": "2026-11-30_supermanzana-26-de-cancun-moviliza-al-heroico-cu-2"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Cinco docentes lesionados tras salirse de la carretera la camioneta en la que viajaban",
+  "p": "CARRETERA LA CAMIONETA, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0JwU20tQXRFenNJaEtVU2pTUkY3cEJnT09pWTNHMVN4eU9jd3FuSDhubTFmS2txb280WEV0RUJCMHNxaDJKOVJEbkNSVDRwWDRQT1JBOUJoeWQ4NjBNd2VfWVF4QmhEcEg2OXBqdTMwSjRjemlOelcwb2ZBdjZ1VFU1NlY2WmVMV1ZOdG9HYmhLMWNOQ3NPWHpXUXhEUUFSQWpaZ0xvcFluRk9wR09OQjNXazZNWlU2Z1NZeUYxYVF2cnM?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "camioneta",
+  "id": "2026-11-30_carretera-la-camioneta-campeche"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Aparatoso choque hoy en la avenida colón deja auto destrozado tras brutal impacto contra un árbol",
+  "p": "Avenida Colón",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1JXMWp6dkJWWUFIZm5WS1JkYUVzSV9kQUs0UE5lSW0wMlpfRGt0YWFrWjJhd3BnbHNJMTNIRHJINEJKaUVkcmJBemdyOXNRM0NSLUVIRkNCTnB6QWV2TUpPaVA2eklocHFGZXBWVXV5TVRqOUUydmVtNEVmNGpEWnhFUl9ZQllkSkROTjh5dUl2YUxJYkhQUmxNSmROWF9tY01DN0hyUXN4Y2o5TVFKcm9HdXotRmJ3QllyNDlGTUxLZEdqeno0WjUzamZpcGdlaHkwUw?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "colon",
+  "id": "2026-11-30_avenida-colon"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Choque en la Mérida-Cancún, cerca de estación del Tren Maya, deja 8 lesionados",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQlZnQmRCanRRNDI0YmRxbEs4QktqbmZ3dl9qZVl4ZFB5NWJzZUZPbkN6YVFCcEQ0TktWS3JHOWZNa015WENaeHlOMG5sQ195Z1pUbk02WGl6YnpHV2pYVTJaakpYNTZPd0hyOUh4NmZMajBjTXVTU1dLY0RqSndUNDk4YndPcEVqcTNIM3ZNeW96bVFXeFAxeld0S2E3TDRVXzZFY2R1LW1XbmowZXl3UWdaY240Tm9XaEV2UVVScTZhMFlQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_merida-5"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Tragedia en Toluca: volcadura de autobús deja dos fallecidos y decenas de heridos",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTZiM2dNV1djSnE1QXk1QWlVM29SWEJXeC13Qmd6WmVrUnlOSGtJMVd1eTlLZGtfcGZ1NS1XR2p1OEo1bWNUZFNMa3RKNWk5SmQ0SUtOc1ptd1h6aHotWTlhTTNWUWpvY1ZKTGtoMVdraVl5c0h1WFVHeDFsYk1WeVkwMFV3NF9hTmxzSGdRckx4VV9DM3J6QkdRRVFtSWxmVTcyUE5BSWpDX1YwbWhUUENrVTZwX1ljRkxEYmQyVEgtU1N3amVoNU53?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_tragedia-en-toluca-volcadura-de-autobus-deja-dos"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-06:00",
+  "t": "Locatarios de Champotón reportan caída en venta de insumos para pibipollo",
+  "p": "Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUUtUG1vSWFJQnh1WmU2bVdaaU0wRzdscUJfSXZXekFFSnZSc3RUbDQyN0lXWUZSZVEzVUZXN1FPSWRTeFdydkV1SXNiS1kxN00tanVVNEs3WURNbjZaVXU3cTBwLTlidTNTa042dGhjc0xIYklaMjlpMnJUdm9sY0FwU0JibG1kOWhzcVpzckJqaEszZEtDQklqc1NpZVpsQmR2YWpSbE1XZ204Qm9KeFNXSFBKWWpo?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_champoton"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
   "ts": "2026-11-30T12:00:00-05:00",
   "t": "Atienden fuga de gas en pipa en el puerto de Chiquilá, Quintana Roo",
   "p": "",
@@ -255,6 +407,211 @@
   "creado": "2026-11-30T21:12:53Z",
   "metodo": "reglas",
   "id": "2026-11-30_tulum"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Atropellan a una mujer en Playa del Carmen, termina con graves lesiones y el probable responsable escapa de la",
+  "p": "Supermanzana 26 de Cancún moviliza al Heroico Cuerpo de Bomberos Una muje, Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/11/30/atropellan-mujer-playa-carmen-termina-graves-lesiones-probable-responsable-escapa-escena.html"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 26 cancun moviliza al heroico cuerpo bomberos una muje",
+  "id": "2026-11-30_supermanzana-26-de-cancun-moviliza-al-heroico-cu"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Conductor pierde el control de su auto en la carretera federal 307 e impacta contra Hotel Sirenis",
+  "p": "Carretera federal 307 e impacta contra Hotel Sirenis, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/11/30/conductor-pierde-control-auto-carretera-federal-e-impacta-hotel-sirenis.html"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal 307 e impacta contra hotel sirenis",
+  "id": "2026-11-30_carretera-federal-307-e-impacta-contra-hotel-sir"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Joven Motociclista Resulta Lesionado Tras Chocar Contra Camioneta de Lujo en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO 22",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDNodXY0NUdVUDdzWElLRmpibTlLRk1TTGZOeXllR0RGT2R2MnhxM29RN1pDeUJzZmhtMG1FSkxFR2NDekNXTDUtckxrOW5hV0dqNFpRckhoTE5DOFVRR0JoVFhGeTF0eXJvc3hSbXEwMjNDamt5ODZWZmozMVBEX2tKdFNKUUdMM0NBTFdEaUZOTmVJMGVmdXJmYU1oNERONHN1YURfM1U5cGtoUEpYR213?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_chetumal"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Conductor embiste a repartidor de comida por aplicación y se da a la fuga en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaElaV1pFRnlzb0FWT0oxNVRpd0YxTm0zaXhwRHlQVTRINXAzdGFqd2VSdTZUMktkOVhiel8xNVc0SVZhWTdaeFZhUk5KVlRXMFVkYWpYWUJ6VXR3ZlVLc3dKbHhwUU1sUnMxa0xrbTJuYUpRTDgzSURaTUlOZVVWcVpkS2JiMEFHWUZDc0RZaVFlcEo5VEd1X091MDFwekdIUUhRMVBPbmN3MXVVV3BKNjMyYXEwazF5dUIwRHNCZ1JuQdIBxwFBVV95cUxQVWo1SVNWYjR5ajhvSWc5RU1MOFVXT0tlSzhMYlEtQmN4UDNCQmFvalZWbDhUb2cyaEczVGw5UzF0ZWNjRkFTTzgydW9WczctM2dHbl95NlBqeDlfaWw5UlRRVUdaODdOQ2xLVUhKbG5uWFhwSnhJMlVtRGRFREpCaC1iX1ZEZFJYU2V0WG9EV2FQZkV4WjRWN1V6M0ZfbF9hMzU2Rk9ieVJtMU45VlhaRXZxaDc1eUVuWTlTb3NOYjRtd3NFYlJ3?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_cancun-2"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Temporada de Incendios Forestales 2026 en Playa del Carmen cierra con solo 2 siniestros y sin lesionados",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "NewsDay Caribe",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTlDdlVJZnBkSVN6amhqcXQ1Sk9DajV0UkdJVC1YUHB5UFQySFJBem5WZzUxU1AwMlVCYzlNZ0VMUUsyREk2ZUsxOTBYZGIxRmFXX0twX3Q0SXNZX0hqUmtLWnQ0VGxuTFluc1l5cjhlX1k0NEdTYVpEckpDNTlXcFZnOWdhRWZEZWJjX3hR?oc=5"
+   },
+   {
+    "n": "cancunmio",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNazJfSFhzYlg4d20wRDlZSUVfRXBhaXhaNmxodThpemsxQjQyMEFIN1ItVmNjc243Z2xKbi1wLW9PekdCSTNfcXVIYnotNWk2VUxpNjJvNjgyT3lVc21VQjdfUjNnN0ZZVnJhb1dYVzVQM1BqdWh0R1J6SHpPSGduYS1KM0xfc0luc1NuRFIxTHBUYVVna3dYSFJDb1FpeXFDcmxsN19mTXRHWGg2MHBBd3lWaERqZnV1OElTd1pSY0I3T1VpUnJiZTExQknSAcwBQVVfeXFMTWsyX0hYc2JYOHdtMEQ5WUlFX0VwYWl4WjZsaHU4aXprMUI0MjBBSDdSLVZjY3NuN2dsSm4tcC1vT3pHQkkzX3F1SGJ6LTVpNlVMaTYybzY4Mk95VXNtVUI3X1IzZzdGWVZyYW9XWFc1UDNQanVodEdSekh6T0hnbmEtSjNMX3NJbnNTbkRSMUxwVGFVZ2t3WEhSQ29RaXlxQ3JsbDdfZk10R1hoNjBwQXd5VmhEamZ1dThJU3daUmNCN09VaVJyYmUxMUJJ?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_playa-del-carmen"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Incendio de auto en la Supermanzana 26 de Cancún moviliza al Heroico Cuerpo de Bomberos",
+  "p": "Supermanzana 26 de Cancún moviliza al Heroico Cuerpo de Bomberos",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbl9raERoVDFHd1pyVDJJdFdFSHNMVkdCV2pLMXNzeFRrZUZNNFA0V1h2M0xJSkdSWTFKaTZ1NmY1aE9wZV9icG1PeXBOUklicUtXYVR3cWo2aEhaRjRyUEZMOXJoWUxuYjNzZ2VkZEszTkxJZm9Rc3VpZzdkMVhoVmVTOHZzemx6RzVIYXRLa0lZb1Fud3Nwam1aQlNSS2o3d3Ewc2dkM0xVTjdaM0JiRkU4SXc0NDVfQkVZZEltOEZtMUhn0gHKAUFVX3lxTE5OcXdPSm9jWXEzRnllZFBza1otYjJLNnhaTm5YR0VPZ1JBQTdsZWwyQUpIWWd1TzNEdEN6RVJZMS00RFF1YTczRXloNmN1V1R6UTZrbkNzc1ZCQW9jdmRCWlpzNEdvMFc5cjBsN1M5Wk1YcWROVHpQVmdhTDFhMnhnRENodFg1WUpzM2RtSWdhYWhGYUFpN2drMHRUYkE2M0R5ei12aUxKZkdGVUotTDkybHZ4V1kxR0V2SlR3MXYtcGRieG1IcGstcGc?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 26 cancun moviliza al heroico cuerpo bomberos",
+  "id": "2026-11-30_supermanzana-26-de-cancun-moviliza-al-heroico-cu-3"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Dos accidentes de tránsito en Playa del Carmen dejan un hombre lesionado y un detenido",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTU4U2tiN0pqbDJObFpWaGdtMUd3TDE5anBKY2RpZDhSTzZFdWJ5cS13SW44Y3BTRW55SGQ0Rk9lZjhUbXNSd1AtaEZHRi10WElqMmdWX0ZrOFdLc3dPS2hPMU1wcEdpaVd2OEpvQ281LTYwWkVtS0RncGRxMmhYUXVzblU0MVpQOGUwU0FvbkVFUElueFUxbW5aMFhKWEZzSmNpXzFLZmhXNWg2eGMyOXkwT29wR2NGY0ZyWElMVkp6UQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_playa-del-carmen-2"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Conductor no respeta el alto y termina chocando contra motociclista en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2V2MG0xbWRhUTh1RnZPeFRVdXN2TmlsRUZ4UU1fXzB2X1R2ZlRmSURDMjdad3JDbUpWVGM1MXpYcDZKN0x5bjEzZXU2TXpIcVp5NlJvb0tIWFIwLUM1azY0ZGFmTXFPU2VMUHJqSDZqWEQ0by1zaVpSZ3diWkg1YTV5UWMxVHBpdUljYnBtYVJpVGM4RUl2bC1vc0p0LVI5eF9TNkJyOWI4ci0w?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_chetumal-2"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Taxista se pasa el rojo y provoca choque en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObV9qV1ZpUlNVaWxqbVJuRFdXNVdET1JBUzZvV3h1eFI2VXVyNVNfYUMtYmM5V19DOVNRTTQ0cXdtbG9zZUhVa0VxT05RQlM1czNEczktN3NXQWxEZVA0eklCcFVpY25PLTRYUnY1c3g4T1RaNy04STYycDNBcTZ5RkFUXzk0bTRi?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_chetumal-3"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Lluvia deja dos motociclistas lesionados",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CbXZrUjRreXhyZHZIVTB3SHdTWlNtTkR2UENpdFRETmFZZ1d6RWVpcWlISnVpaXJxTGxFSlFHWUFSZk5CWEwzdTBJZGhrdldrUGxybjhNSU5qWDNITWQwNzZSN2pmZm1WcEF0NkNMWFJsckJpdlHSAX5BVV95cUxQSDFJVldwRWRpVmJ6NlpZaU8tMTBqOVZfUEh1dzVjc21kNW8wNzhSeXRfMU04bXBReWdCYmEtZ0RpTkpWa09IYW1vNi14WmJwVVhGYk52RW95OU1Xd1R0VmJIU2prMmNMbEc2MUdDSW5QVlREb1FpQ0pQZkx2a1E?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_lluvia-deja-dos-motociclistas-lesionados"
+ },
+ {
+  "d": "2026-11-30",
+  "h": "",
+  "ts": "2026-11-30T12:00:00-05:00",
+  "t": "Fortalecen Gobierno de Quintana Roo y CONAFOR la planeación y coordinación para la atención de incendios fores",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Gobierno del Estado de Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpQXZacWRzWm1MZmpmcDlQTG11VU16N2EzQTBmNUpmY3RoLWplSG9OZlBMMl85a1YtRm1aY1RfNktvVWR5by1nZ0MzTU9hY2RTYThN?oc=5"
+   }
+  ],
+  "creado": "2026-12-01T10:40:58Z",
+  "metodo": "reglas",
+  "id": "2026-11-30_fortalecen-gobierno-de-quintana-roo-y-conafor-la"
  },
  {
   "d": "2026-11-29",
