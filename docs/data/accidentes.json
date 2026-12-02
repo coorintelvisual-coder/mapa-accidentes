@@ -1,5 +1,102 @@
 [
  {
+  "d": "2026-12-01",
+  "h": "",
+  "ts": "2026-12-01T12:00:00-05:00",
+  "t": "Incendio en Cancún deja cuatro lesionados en la Región 227",
+  "p": "Región 227, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0NEUkVjREhCOWQ4Ym5nNmEyNEZwV0FQNmxQVzEtaGFUclFxblRtTEdDeXhySGI0UGQ2eGlVcUZyM1U2bEt1Sk1fNDl2S2hxWG9aZmV6RUpPbmEyTTlnMmhJVmFDc3RZZzlfTHZHQV91Mk44LVRlaHpWS0c3S0VUX2k0YVZ3VEsxUUo1OXNKVGtlQksweDRWLThXVFE?oc=5"
+   },
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzM1WmVPSmlSV3gzUlJDRUJJMGE2Z1FpcnBGNkF1OVJzSnVsclZlWHlvcUNhTmc4UG5wNmRhMXNpNmpwZTBZdVRJYmNaTGVMbzdncDZtREVsd0xlN3ExRHVXQWpoU285b3VnVmE1cDIxT2tuQjk1eGN4c3psXzJXUTRvLWdPUXp4MEplRk5nNGVVb19UU3UyTnVub2hDQQ?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdU94X296eTV4cU95bmZlRGpMSHNuaVVYbEdmVjB5S1ZVYnVNZk5fcXEwek94UFpMcm9zVUNCVS1PSXZndnF4ZF9GLXg2UGw1a2dNSlNnQU94X3A1UGtkZk9Ja0sybVY5NGZ5VWpPdTFBUjZoMmRqQl9sOHR3TGNxYjVZLU1Za01IQ19PVzJRMjBnRzU0TElBeTlvenRaZGNPeFNZcHFseVBSX1cyWGZMSzA5elcxcm5ub0k1aThCZGkyODJJaG5yMFFKS2xhcmtGZmJkRU02aWJoZ3pKd09z0gHkAUFVX3lxTFBZdlNWNTdLdHBRSHVGX05mZ3U3cGZQNmJ3Zlc2aUl1dXk3emYxWnJ1R1VaXzRzZFE2Mjl6MHYxZHNLV09jV0NBNjU1VFJUNno2MjlkdkFnWF9YSF8tUVlNZFgxVDFJb1VwcGlzNTQ3YWFuTS1iLVJGWFg1VE41aEFjQlBNR2tlaURWZmE5VW90Q0pfbXlpMHpuei1ad0tBRXFHZEc4elp0SW5ZUVpkOExseHE4ZGRYZWJfVnVaemxuUmw4cTBjbURvZ0tDWVY0Nm45T2dwYnBPYUhqZWEwYTVFYjl3YQ?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckxoeldhVDVIRDctUUptTGUwRkM2Ri1hMDRFbTdWYjRqRDVmR0RnbjlTZWxSc2pYcC1UX0NfalBOZXRzcjE3dktaYUhQbDNsNnhHOTczcWVKUlRrV2VtdVZCbG10Zl9PN1dMeUx6TnhVNmxtYkdfZERiMjJNSThRcGxiWXFZNEdFVnNZVk1n0gGWAUFVX3lxTE1wVXh4emJZZ09CMjhrd01EUFdYcnFrbUxYNC1ob3FNMFhLSEtHWTdTVWRsWk9FdjBTTVR2X2EtRUk2Zk5JNEJ5SU1wUl9CMHo1U1BISURuS0U3YVJfMXpZdXVuZUhIU0l0M2RTVWJYdzVXb191WFRGSXE3U0VKSkVuUGJzbkFGODVzck1nNGR3a1paU2RiZw?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWNhTEFmcFYxbUMxSU1Pd1hjX2ZadXZDd2FXRE5YNUFtakFQNHQyWmFMTUFLM3JtdnAyaS15MDBvRUhLc2dFNDRDUDlCTGtMZ3pieTBxOVRCazl3bEIwQmJuVm16YlBGb3Nhd1FETUdrbjFrQ3NxU3FYNnptM2htNWl5TzJ3a21meUFpcTRhQkFnSG45VEVIMmpnYjg0RHB6dWYxMWEwaHBxUdIBrwFBVV95cUxOdFBGS0JsQjBROHZ4ZXdQaktHeHVnOC1NSXhsM2lxMElYb3VrWGJYU2JUTkpfYWxiS1dUYjd2b2VZNnRMOHd4SW1YeEgzZXlNd0RfNXFlME9HdTFfU2dBV1lzbmJfa1JXY0k3Wk5VR1V6RWJHa3RtSGVNNTZuSlFQWlhBc1d0RXNENEFQVkhVWTF1cHVZSXZyX3N6NTJBenJ2ODY3VnpYajBEZHdnYjZ3?oc=5"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3NpbDZVQVhmRk9IM3dfY2tGZ0ZIYzJFemtGdDZzMXFCR3RUdzVfWGk0TGlKdjM4S0twZ25nLWRvakM2ZVAwT3ZFdDVnZXNpcDYxNHhGOVpOYWtRZVAyODYyN0N6bUNSb3NtcDQ5azBNYnVqWXgwTnFFbGZabEhIeVVSTE5uNVZMdkM1STJ0NjVraUozN3pSYlRVaDFGZmpxdTNPY2o2bmhLNkdDZVFB?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnRtZlpnZFp3Vm81MmhtZ1RaRUFNS3YzNHoxa0E3MFhoX0lQWXhESWJpTlAzalZOR0lTWEFiXzNwbUQweDNYMVlZOVFHYjFfY2xyeFN0czhRdGFjUVhnVjBPWW96bk12TTNxSUUzd09tQkhTQW1sajItT1N6WkJ2RkxVR0hkTE1tX2VkaktacnlaWTRFOUhuLV9DWlk?oc=5"
+   },
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3JQUmJFajdlXy1oZDFET0cxRGk0UXhFNWQtQ3Q3dE4zS3hacDAwV2xlNEp6dEEySmVOaU8yX1YwYWp2UFJ3d0tFRUxOUy01Qjl1Q3Q4TmM3VHNuNC11ZWVFYnJVNjhWVXNGUThLaW8zR1FUQ29CM3RyR2NSUEM2TkU5c29VaFNaM0NJcEE1b2pPWll1eGJv0gGcAUFVX3lxTE1UZDdGWUMyQy1kSHA4UEVHQ042SUVzVUl3WlliRk5JZFRDakpTOWtCcjFfWGN1SFd1T2gxTVc2aTVuMXBfd203NVRhNkRsOVdYeHptaFNEWURpZzE1MUN5bFZoLWpJQVh0QjJxVVFUdWYxV3FfWVBKWm5Wd3VKc3FRc0dNR0tNR1NicGQ1c0I2RGk3N0tYT2VNYXVXbg?oc=5"
+   }
+  ],
+  "creado": "2026-12-02T08:46:07Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 227",
+  "id": "2026-12-01_region-227-cancun",
+  "lat": 21.149141,
+  "lon": -86.881346,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-01",
+  "h": "",
+  "ts": "2026-12-01T12:00:00-05:00",
+  "t": "Ejecutan a motociclista en calles de la Supermanzana 101 en Cancún; corporaciones policiacas buscan a responsa",
+  "p": "Supermanzana 101, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYS10VWRBLThTNHRVcHB1cGFNTGtIVWhSUnA2ZTVqOWQ5dnBGR1VxdDMxaDhWX3h6SEhEVkcxR1Y2MlZEZVNZS1BZbmh4aG01WXhtY3pFNTNvTGtTck9jVDZqVmNxMEFfY1MxTFdFd2VZWDQtcDZFVUlabUZLRDk0SkQzaTJyR0V2MUtGRUg1aWpZRlphVktoY2dBVGZ6TkhIUTZiWnNlRjVQN2VSc1NUQi14U096MWNMb01rQ3VsX3ZGZXJ1VTRqcTZ4eG1RekVTWjlUajN2UE8wQmNRS25PM044bUVxU0N1M3dGdnJR0gHuAUFVX3lxTE5hLXRVZEEtOFM0dFVwcHVwYU1Ma0hVaFJScDZlNWo5ZDl2cEZHVXF0MzFoOFZfeHpISERWRzFHVjYyVkRlU1lLUFluaHhobTVZeG1jekU1M29Ma1NyT2NUNmpWY3EwQV9jUzFMV0V3ZVlYNC1wNkVVSVptRktEOTRKRDNpMnJHRXYxS0ZFSDVpallGWmFWS2hjZ0FUZnpOSEhRNmJac2VGNVA3ZVJzU1RCLXhTT3oxY0xvTWtDdWxfdkZlcnVVNGpxNnh4bVF6RVNaOVRqM3ZQTzBCY1FLbk8zTjhtRXFTQ3Uzd0Z2clE?oc=5"
+   }
+  ],
+  "creado": "2026-12-02T08:46:07Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 101",
+  "id": "2026-12-01_supermanzana-101-cancun",
+  "lat": 21.10226,
+  "lon": -86.765321,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-01",
+  "h": "",
+  "ts": "2026-12-01T12:00:00-05:00",
+  "t": "Motociclista resulta lesionado tras ser impactado por automóvil en la colonia Benito Juárez",
+  "p": "Colonia Benito Juárez",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc0NmbGh6TjNIR0pjOGt0ajN3QjhUTURRei1EdVlHQVoyRlgzcUh5TS1rS0l1aGRjTEhXbWxYRmpLSEpKbm1TLWhMWHNRVHpENlBaS3ZnR3MzSW9ic09jT2ZhMkxUZHI0QzJ0RGpxRzRiMTctNFRIWUVUSUxXTk5xamRIcC01OUJEdkl4dm5sMnRXN0hhNE9iTW8xZy1xY1Q5VVlSb2hWVThIRnpNRVl1VnBrd3E5MHRfbGpnWHduSjV5OVg4enBpUklSVi0tRjhqTXVMQ9IB2gFBVV95cUxNRk9CNDdlSXg2YW41NjdjZEZEUWIxX29ZdDB5ZkVuSHVfclBhU0V3Qm11VjY1cU9IQllfM2l2M2FIUjhVS3lWZWhaWlVjcGttZFp3U1dzMXptV2xGbEV0T01VQlJrZGZaeDNvcDd5LXhXSkR4WEREVzJyd24wOXZaYzVQeWdDelhXNjZESGlnUlZYaDVtMzFXUmZUZDd5dWwtNnpvekVOd05zOUhycGNXd0tadmhyeklCa053SldJT25UOHI2UXNZV1ZLVFV4UGV0U05id0NtM01EUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-02T08:46:07Z",
+  "metodo": "reglas",
+  "clave_lugar": "benito juarez",
+  "id": "2026-12-01_colonia-benito-juarez",
+  "lat": 21.071648,
+  "lon": -87.006092,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
   "d": "2026-11-30",
   "h": "",
   "ts": "2026-11-30T12:00:00-06:00",
@@ -11,6 +108,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2I0c0Z3VFlBbk9JTEE0SVIwZXFfQUI4a2NEYXgwQ1RHSDNpNWFrTXlTMGpEd3lOcWR4a0VjcUxhVWF3S1ZNVHEwS2N1cU04dWhkb1NLeEV4QWlaRmJhOEozVnJNUUR3X2ZlV3ZrWjViQjdOZDhPd0x3bzB1OWRlQXVWaEFjUDlZMktuYUQ0TE1vSnZGT2ttQ3dtV0x4bU92UlBBRW9KaGZBU1Bla2VJMDJIdWtQbS1JazhaWm10U23SAcYBQVVfeXFMTzZITnJ5dE1JM1RseGlqcnFsb2RXSldhbXhkZVlfYmhmdnVuVWJWMERidjloWHIyU1pKTzZkMnpjSHpYNzl4ZHBoZU9FZEZhOWxublVmMUppeVFJSnUwVUdxdEQzUmNRQUVZNHlSbmlUUUhRSlFoMFVZVVFZenU3NjZEWTNjTHFSTDNkRTdsNGVzYWJsZy1DcmJnM0RvLWtqSzNWZHRKMHhfc1RBamVzQ2piVWFaWF8tUElYb2k4Z2hwM3NwSTdn?oc=5"
+   },
+   {
+    "n": "El Congresista",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRG5LRktubUl3alI4U3d5aWpORE9GUjdNSno2UnZYU3E5LWlqWkJubVM2aWlYeXdqTkgtdHNuS2MweWV1cjJwSmFCTnEyY0ZFeTlLekJqcExGVnFfLTVuekVzemVYN0FGVVJCSGQwTHZacXI0Q2tTUlhsZUlLZWxOQWcxZjRsaDNGeVkwRA?oc=5"
    }
   ],
   "creado": "2026-11-30T21:12:53Z",
@@ -1976,67 +2077,5 @@
   "lon": -88.276964,
   "pr": "colonia",
   "sev": "les"
- },
- {
-  "d": "2026-10-27",
-  "h": "",
-  "ts": "2026-10-27T12:00:00-06:00",
-  "t": "Ambulancia iba a atender un accidente y termina chocando contra auto en Ciudad del Carmen; hay un lesionado",
-  "p": "Avenida Isla de Tris, Ciudad del Carmen",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/10/27/ambulancia-iba-atender-accidente-termina-chocando-auto-ciudad-carmen-lesionado.html"
-   },
-   {
-    "n": "Tabasco HOY",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFgwNDNNYkFIeXNpS1NnellEckV2cTlQSUFlOGJQamZPLTJyaGU3TWczdTBHNkJaa3lPa0VGYjM0SGYzLUtXMkVkX1dyMFNpT0p2cFdYVGVpLXhPMzBLNkMwRWpxRldybFpZZ1N5Wm9BVlNlaWVObjVXcEx2UVhfa08tWjdxM3M4MXJzbkpGeTIyb0FwS2x1dkJ3?oc=5"
-   }
-  ],
-  "creado": "2026-10-27T20:00:02Z",
-  "metodo": "reglas",
-  "clave_lugar": "isla tris",
-  "id": "2026-10-27_avenida-isla-de-tris-ciudad-del-carmen",
-  "lat": 18.654126,
-  "lon": -91.789598,
-  "pr": "tramo",
-  "sev": "les"
- },
- {
-  "d": "2026-10-27",
-  "h": "",
-  "ts": "2026-10-27T12:00:00-05:00",
-  "t": "Camioneta choca contra poste de la CFE y provoca caos vial en el boulevard Colosio de Cancún",
-  "p": "Boulevard Colosio, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/10/27/camioneta-choca-poste-cfe-provoca-caos-vial-bulevard-colosio-cancun.html"
-   },
-   {
-    "n": "La Verdad Noticias",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1hCdXNaa05tejl6YXBvWHJlZHVld2ZLalVPTnpOdG5fUG8ycDd0UTZHVVRjX2hDVFF5VzJtclZtbTNNelB1Yml5SG1QSGpwdWpOdTFmWTBNUnUwb29uZ0VpTnVheHNBYlJvTks0NU4xYllSZ2FvUE5wcDRnUmh2YtIBiAFBVV95cUxORG56MDJuWlI3eXNTVnRQYzd0bGRsZWhGWFdub3pUeWgwY1RPNVRUazBGU0VfT3NhaGFiUTY1Q0hrQk9QYmZKcVlTbVVURk9oeGotUE96ZG1GZkxUaHpvTFJ1cWxJYnBlT3FqSkFubG5MRWwtOG5GdE0wMVFFNFRqNmJZSEdCMjVw?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeGZaMDNQem8xTVlYcnBPbWMxRzdkMUVnNEhPV2JKajNaSFpBWFVKa0dYeTdjSGZTY3dGYWk3TjJHWGlxN2xTNlZLSk9mcll2Y0g0RXVjd3VNdWtGT3p5eWtWT2k2MThWRF9NWDNUWjBzSWdhVUZ1UDBUcE1LQnNNUXZIZUtzYk8tUnNlQm96eER5cGpxSmVNR3hzZ1QxVzE3QVhDd2RGX1JYdnFzVFU0VU5kTndOUDRXS2c?oc=5"
-   },
-   {
-    "n": "Vive Click",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WV3Fwck1qODNSRVdSWm8ybGJjYW5JOHV4S05RYm1lZmVsS0dxUk1NZVh5Rzlwc1pQYUo5TjdSazFyWHdRNHVnSGxsV3Vza25mWExkTTF6amU1TEkyTUo5blYyYTZWbGcwYXh0RGNLYWxrUWFKX0F5YUtjQlFmbUU?oc=5"
-   }
-  ],
-  "creado": "2026-10-27T20:00:02Z",
-  "metodo": "reglas",
-  "clave_lugar": "boulevard colosio",
-  "id": "2026-10-27_boulevard-colosio-cancun",
-  "lat": 21.159724,
-  "lon": -86.825096,
-  "pr": "tramo",
-  "sev": "sd"
  }
 ]
