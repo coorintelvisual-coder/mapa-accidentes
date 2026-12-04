@@ -1,5 +1,114 @@
 [
  {
+  "d": "2026-12-03",
+  "h": "",
+  "ts": "2026-12-03T12:00:00-05:00",
+  "t": "Camión de la Guardia Nacional vuelca en avenida Chac Mool de Cancún; hay 22 lesionados",
+  "p": "Avenida Chac Mool, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Noticias Cancún",
+    "u": "https://noticiascancun.mx/actualidad/camion-de-la-guardia-nacional-vuelca-en-avenida-chac-mool-de-cancun-hay-22-lesionados/"
+   },
+   {
+    "n": "XEVT",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQzBjN04ya3NFUGxoc292WXRpSXR3QWE5WFVwU1F1TFYzeWFfN0N4QmkxYjA5bGNOS2VTRzFwMmdHYkhiOHc0bFlaRExWRnBZM0xGYVZSTC1VVXBLQmtjeF8yeTd3UUJlQ2d0RlhnbmQzcThVYTVIanU0X1RqSVV6NVV4aUFLamxGM2paSE9ScGlGS1lN?oc=5"
+   },
+   {
+    "n": "ContraRéplica",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEdfRmZBamdFYVFfbTQzRzdqdGRtcG9WY3ZrRHlLVGZSNTBhRTZ6dzFJNjdGTTRITzU5WUw4XzNlUEloTHVGem5fTnFZX29TSm5UaXRiaVdYU2djY2V3N2lsaDJ1Nm5IdFBFVWJpcWFWTkdESnZpa2xfV0k4cmgtRkJOeGRsYUhJaHM1NmRwdURkZUpLQ3g0di1NRE5DNDFnck9yNmttZWZpZ1kyWXRlYVpEenZzeHV6c0FOZ2N5NlRrb1d6OHlQU2c1SnlhdkFOLTVn?oc=5"
+   },
+   {
+    "n": "Ahora Tabasco Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkVnQXVZdGEydDQ2U3o1bmNYdm1uY3Y4TFFfWFdMaDFWVW9laDlJeEp2dEJsVE1HeFkwNFM2YmJ5clc0M2pOOUxVNVEwb2QxWGI4NEhrSEI3N2NibG8xMXliZkQzbUdhaHl6MFdrZVlWeDVfczN6NGRScWw1Mnl5WG5XSnJ2Q290V2prbV9wcU9jakROeU1sLWJvYmdCdW4xZ004azFXcjJIYVpXZnJFNU1RYw?oc=5"
+   },
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTc4UERJNEl1TFVuZlZXQjZaNmhpSXhKbWhDbU9uUkwyQUdZcVRFMC1kSGZfcDBTTTdja18yTEJKd1hkZmFiMEE4VE1EWlYxdGRoY19TZzNjQ0tHNDdTRjJZNU1BajhRMUhCSS1TVWQ3eGJQXzJCelg5T0ZlTmdyc0xfOXBsaEpaUF8tR2hUeWZkZ0FzSmFlZXRobmRGSUk0c0dHYV8zbHNuYmpCRVNXVzdXbVFpR1N6c0trUGp3?oc=5"
+   },
+   {
+    "n": "XEVA",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW92Y1lSNm5fbkUxNHI3RVR2TllqUEJ0ZWdJbkZOZEZyX0s3TEw5VmlvOHJsM2oyZWowcHRPbHN0YnJqOF9CY3NXaElsRTM5S3kzdWJsY2tDUzkwbDdwZWppalB3YXB1Z0poTzBCcDc3V09mZXVub3JFbzZ1d1cxNkpZbUcweFh1MmdPNVRfZHNWY2ZQdVBJbXJwcy1qOG90OUM2WHNFSnN1dG55aXFXSkdPR1M?oc=5"
+   },
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWjNMSTBuSU1jeEJ0b3JTQS0zQUpGb3FMWkJFdlY3SVFoR0hhdmlUN0VNdzgwLVVCRENsajBYb0VXRGd3VG8wb3BBQXZyQzFYU1pQLURYTzJGZ3pRcUk0MFAtUHhXakdkT0Myd2xESmhhVkd2TjlzQ2h6Qkx6RXZjUDlnOVdMYUZfS0hkZ09IZVFkWFAyaXVzc3dQRnlRQ1Y4SlhRMjMtc08?oc=5"
+   },
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakZlbXpzN0dqSW5GdHJlRjhTNUNhSVc5TkJmbVJWaDhJeW1tNE8zMWE4LS04VFZSUTA2X1BpV1ZZVlFhSEhibFREd0ttWllhMUV4RGstTXE1UjNFN1k0d1lPWU5JSUpES2hKYUVMdGhvZEdCdUYzTDNsc0loQ0hJR0h5SFk3Y2VPa1J5RWlRYm1WQTZ0U18xTk1TQXVyeS1hOVVwSDEwempYR2ZuNWdrYllyWQ?oc=5"
+   },
+   {
+    "n": "El Financiero",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd1hTQ3NnUTJsSjlaRjR5VjBpSGphYUNfR2JrV1kxTGRXOWI1T2RGdWZMRnRfZ1J5bHVMYll1UEdiOUtIM1Yzbkx6VkVVdjhxb210WTNtQm9wemJEczZ1eW1aWFQ1NE5saFJYWHotd09ITXFBNzE0VjBWclJVOUNpRVotRlNndmg5NXdGdmNRa0ZjT0tlcHJ0THIydVZ1ckRPSG9fWjJGLTlnYzlkNlVYNVZsUkw3dlFpZXIyV1FwSTdBdG9nLVdnU3BZNjRGSGlzRTlkN0ln?oc=5"
+   },
+   {
+    "n": "Cambio Digital Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnNsa0RGQlUxZU5GaFRGOTQwQkNLZ2NVWW9Yai1GVGZyMzBjMXpZZVY0aTRHbkRnaDJZMWVKNkEwNGFWM1NONjdsQzdVTGxXZXFpQURvbXFpVVQwbF9EVklZQ0JKc2Z1SUdIakQ3cm1HV1JmWi1GWHZNWVMyaVB5TVJQZnREVTFJaDg0ZHpoNzZDaUhGdFFPdGd3ZEp5bkJOR1NhRm5GbGNFV1ZSalFELWh1V0VWZEt3?oc=5"
+   },
+   {
+    "n": "PAHER PORTAL",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFNqdTU5RWFxV0U4QU1LajdtSU1nT2NZdEh6aVY1bXlQYmV4RUJEUTZ3UGF1U1JwX0dxcGdQMUlhSXZDOU5mR050UlpRMmM1Vmp0OXdDNGMtc1hTSGY0LVhCc0NNQWlkeS12Z1haMUxMNDB5NWVxbVE2TDZ1cTdUQWgycDNyM0pfUEZWTm1hb2FBX0RTc2c2MG9DUDh6bFB3aUJRMHN4RGw5OGl5UUtXcWFn?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T07:45:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "chac mool",
+  "id": "2026-12-03_avenida-chac-mool-cancun",
+  "lat": 21.136295,
+  "lon": -86.867507,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-03",
+  "h": "",
+  "ts": "2026-12-03T12:00:00-05:00",
+  "t": "Atropellan a dos jóvenes en la avenida Leona Vicario de Cancún",
+  "p": "Avenida Leona Vicario, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczZ1alZ4RkZXbTRJdmhCUEgtWG5ZYVdmbW5IY0FiMGlaU1JHUFlTU21YbTFmXzVYV0xzaW53aGt3N3VIcjliUWNtelZ4SWNGT3RhOVBIYU1ZbGJWV1loLXcxaXRKSDJTR29DS2RIbTJNcHFPTEtDWndrZFF4M1Q0MUdPdXRVQkZDMDI1UGpNVGQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T07:45:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "leona vicario",
+  "id": "2026-12-03_avenida-leona-vicario-cancun",
+  "lat": 21.146218,
+  "lon": -86.916542,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-03",
+  "h": "",
+  "ts": "2026-12-03T12:00:00-05:00",
+  "t": "Mujer resulta lesionada tras fuerte accidente sobre la avenida 20 de noviembre en Cancún",
+  "p": "Avenida 20 de noviembre, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1hxTnQ5RllseVhfN01TQ2VKa2xhQWh2Q1JOUWhMQktVYWNhZTkxbXctRlg5QXJJQUVYaU5RRE8wU3BnVFRzUmdzeVFEZmVaLWhOSnlOcFFsNFhDb1ItYnpiU0w5cDFkUThMakNUQmFQV2s3bVBzeUIyalB2aUlzQzNKY2xUNkRhTEtHbzRESGw0Q1hiZTBDYVhGT2lrbGJ0dDNuVWJzUGd5MU5sR0NsMEdkZkIwTnhLOHpvaWtqMWN6QdIBxwFBVV95cUxOV1RqdzFCR3ZnZnl3U0NWUVhSUWdPQm11Uk5iSlQ0OHZrZEpjNzVBZWxKTEVPdjF5NE04cDUyMFlWSEZhdTcwZmtsNW1pcE1aUnVHVzZaVVJYU2UwNkpUUzhSRktFeU9yanlveWdka3VQNWtBVzBkc2FQcWlJa3JOeUFoc09wYmdRenN2eVdZRVBhOHdtVlZtV3ZFaDlpVUkyMDNqa1ZWM29Nc2t1cGg2MnpwRkpLVFlrSWhLd1ZDaGRmQVdVaW9v?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T07:45:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "20 noviembre",
+  "id": "2026-12-03_avenida-20-de-noviembre-cancun",
+  "lat": 21.183191,
+  "lon": -86.855211,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-01",
   "h": "",
   "ts": "2026-12-01T12:00:00-05:00",
@@ -1887,52 +1996,6 @@
   "id": "2026-10-30_avenida-huayacan-cancun",
   "lat": 21.11475,
   "lon": -86.849434,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-10-29",
-  "h": "",
-  "ts": "2026-10-29T12:00:00-06:00",
-  "t": "Choque múltiple en el malecón de Champotón deja tres autos dañados y caos vial",
-  "p": "Avenida Carlos Sansores Pérez de, Champotón",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/10/29/choque-multiple-malecon-champoton-deja-autos-danados-caos-vial.html"
-   }
-  ],
-  "creado": "2026-10-30T08:30:13Z",
-  "metodo": "reglas",
-  "clave_lugar": "carlos sansores perez",
-  "id": "2026-10-29_avenida-carlos-sansores-perez-de-champoton",
-  "lat": 19.351213,
-  "lon": -90.728706,
-  "pr": "tramo",
-  "sev": "les"
- },
- {
-  "d": "2026-10-29",
-  "h": "",
-  "ts": "2026-10-29T12:00:00-05:00",
-  "t": "Cateo en Chetumal termina con una persona escoltada y un choque",
-  "p": "Avenida Benito Juárez, Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/10/29/cateo-chetumal-termina-persona-escoltada-choque.html"
-   }
-  ],
-  "creado": "2026-10-29T21:44:04Z",
-  "metodo": "reglas",
-  "clave_lugar": "benito juarez",
-  "id": "2026-10-29_avenida-benito-juarez-chetumal",
-  "lat": 18.50428,
-  "lon": -88.297645,
   "pr": "tramo",
   "sev": "sd"
  }
