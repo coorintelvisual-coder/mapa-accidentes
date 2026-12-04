@@ -1,5 +1,51 @@
 [
  {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Motociclista derrapa por grava suelta en la avenida Concordia de Campeche",
+  "p": "Avenida Concordia, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFA0bHpaeXM4U3lJUFVXM3pqNTVkcnBmR1dTZFdyaTR2ZEZxb2ZoVVExLVJUb18zVzVEd1ppQmhnTVdZMUQwRFlzc2ZnbUpybGg2VTJYUS1wMmVTSm03aGJKd3Y2SUJNTm1ZTlJLZ0pqNWwwbWhPNHhQbV9vMmlja2NDYk1XNWFzVVFJWDBnNTNKeUF3LWU5a3R4eHhZajFMV2Z3TzdTRjZYQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T23:47:26Z",
+  "metodo": "reglas",
+  "clave_lugar": "concordia",
+  "id": "2026-12-04_avenida-concordia-campeche",
+  "lat": 19.834997,
+  "lon": -90.502161,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Niña es trasladada al hospital tras ser atropellada en la avenida Lak'ín de Cancún",
+  "p": "Avenida Lak'ín, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRGNCYnM2dmJ1bUtzWEhUdF9qUHFLNEFhTzRrUk9vOE5iX2I2UjhvTndObTF6MXZIOXdKX2g3azNxMFltc3V6Z1VMVkx6c1Q5bkptRGlMZVJUMUxLdXBxU1hOS3pxM1Y0eXJEQzh6TlRrdWxWblhlTDI0WHpzVk9LRkxtSEpzVkw3T1ZHbnR1LXoxVjRsSzVVYkhQSHItQkV1OWctbU10amRwSHVZdnJpTmxBb01VbUlsbG1VenVUWHNnMk3SAcgBQVVfeXFMTXhmTWY3M0JxTVRPT1g3SjNJYXZsNHlpcWFxWnNoY205bnpnYkVzM2p1aFBsbG5ELVpwOUNaM0xzUUg5N2dRUTlrTTJWeHota2tYa3htdnBVTm8zUGNpNURMcFMxTkstRENha2xfU2czMEhuN2RRaFJCZ3pqSWtfYTBvcERSeUpzTllxSFdzZC1XOWFOeWVlcVQ5RVIyOUZwZ1NJdnRGa1dGYVRDQzNxSmdtZENDNDBGY0hPR0lHbm05MFV0cGduQWI?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T23:47:26Z",
+  "metodo": "reglas",
+  "clave_lugar": "lak in",
+  "id": "2026-12-04_avenida-lak-in-cancun",
+  "lat": 21.151967,
+  "lon": -86.90787,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-03",
   "h": "",
   "ts": "2026-12-03T12:00:00-05:00",
@@ -1983,51 +2029,6 @@
   "id": "2026-11-01_avenida-jose-lopez-portillo-cancun",
   "lat": 21.109123,
   "lon": -86.957296,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-10-30",
-  "h": "",
-  "ts": "2026-10-30T12:00:00-06:00",
-  "t": "Multan a Motociclista por Realizar Acrobacias en Avenida de Tizimín, Yucatán",
-  "p": "Avenida, Tizimín",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Diario CAMBIO 22",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWExFV3VZYVhDeEFWX1ZIdVQyZ2NhX2IzRlVGdWVqUkZMMXN5SGtvdlZCTGxUYWpEWUlDWFRMdDBUNXYtdjNiSG5rS2JacVJ5NzNfZ2VtS21PMmtoNFR0LXBXSzQtaVN4aWkxalVwOEJ5MXFERHZmcE84bXFTeDJvaG9KWEVLRi10Mms0NVgxOC1yV2NkbUVEWHR0b0wzMUtMU3R4RA?oc=5"
-   }
-  ],
-  "creado": "2026-10-31T00:41:02Z",
-  "metodo": "reglas",
-  "id": "2026-10-30_avenida-tizimin",
-  "lat": 21.154058,
-  "lon": -88.169035,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-10-30",
-  "h": "",
-  "ts": "2026-10-30T12:00:00-05:00",
-  "t": "Vuelca automóvil en avenida Huayacán de Cancún; una persona fue valorada",
-  "p": "Avenida Huayacán, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2FDQ2FIRExpVFpaajhRbHFIeWhSZVJiWU81cnUyRjR4NlJxTTlzSFl5aUhGYnR1bGp6V0FMZDlYQURWOWNMaFFINVVTYjl5TV8tZHljSC1zTHJicGpZcFFubGdpU2V1WkV1bVlaSENTMDZfRDZIT3lZNDM2aHNqMTA4Mmt1SmF4c1NaaWJrbW43MWhmOXpFMlgxc1M?oc=5"
-   }
-  ],
-  "creado": "2026-10-30T20:40:40Z",
-  "metodo": "reglas",
-  "clave_lugar": "huayacan",
-  "id": "2026-10-30_avenida-huayacan-cancun",
-  "lat": 21.11475,
-  "lon": -86.849434,
   "pr": "tramo",
   "sev": "sd"
  }
