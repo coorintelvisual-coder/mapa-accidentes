@@ -1,5 +1,147 @@
 [
  {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Accidente en el Centro Nuclear Federal de Rusia deja 5 muertos",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWFVfeGlYOHBBRTlQR1c1cW10SHhDNVk2OEdHaVZGT000dUg4bU5yeUVvWU1GMUQ4Y3l3WUtSUGhiZGtRVS1DZnp4U2pTa0VQd2pDVHprSGxLdHVFMFFCUEpqSndxMEVFMmtDWEJaUUZTemRMS0ROT1RrblRZYVJlYjdhTl9hRW4tbjNhLUtSTVN1NW43?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_accidente-en-el-centro-nuclear-federal-de-rusia"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Falsa alarma en la estación de autobuses de Mérida tras la explosión controlada de una mochila",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "La Razón",
+    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTTRMRHk2MGhRbTJ3UmNjMUZwTnRlVmpId0R6UUQ3UTBpcExFT3FZcHJIa1pISTFBMzNjTVZqRG9UTk80TVBXazV5cTFuVDRuMy1ZMUdrT0w1SDZfeVM3T0VlelV2WjVWRXZNbDcxZ1pWc1cxRHJadTJEaWlSYkstektNTDVDektQV2Y3OURlMUFTZ3RSbzR4QTNFa1pFTDJUN0FJMjgtU2FlLUdiRDZRYUFJR0RQRjg1ekdLcmZVYUNMb2JOXzFrVU5FN1luQWhSVGx2SXAxcnZUNkRMNVp1NXdxc1Z5ZXd3Nk45U2JKUmpCQdIB8gFBVV95cUxPTTRMRHk2MGhRbTJ3UmNjMUZwTnRlVmpId0R6UUQ3UTBpcExFT3FZcHJIa1pISTFBMzNjTVZqRG9UTk80TVBXazV5cTFuVDRuMy1ZMUdrT0w1SDZfeVM3T0VlelV2WjVWRXZNbDcxZ1pWc1cxRHJadTJEaWlSYkstektNTDVDektQV2Y3OURlMUFTZ3RSbzR4QTNFa1pFTDJUN0FJMjgtU2FlLUdiRDZRYUFJR0RQRjg1ekdLcmZVYUNMb2JOXzFrVU5FN1luQWhSVGx2SXAxcnZUNkRMNVp1NXdxc1Z5ZXd3Nk45U2JKUmpCQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_merida"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Pareja muere en choque entre moto y carro en Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Prensa de Monagas",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkM3NWNqNFFDNlRJMl9LUTBZelE4UC1UZXlta3dIRnZjZmhzVUlQUVkzakV4cDloNHVBVGk5bVhLb1JUaVpTR1lzblJTQUFSSVF1amRZWjNvbndxUm01MXJFOFd5bWdNdFdKeGpnSUo5ZVZjTGQwdEdMY2JidTV1WHRsQlFFSVU5S1E?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_merida-2"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Choque deja daños materiales en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTZRZ2hJRzF5OVNpSS0zMkNBNDlnM0daVGJkZi1XcVVFQzYxNG1wWEo3dTN0V1lGV2tNZTJXT082T2ltSE8yUV9abFZHUzdiWWc5RkhHc0gwMWNkVi1CMk51ZTFrQWpMS2lOY1hBRmR1SGstSllqTHBPT18zYlBBaW11amhaMjc2VGtjLTRPQWxVdFpka3pn0gGfAUFVX3lxTE1EdE5vS0NpbWtWUloxZDBjdXNPRC1XTUdpcjZOeFVobGZ6SF9tMWEwckxTbmpwdHg5cWZjeXFXXzRaNkJiYWo1NGltVng1SGFVOG5ETGU1Z19qQ0FvNXJ6Qk13QzhCWWlmd2tvbDNVb3FFNXdsNlc2VVcxWDVGWTRaVktBckRJdWZET3U2ZkVwbklNb3dCcVRHNnBoMGFtRQ?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblFTZW5Yak8zLWE3YmV4UU9LN0RaQ3NZeTRiRnE2YWppZ01fREQwcDkxN3hsTWF1YlhnX2ZES3RLakN4TDJIbHpvTzAxSXAtX0w3d2g4QnU4OFRSRndaY2R1enZIVlJsS2tZbjQ1ZzdPRE5qaU9yTXNWRF9DVmwyOFB6cUt0LVoxQ3BWWV9EZ2NlLWQwS295elJvbEVwNlc0ekt1T0M3bmVFenZRdzJxcGZSWVJCQ3czNnNrV0V2ZncwODdqMGxGMdIByAFBVV95cUxPblFTZW5Yak8zLWE3YmV4UU9LN0RaQ3NZeTRiRnE2YWppZ01fREQwcDkxN3hsTWF1YlhnX2ZES3RLakN4TDJIbHpvTzAxSXAtX0w3d2g4QnU4OFRSRndaY2R1enZIVlJsS2tZbjQ1ZzdPRE5qaU9yTXNWRF9DVmwyOFB6cUt0LVoxQ3BWWV9EZ2NlLWQwS295elJvbEVwNlc0ekt1T0M3bmVFenZRdzJxcGZSWVJCQ3czNnNrV0V2ZncwODdqMGxGMQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Trabajador resulta lesionado tras choque en Felipe Carrillo Puerto",
+  "p": "Felipe Carrillo Puerto",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmEtUGlJMnAwZ19pWE5ZMmoxeXhQTkphWnRGOFVKZkduRnMxMHpmekpDSGxZUEhTU3VqbGxVdXJuLUFjTC1jTkJ6Y1gzUjBXWEh4NER0QV8tUWhscUlJczdXMmlFbkxFTDRnd3ZOMTVTbXhnUTFkdmxTeDhieEE1eDRqd0dNUWcyVEVXSXRSd2ZfMzJLVERBOdIBoAFBVV95cUxPTEExcWJvUFdXeVNrTnpicE8zbFd5bzBmU214bmhEZGZnR0NBQUVlOXp5S1A2ZkUzRGEwb2QzVzBIVGU4Z2F5b21zajB2WXQyVmpOckN0WjhjdWlJejFLbE9LYnV4MFhCc3otQk5oV2U4UW1FbHlWS1VTUUdpRTNtVW5CTWxOSF9yeXp4b1lZelJMTVlVemVFM3FjUXYtd2dG?oc=5"
+   },
+   {
+    "n": "El Congresista",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTXMzMjJic1BXLXE5R0VkaGtCWU10dEJXV0pBc1ZRSHVNREN5UV9PLU9JNkhHdktYWlA1NDNVb2haZ1B4ZEd4UDF1NGdsX1pCclJTU3Fyd0V6VEhsMkc5WXE0RGVhNWNpRUpRY2dBdEI3aHFGS0stUVJqNll1S29yR1JDakZjWTV3d1NKeWNNOXVaam5aSDhOVk9JU3F3NzJfdE5nMllQTkFHRGc?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0xlZW82U0JIQXZIVXNKYTdaWkVGU2dMZFgzQU1fUFhSbDlOWUdqY213d09MQ0k4RWhiY0hWeENEdUhibUhRLXhOTU5fOXJEUjRmbFJvMEhlWnZha1NSdlVrM1hlOVpSYk94RkJ1VVVlSGhSaHVhYWhQZGNYRHpualVxY0ktVW16MmM5b3Y2SDV5UmpscU1ZVzNTcnhReHZ2MkZpY3F6Ni1iWk1hSUFXa00zdVFKSXRvRVBHUk9UdzNjRTBQbEd2eUVlb2HSAcwBQVVfeXFMTkdMZWVvNlNCSEF2SFVzSmE3WlpFRlNnTGRYM0FNX1BYUmw5TllHamNtd3dPTENJOEVoYmNIVnhDRHVIYm1IUS14Tk1OXzlyRFI0ZmxSbzBIZVp2YWtTUnZVazNYZTlaUmJPeEZCdVVVZUhoUmh1YWFoUGRjWER6bmpVcWNJLVVtejJjOW92Nkg1eVJqbHFNWVczU3J4UXh2djJGaWNxejYtYlpNYUlBV2tNM3VRSkl0b0VQR1JPVHczY0UwUGxHdnlFZW9h?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Registros abiertos en Cancún ponen en riesgo a peatones",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX0JHeEJKV2FrMUxWUkwwRlVjaXYwNFFjRHpVYlhSR0toMjlVRDlnUHdQQ3RJUi1yTVJnY2o3TGt5M1M5TFZrTDdITHNZenFzQktQVzdqeDhIZktOa1NiU3Y2LWJNV1pzWUxiV0lwZ2NjSFFzbll1M09raVEtVFhJb3ZNMUVDZlo0RmNjZTNCazVuaHo5Ulc4SW5URUJscUwtT3ZCcA?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_cancun"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Guardia Nacional en Cancún: camión volcado deja 25 heridos",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Galu Comunicación",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96TmJiZnZWbHBmRk4yYTZEODlydE41X2RDMGxsRHUzbElOalNWWEZEc2p2aTNaOXlCTmtzSlNxRnRjNGVOM2JRU1NiS2lzOGgzZEZTb3JYOGVsdzMxOUMtaGtQZml0ZDdWczZKMWFIZS02STh3TVZiRi1USQ?oc=5"
+   },
+   {
+    "n": "Grupo Animal",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXhDd1pSY2JsWkxhUlFQZDRtMGNpTUdqZ0ZKSGdWUUpXTm4xNFJUZGN6NWROVlFCSnpZZmY5SlFITHhNbERFRHlsdXl3WUwzcG4tN0RHZDB0cWZUcnZxRmEzanEyTHNRY2s5YUotRmxTQkh5Z244MjJJRHZoU0Q0SHo1OFF6UWZYbnVsenYyMnNEZUtNQ2VVVVJGQlN4NkpYaFltYkdybHEtalV0LUE?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_cancun-2"
+ },
+ {
   "d": "2026-12-03",
   "h": "",
   "ts": "2026-12-03T12:00:00-06:00",
@@ -15,6 +157,10 @@
    {
     "n": "PostaMx",
     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWdVSTVXdmpHLThFNUg3dU91V0tRTS1SZDlZOHBmTjlkeFNDbGJJQjNVZF9rbllFQnBMYzVsajh5N1haZVdXbkt6RG9mX2M1Y2hwalBOTjM1VU4wVDRiUzBNSXhfWWwxTFBmaWM4U1g1Nm1aYlJwbHJhTlRweUxweXcwelNRZm9FcTh3Sno1dkMwUjFSd3dFV1I2YThPTnBTQnVQbGpQUElacTDSAasBQVVfeXFMT2lnVUk1V3ZqRy04RTVIN3VPdVdLUU0tUmQ5WThwZk45ZHhTQ2xiSUIzVWRfa25ZRUJwTGM1bGo4eTdYWmVXV25LekRvZl9jNWNocGpQTk4zNVVOMFQ0YlMwTUl4X1lsMUxQZmljOFNYNTZtWmJScGxyYU5UcHlMcHl3MHpTUWZvRXE4d0p6NXZDMFIxUnd3RVdSNmE4T05wU0J1UGxqUFBJWnEw?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGZxcE1SYXVhYU9yMWpGcWtOMjd2dnRkdGlZQlJ1RUFzT01RTEJ0dmVnODgtMWJBNFVJRkFWdzFvMm5JTklMN3pBZFBRZW1xNzluWGIwQWtGNTdaQjQ1a1FZRTJjTFlRZ3llMDJNLU9RU1FyaVlKT1o0WG1Qa05wYVRJTlFUOTU1SFYwamtCTDd4eXFBNGI5US1zRUliSkN5aUFBcERaOGtqLU9vOW1rcGh5WQ?oc=5"
    }
   ],
   "creado": "2026-12-04T07:45:59Z",
@@ -112,6 +258,61 @@
   "creado": "2026-12-04T07:45:59Z",
   "metodo": "reglas",
   "id": "2026-12-03_merida"
+ },
+ {
+  "d": "2026-12-03",
+  "h": "",
+  "ts": "2026-12-03T12:00:00-06:00",
+  "t": "Mujer mayor sufre caída y se golpea la cabeza en zona centro de Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUx3dWw2Z3JXNHJjTk1lb3I0RUFCMVo5VTJfUmQ4ZkdBSTd0SmYwTThYeF9aVEIyTmNCN2JEbzJGdkRQZk16QVYtTWVBVTYtazJJMl9MdmNMUXUyZTRkUXBxVVVzOGFiWnlGdHVxbDRSUlRtUnI2NXk0a05TMzNQODdmVmJvNnhyOE11V3lQWk83TGtqbXZoN0hYZzlXWmJjeXdGcnNsX2xQcnlDa1HSAbMBQVVfeXFMTXhMQ3E5U29zVHFvTWtwNXVtdEhpaTlwYzM2M0xDaHpCZy04ajBvRktjVVYtWE5ZVEI2M1Nfaml6d2NXb182OEw5N2NYTXpIbGw5X2ZXWkRkWV9iRldBa2xObnk1cHJiM05Ec2tnMXJ6cGhreHdodURhRjh5alhiYWxLVFFrcThHamx4UXR5d25ZOVc5eG9XNnVzTzVqeFBmaTR3ZjlNTjRSbTRYNTR1am9wcmM?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-03_campeche-2"
+ },
+ {
+  "d": "2026-12-03",
+  "h": "",
+  "ts": "2026-12-03T12:00:00-06:00",
+  "t": "Doble accidente sobre la carretera Kinchil - Tetiz, Yucatán.",
+  "p": "Carretera Kinchil - Tetiz",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUk9VZUk5TE5EOHljb3Y5a3ZkYXZSTGFaNDlaUGZmNnlDeWxramdFU1dNbkNhOHVwS0NTMGg2Rl9YcHQ5UFdjQU9EbW02OElNOTBCelZJUkEwNTdjbDRYcUNSSWdqRlRJT1pCS0lOSlFfYXpncEt5MzhLcjhPZjFVbWhUNFhKNC1ob2hoc3lRWGZsNkVDeE1xSGFIVHdkSzZfdGc?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "clave_lugar": "kinchil tetiz",
+  "id": "2026-12-03_carretera-kinchil-tetiz"
+ },
+ {
+  "d": "2026-12-03",
+  "h": "",
+  "ts": "2026-12-03T12:00:00-06:00",
+  "t": "Motociclistas de mandaditos recuperan moto robada y retienen a presunto ladrón en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQkVCRzlmbmJXaWtFOEx3czhld0dDblVKZXdUd0tFQ1ptMzdnLWdQM2h5dDZ0LUluS3hTVXRPbFk5Y1lQdnQ0ZmtRdWNRM2JzM3NyYWFNVzFGSTRQUFA5SC1TYXpuR2dETkxJc2tFMUtiLV94YzVTX0VWRlRRcU5jYkRVUHBfcDZBSFJPYlNCaWhCQTNMbWpheGxfS0ZTeDBDcndwRk40RzlLcHRpcDlLVnVCTU1RcGFTdl9yMkNGck9fVkZYQTQzdFUwdi1EUUVYYjlXVDh5RzFLdGs4eEFDMW5Kc9IB6AFBVV95cUxQVWhuNVY3SzRCbmktNXhYODFCN1Q3bDEtU0lmR0FYb0diVW1pNTBrek40ZkhSZktQRnhtMHppajJZZk5GSVZmM0dLZ2xva1ZadVdxRGZTdEtWX09OMmJOMUx1V0tNVXQzcnRvWUFOYVR3X0d4TlN6TlpTVjZvVmc4UVB2Z3Jncmc5S2FCdXhoZXBnTkl3OHVlQ2xNRk9uNV84MUNnSEk0M3ZYUElJQ1lCYmR3VDYzQ0tJMnpQbzZoNERlZFBhM2V3NmtqdWNPOGcwRzZnd0JMTG15Y0hyR2Z1NFByR1hpVEFo?oc=5"
+   }
+  ],
+  "creado": "2026-12-04T16:52:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-03_ciudad-del-carmen"
  },
  {
   "d": "2026-12-03",
