@@ -27,6 +27,29 @@
   "sev": "fatal"
  },
  {
+  "d": "2026-12-05",
+  "h": "",
+  "ts": "2026-12-05T12:00:00-05:00",
+  "t": "¡última hora! ¿qué pasó en la avenida huayacán? reportan fuerte volcadura en cancún",
+  "p": "Avenida Huayacán, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Quintana Roo",
+    "u": "https://www.aztecaquintanaroo.com/trafico/que-paso-en-la-avenida-huayacan-reportan-fuerte-volcadura-en-cancun/"
+   }
+  ],
+  "creado": "2026-12-05T17:01:52Z",
+  "metodo": "reglas",
+  "clave_lugar": "huayacan",
+  "id": "2026-12-05_avenida-huayacan-cancun",
+  "lat": 21.11475,
+  "lon": -86.849434,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-04",
   "h": "",
   "ts": "2026-12-04T12:00:00-06:00",
