@@ -1,5 +1,32 @@
 [
  {
+  "d": "2026-12-05",
+  "h": "",
+  "ts": "2026-12-05T12:00:00-05:00",
+  "t": "Muere mujer y resulta lesionado motociclista en accidente sobre la avenida Colosio de Playa del Carmen",
+  "p": "Avenida Colosio, Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaHd1RXhDeUVVMXJyTklGMHBfVjltV0taVmdZZno3aUU5MWoxNHpQX1QyTllKS0o5NnAwWGc5SW5OX21iSDA0SVdWSDhxR2RUdl9TdXJ2anhpY2lYbFlPNTRlcmFzWDRJVW1wOXlaRWhHOFBJRjNiWVNGWjdUSkI0REp5aXlVRzJyVFZOeXAtMENrT3l2ZWZpc3U2U2xNem1TRDVKQ0U3YU5ZZkJmeTFjMjcwNF9FTmx6M1RmYU9zM1VvZ3VaMUJDdWtFbVJJUmpYdFgzbnAwTQ?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzN0RXN2MXpqZGFzcVhMQUZsSEx5QzhNeTVkbWxXeHo0WWpNTkJmdWtRVVBWWllraXpsRElmSUpXX3M0TVpUMWcwQ3ZVUG1lckYyLWtSUG1JZS1YWGFTV0hFRUw0Q1ZXNEt5dlhsc1YzQXdiem1HUGgyNEpTeTZPZFIwaVBnQXVRaklYVmRfaEFEUzY2V1lNNHd4S1J5Y0JoODVDWkRSaFlUMUR1d0Vxc3pjOUs2N28xTE9tUHVyUXFwWXN1OWhV?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "colosio",
+  "id": "2026-12-05_avenida-colosio-playa-del-carmen",
+  "lat": 20.638419,
+  "lon": -87.064016,
+  "pr": "tramo",
+  "sev": "fatal"
+ },
+ {
   "d": "2026-12-04",
   "h": "",
   "ts": "2026-12-04T12:00:00-06:00",

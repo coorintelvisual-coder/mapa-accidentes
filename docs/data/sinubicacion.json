@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-05",
+  "h": "",
+  "ts": "2026-12-05T12:00:00-05:00",
+  "t": "Fuerte choque por alcance deja un lesionado y daños millonarios en la salida a Chetumal, en FCP",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVDdtSHcwdHJ3ZTBYeVFUNUxOd05ycW9hRDFVQVU2Yk5YUnA3UVFycFhId3lkNm8yZXJmMTNnNFZ0R2hrOXQ0eDB3YXJJal8wZEJsSE9ZMHViSlBkR3B2OUVBeEc3UEM1X2w2SHZwN1NGSnZWT20tMDdCOHEyeHlNUU9mZ2IzdmNLUDRzcGl1UGVrMkZZYWRiUS1pamt1S1FoQnB5UzhSUjhsQ3hTZGpqQWp5TUFDVWp4WGNGNWFvVzU4ZGtfOEEyem5tZXZqdFFLVTZWRg?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-05_chetumal"
+ },
+ {
   "d": "2026-12-04",
   "h": "",
   "ts": "2026-12-04T12:00:00-06:00",
@@ -224,6 +242,85 @@
  {
   "d": "2026-12-04",
   "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Choque entre Tsuru y pipa de lácteos deja daños materiales en carretera Hopelchén-Xcupil",
+  "p": "Carretera Hopelchén-Xcupil",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdzUyR1RMd1pwSkhxV193UVlPOWc4ZjhLWU10bVk5MW85amhZWDlRazNKNEoyTDk4VU9hbkVKLXBpTlJpd1p0b2w5aGlQVHJOUmtzU3hkZm02S1BrRjlUaHBZdWlfVVVLYVVPb2JIMUR2MURXb25IQllIQnowcm9wQkxkRk93YkxRY1AybWNxMlJBd2xqYnFKcHhPYmVSWTJWbUMwTFNOZUpYUHZIMlV5RUFvV016Vk9kTy0xMzdLSHZ1dw?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3dFR1VtNXBKTElZRHpDTnNhMXZmeGhwckdFMGVaQ3ROOVpaajFkM2JWak9ib0I0d1pONVpBSzVLMGJjMFNUUGFPTnFMMWhreHZYVlBkczhMLUFlVWpaSTlUM1U2WTBoRnpPRUdCV2QxSjJ6cENHdHhsZnBBTnJ6c2x4U1ItXzYwTHhVa1R3UFdVQnNLSHQ0eks0ckF3YktDdEN3NUNzTmpkR2JS0gGyAUFVX3lxTE51Q0YzT24yeEp3UlZGX0hGeS1Wblgwd2lIdHNWaUxkeWpYTXltdGZNYkM5elUyc29LdmxlWG80TVBHZEJFQm5mVXRrY1A0NjRXVjJLZmM1ZzJoNzZVUVpncVMxYzBRc0lZdEhvbjhTcWNsQmZyOTV2aFJxR0Vrcmc4ZTRpMnJUT0dWTExMa053SnRJR01EV2FyQUxFaUdSWTJ4SjFFM1BVTEcxdEZldzJnUlE?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "hopelchen xcupil",
+  "id": "2026-12-04_carretera-hopelchen-xcupil"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Adulta mayor resulta lesionada tras tropezar con rampa en zona oscura",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeEx5V0dYYjAyajhHTlVfdUt3OF9kc0xUczJxMjROTk5ZNWVHcEVXU0pxMGs2NnhsQ3BibThXbVpUbG5NTTR2WVRvaF9ZaW9BTUNlc0RiY2hndUpaZ3B5T0szLTRobzVRaE5YTjE5bnFJR1FPT1p1YkJGT1JiX0FRWVNNaFV0YWVELURIODhHeWNNaVM3MjRUcWpfejI0c2w2Y1BhQUJlclBMRnBt?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_campeche-2"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "¡Se quedó rodando sin una rueda! Camioneta choca en la carretera Tizimín-Sucilá",
+  "p": "Carretera Tizimín-Sucilá",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWF9mcFc2ZTRCOU9tRVNBZnlKeGRYQkJQTnhOLWNKUkZkSjhvNnVsMWpTSllEa25INnA2Q1k0TGRSeG5pX0NCUkFkU09qdV9SU1ZMMFRQUS1nZ3JCNzRFRTl5RFh4em0tSE9vLTJkemtZZks2UnhVczVGN3Y3eTFGakVuU1BMZHRYeVNobkxwVHpVdnRJWkVOUkhOUWkxeTdUT1Y3ZGNXQXRiVVFfSXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "tizimin sucila",
+  "id": "2026-12-04_carretera-tizimin-sucila"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-06:00",
+  "t": "Estallido de Neumático Provoca Choque de Camioneta Contra Muro de Contención en Carretera Tizimín-Mérida",
+  "p": "Carretera Tizimín-Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaDdxTzlxdERxZ2JzV1pzYzRGQ1BzbkJUR3d3UzhlSXQzN2JDT0RhRVVfNXR2SzgzOUV1QV9rVUJocFUxc2ZRc29ZaUF0ZjVlblQ5YzAyYUdWQmRJOU5zb3RVdlV5ZzhUYVBna0hRSHFpOHluYkMwVHdQbzZMdEVOOTZabXlxenZIdkVBWHRiTDdobzg1UF9XNVNySXRoY2ZVcXNGLWZaMkhxMm5xVVAzc0pBdTktQkV0UW1weGRLYWR5Z1BhM25NXzAwdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "tizimin merida",
+  "id": "2026-12-04_carretera-tizimin-merida"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
   "ts": "2026-12-04T12:00:00-05:00",
   "t": "Choque deja daños materiales en Playa del Carmen",
   "p": "Playa del Carmen",
@@ -245,6 +342,10 @@
    {
     "n": "Caribe Peninsular",
     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PTlgycy15UFRKXzJFdEVGeEc1dFQ1elplc296azJCVEo3Ny1rdDl3MHh4X3hRRGlmS0pnZkhVSmhENXkzdUYyTkYxdV9xWVpJeWRsazBtSjVseHZrOUVVWFU4Qy16Y1BKM2UxMXA3UHNidkF4NUtLRGZR?oc=5"
+   },
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHVyeE5JNW9VZ2dWczdZdTZmcUpxSDJUc3RPc29HRUNON09GbDFLNkpMRG5Bb0hHSmJSLWtCSnVEUE1fZjJjVFJXODJOV2NudGJrN1F1MEhIcU9iYW8tMW96RmpqVjhyVHUzU3BwM3hYQWlOOVB0Q2NQc3M5MThTd1k1N2llRHVjYW15UzdyUUQ?oc=5"
    }
   ],
   "creado": "2026-12-04T16:52:02Z",
@@ -271,6 +372,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0xlZW82U0JIQXZIVXNKYTdaWkVGU2dMZFgzQU1fUFhSbDlOWUdqY213d09MQ0k4RWhiY0hWeENEdUhibUhRLXhOTU5fOXJEUjRmbFJvMEhlWnZha1NSdlVrM1hlOVpSYk94RkJ1VVVlSGhSaHVhYWhQZGNYRHpualVxY0ktVW16MmM5b3Y2SDV5UmpscU1ZVzNTcnhReHZ2MkZpY3F6Ni1iWk1hSUFXa00zdVFKSXRvRVBHUk9UdzNjRTBQbEd2eUVlb2HSAcwBQVVfeXFMTkdMZWVvNlNCSEF2SFVzSmE3WlpFRlNnTGRYM0FNX1BYUmw5TllHamNtd3dPTENJOEVoYmNIVnhDRHVIYm1IUS14Tk1OXzlyRFI0ZmxSbzBIZVp2YWtTUnZVazNYZTlaUmJPeEZCdVVVZUhoUmh1YWFoUGRjWER6bmpVcWNJLVVtejJjOW92Nkg1eVJqbHFNWVczU3J4UXh2djJGaWNxejYtYlpNYUlBV2tNM3VRSkl0b0VQR1JPVHczY0UwUGxHdnlFZW9h?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd2dPZUVZR2RENGFlQW1NakNsRUQ4TDQ2Y3BTTnJoU25BZlFSXy1KcGp3WWJJdmZ4TjByalVHSHktRWhJOTZvaWljVV9lQ1ptenBtbWFBVl9sU2lvMlFDckxiRXZwRXl3RTJkcDVscmtzZ1JEdEZXbk0xRUFFYWVlSnE3ckpsOHNsQk9uOVN0RThwQVh0TTV2ZXJWZjF0SnlWYTROTWZWSmxvMFhmeEdiUGpkYU1vcFI2N1FQUGFfTk9IZw?oc=5"
    }
   ],
   "creado": "2026-12-04T16:52:02Z",
@@ -392,6 +497,43 @@
   "creado": "2026-12-04T23:47:26Z",
   "metodo": "reglas",
   "id": "2026-12-04_cancun-5"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Motociclista se impacta contra un Mazda y su acompañante resulta lesionada en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHByWlprcFlOUlJSSFZscXVoWlpsdFFKdFU5TU5mbHRsaWxMSHBTaVhCZnItaXBmLXVfR3lZMnUyWWJieWNQUmMtdVNfYTBLc3NWdzhRejdvY3NGMXZja2hGMzJJRGdMdms4eWpEbTJ1LTJwVUFYMVl5Mk9KWWpRYWFNOXFHUHI0bi0wNklhZ01rcHd1YnBzVHhWNmRDNVdSZ0I2MHlmUHZnZHV6ZDIxLTVzWDNCZ3RYQVNR?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-04_chetumal"
+ },
+ {
+  "d": "2026-12-04",
+  "h": "",
+  "ts": "2026-12-04T12:00:00-05:00",
+  "t": "Accidente genera alerta vial en carretera ChetumalBacalar",
+  "p": "Carretera Chetumal–Bacalar",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUdiUTc3RHpEYW42RU1kSjd2MktXczBRQ1V5d3BuWFJpcU1OSmx3RGc2SmZnWTd5TzBKa1Zjb3ZscXRMR1EyQ0JJZ044UlkwNWxrTEhfVUEzRHN6MHlueXAxTEgyLTN2QTVkQ21oN3VaZXNmWEJwd3gxSklWM3d4WmUzemlSTk16UnRDWHhn0gGWAUFVX3lxTE5zR3pLd2xWcVRmdnVLYUc3UjhSN180amhLUVJETXAxRUxKSnRYeDZpcUQtQlAyalRXM3hMVWxuVnI4LWJjZFBhSkMyalplNlhxWnAzTGtjQVFoUkV5YWx2SzUtNTh5Z0pGd2hDUC1PTDhhMDVBNG1ZRHVvb2YySEVtNVZsNGdWcF9xcXRYZXhjUU9DMzhiZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-05T07:27:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "chetumal bacalar",
+  "id": "2026-12-04_carretera-chetumal-bacalar"
  },
  {
   "d": "2026-12-03",
