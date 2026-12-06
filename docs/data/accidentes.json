@@ -1,5 +1,50 @@
 [
  {
+  "d": "2026-12-06",
+  "h": "",
+  "ts": "2026-12-06T12:00:00-06:00",
+  "t": "Choque múltiple deja tres vehículos dañados en fraccionamiento de Mérida",
+  "p": "Fraccionamiento, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2tyNVZZRFNfeTFOUUptZXJEc09hdWRyazFCa0FKV3AzOWdleDJFLUtVMXZIRzFaQnl3V0Q1UGxiTEhweVNjWXZtV3J5NDdwWFlaYjZENURpVlFEQy14SlVZQVdDb3BGVzFVaFotSHV4bDhNSU9pMWFqTXVYeXB2U1o0MlBsUGFuUmFyQ3VlVVpjcnRIalNKbzJxYjdsOFpsb0lJT1JkelUtUFY1OFAwZ05mdUNScDQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-06T21:45:44Z",
+  "metodo": "reglas",
+  "id": "2026-12-06_fraccionamiento-merida",
+  "lat": 20.986587,
+  "lon": -89.549472,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-06",
+  "h": "",
+  "ts": "2026-12-06T12:00:00-05:00",
+  "t": "Hallan a hombre herido en avenida López Portillo de Cancún",
+  "p": "Avenida López Portillo, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Verdad Noticias",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14c2FCOU5fVlkwUlZoQWJ2LV9uVWthenF0MkJIWWlYcjVjODdicWRSR1QwWU44QWJJVXY3T3JrZ0RGOGVRSFVCTjk4Nk4xS25KM2tYWjdwUExNMUptTnhhTnJtMUJFWjBROVpOWUFPSUI4d1dyeFpUcS1UQUlHQdIBhgFBVV95cUxOYWtLVkFoa2FJZVhBVUhxcVRoVWUzcDBhdFVVTkpNTXBrN1NjbXRMNkJwa3dza29Odjc1V0ZBQ0RIWGs1RWl3MUZOSk12Mm8zR1NCR3hqWFFZcEE5NTlzcjgwbFBPRGxLYXNpZTU0NFFxenB6WEt1eEw4TmE4UW1WM2MtYXA2Zw?oc=5"
+   }
+  ],
+  "creado": "2026-12-06T21:45:44Z",
+  "metodo": "reglas",
+  "clave_lugar": "lopez portillo",
+  "id": "2026-12-06_avenida-lopez-portillo-cancun",
+  "lat": 21.150418,
+  "lon": -86.874437,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-05",
   "h": "",
   "ts": "2026-12-05T12:00:00-05:00",
@@ -2044,50 +2089,5 @@
   "lon": -86.881346,
   "pr": "colonia",
   "sev": "les"
- },
- {
-  "d": "2026-11-01",
-  "h": "",
-  "ts": "2026-11-01T12:00:00-06:00",
-  "t": "Trágica noche de Halloween: atropellan a hombre que dormía en la calle en Mérida",
-  "p": "Calle, Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc0dqbHBwYmVxdFFaRXRNVWZnb0trWXVyVGF0WmcwSEtLVmVRNWY2NjhJWW5Ya2pZMXFIejdjdUdDR3RuazZZbDNWdzU5aEZ6QXJsR1ZqNVpZZkdIM1ZvcGVTNjJxeFRRZHM4WE96dDhlaXNJT19kaEx0U3I5RzZrSlhEREFDQm1adEYtemJsUTN3YlpKZmltcEFYV3ZvRWdhWHpUdURvN1lMNEkzZTFLRw?oc=5"
-   }
-  ],
-  "creado": "2026-11-02T00:37:05Z",
-  "metodo": "reglas",
-  "id": "2026-11-01_calle-merida",
-  "lat": 20.959681,
-  "lon": -89.646705,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-01",
-  "h": "",
-  "ts": "2026-11-01T12:00:00-05:00",
-  "t": "Conductor volcó su automóvil tras chocar un coche estacionado en la avenida José López Portillo de Cancún",
-  "p": "Avenida José López Portillo, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNEpsMG9NRHphcDRPV2dBWmI5c1Nvb2p4OEhhQ1NvWnJxVFR1MnJISng5em1LNmdfb3hWNk1odFJRbV9qeXoxN2lFeHZWOUgxUkxlSzIxcHppXy1tTFBIRy1TdlZDVUVWSlljRWJUcGJRY2FmN3ljZ2NIRzF1cG5JXzMxWHRDYlI2OW81eXY3bDBZUHBFcUdEelR4RUZYNWpOYmFUNFRTajI3bXFyYk9vZXRQbjRUZElzYko4aXJoOThRTTczNnc1RWRLbjNoWkZxNC1XVkhkUTJXUy1KY0VQQk04QdIB4wFBVV95cUxNNEpsMG9NRHphcDRPV2dBWmI5c1Nvb2p4OEhhQ1NvWnJxVFR1MnJISng5em1LNmdfb3hWNk1odFJRbV9qeXoxN2lFeHZWOUgxUkxlSzIxcHppXy1tTFBIRy1TdlZDVUVWSlljRWJUcGJRY2FmN3ljZ2NIRzF1cG5JXzMxWHRDYlI2OW81eXY3bDBZUHBFcUdEelR4RUZYNWpOYmFUNFRTajI3bXFyYk9vZXRQbjRUZElzYko4aXJoOThRTTczNnc1RWRLbjNoWkZxNC1XVkhkUTJXUy1KY0VQQk04QQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-01T16:44:40Z",
-  "metodo": "reglas",
-  "clave_lugar": "jose lopez portillo",
-  "id": "2026-11-01_avenida-jose-lopez-portillo-cancun",
-  "lat": 21.109123,
-  "lon": -86.957296,
-  "pr": "tramo",
-  "sev": "sd"
  }
 ]
