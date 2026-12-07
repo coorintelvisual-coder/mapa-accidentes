@@ -1,5 +1,140 @@
 [
  {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-06:00",
+  "t": "Choque contra Camioneta Estacionada Provoca Volcadura y Deja a una Conductora Lesionada en Tizimín",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNzV0RTFKU3RMZlRZZUt3eTktbDZvTnZ4VXFFSXE0bnVtazJTVUM1MjR3aFQxQkxuclN1MWJCRHRMeDJadDVYU1JPY3FCY1RrR0QzTGFySnpLenpWelpSSFB0TWhnWVM5MFhKaGdOQzI5OWFFdTF3c3ZOQlQ3aU9VeWdmNTNQc293QU1yVDFOdDRCZEdiSmh3eE04UG5lUUVFR1NlQUl6d0pRZXpYcUlWNnM3LVNodUJmY0tCSUYzTF8yLTA?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_tizimin"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-06:00",
+  "t": "Muere adulto mayor por incendio de colchón en Dzidzantún, Yucatán",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHRLUDFLQU5RQzV2Y0JhQ3ZnTm5HUFM5dm1nVDJ3SjVHVURVR1JhRnpHLVpySkVwenV2Z1NYLWFaM3hBRHNfblFkNVp0XzNKdmw2LTAxSXEzT04wY1QzczhHTlFvRjFYb0JXSmNpQVNNdXoyT3NEWWY3dUhEazdVY1FJTVRyTTNPRjRJaWJlTm5XYTRCYThCcUx4UGtFRmdYTlV5WS1Bbm9xbGFiTllZbdIBtgFBVV95cUxQbGFmb2dRWTJITTU4aEtNRkpVMTdudXlHRjZFbC10VnJlYUVNN1hlUTlNMllFOXNkN01RZzlZY1JSMG8wSHNCVXB0TVg4THdyekRiTTlpa3hkckdPaWRLLTZabThwaFF3bm5BVG4yR3ZkQTlCMV9SMThnUXd6a2EtTF9LY3k3bHVPczNiVDlfemF6Um9RamcxOWFZX3lMNnFNTG5mMExmMFZ2MHBoOUVtdE1GZGpLQQ?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdE9RaU9vV3gzY01YLUpEMmFlN2swZ3EtZkt0M1J6aHVodHMtVURuNXRILUp2SmVrU3ZMaTR6OTB0UzlCRENhLXVRQlBZWldCUFRTemJKdlFaWGRCeHBDeXpSVGpXOXYwNU5QVkVFOElkLUxVYWdDZXNabV9LRzZFZXFhOU5rUFloUndRNFo4QUJCOU5NMENmREFWaHBDbk1HN19WNjZVQ2lvcnduMXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_muere-adulto-mayor-por-incendio-de-colchon-en-dz"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-06:00",
+  "t": "Motociclistas en Yucatán, el casco certificado puede marcar la diferencia entre vivir y morir",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Mi Punto de Vista",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGY3Yl9UYVRnMEYzYi00YW14LThyV1g0LXRWWWNoQTkyNHo0T2x3YVBJc2tSOUlnSjlJTHZiaTFDaXBLLVplVXJndExkc0paRFl4VnprTHFwOG1CenhEc0o3STFhUXpNS2tGUXpGQUtrZzh2bDZaaGJlVjA1S1FoSk1lMERiemVKeG9jN20xUHpNSzlqclBmT0wzZThMMzNTZHpTTExhZVNQWkQ3RzNlZWNwc3lkTXVGcFJWcC1VV1JVLUEyWXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_motociclistas-en-yucatan-el-casco-certificado-pu"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-05:00",
+  "t": "Muere ciclista tras ser arrollado por una motocicleta en Javier Rojo Gómez, Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWU9RLTJDdlRwOEdEVmE3RkM0TUI5WkNfY041SUNKdGdaemtPN20xcXNRM0F6a2YzSldXbnhNWHZBdHVIYUZZOFJaZC04VERINFRYZWNoYUlfY0VpN3RFOWlibTd5WDQycTYyck54M2VmZmZMYThLODBTcS1zVVF2Yy1RQW9MUmJuMHZab1kxbklJaVhaM0R2Y3VQdXNLdmdSeXdIbFBSQ3U3emNHZEhZSWlyMEhqRE5VY0ZNcG93RVRVT1BjRkHSAcsBQVVfeXFMT0FsdWQ1QzU5cnh0MmRoeVRHVkJGM3l2QXU1TTd3Zk9GMFdrX3BYREVLSVpMM2wtTktRQ3N0SnQwMTl5ZTN1WjRUMWJwbnliSDQzUXVYblFjWmR4MUh5empncTBzMUUwb0JLM2hTRVRvVVp1UWYwZGFmTk1MZEVzMHFHUEhlODFXX3IwLVNQZHRvRTlJdGdRRThSUU1KSDBvSENKSXJYS2lIZlVWRVM5LThRT0dOcGVCX1IyZzduZmdxQXVwSVJKQnZSMDA?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_chetumal"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-05:00",
+  "t": "Patrulla atropella a motociclista en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTkgzd0FoTURIQjhRVk04UjZYYkc4UXFUYmQyQzhYLV9zckx3VWJEWUxzUDhUQ081TExrRmFpOEZzV253ek9jR2d3UnctRDY4T0VHU20ydDJQR21qYTJCQ3pJZms1RUk2WXZ0M2lDNmhzckhVRGJzNnNFanRNWHlramk4S0RCczTSAY8BQVVfeXFMUGY2VFpKdzBFbzd4MDR5Vl9pWGhSWlBpeFVRWDg3aDg4UzYwLVlxZVZ5ZjhTbTRfVTdqVG0zNnFMNlpjbzk4SGZMRGxnWVIzRVJyZG1mNkdVcW0wVkUxb1liSUI2WTRUM19VbUNmSTlOVmk3SnA2NmY2dlJXdFpRRnBkQV9QWnNUR1lwa0FJWXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-05:00",
+  "t": "Mujer herida en accidente en la avenida Chiit de Playa del Carmen",
+  "p": "Avenida Chiit, Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjVsQlZ1cDRlSkRFOGtPLXdaTVgydlRWZllEd3Y2SVozTDU2VkpTYVRwVXREeWhFSTVpZGxpUExoU0dRS0lwQXFROTRUak1nVXVuT25ia2VnLVhlZ1B1QW9SWll3cXNiUEd4U0dLRnJxY0pnQ0VkWGlQeDh5bUJGbjA1Y1plcXh0NGtKQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "clave_lugar": "chiit",
+  "id": "2026-12-07_avenida-chiit-playa-del-carmen"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-05:00",
+  "t": "Localizan a un joven ahogado en Playa Delfines de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoTnVjUTJtWHZxekp6NGRQdW1WdTRTaFh2Tml0cWtNWTNvRkRrX0U2SUdDcm1oMHJKQ0YyUzg5a1ppcjE5Rm5xYzJwZDN4YlZmdzVSU1NSVlR6UHBEaGlNZWxrMHpZS1dV?oc=5"
+   },
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3psZFN1WVMxM2h3WjVhdDJXRDVrdDg1MU01b0JmWV9pV0EtZWNmWm43Yk5VeFczSFBuRVdfc3pDV2dJU0N0ejIzdFJsaThCSzUtRmluaURFeE9Gb1dqQ2h1WEtXRE1BQm1IZFB4WkRncnBlYWU0VEVTc1VJTkRhSnpkTWRpbGdBQWlrLXZCOVVBWFBI?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_cancun"
+ },
+ {
   "d": "2026-12-06",
   "h": "",
   "ts": "2026-12-06T12:00:00-06:00",
@@ -11,6 +146,10 @@
    {
     "n": "Sol Yucatán",
     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zejhwZGZwbWlVTF9zSV8xUXJYQUxFRlgyeDZzUDZHSVd4MVpKS1BHeTV0QXQ5TVV0bGRQdTN5QXpGUmRVNjZyOXZFdi1DTUt3UGRGc2hHNkpNTzZwNzRzWlVGN0QzT05BTFUxYzVHNWd5ZG90YXlON1oycWM?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUozS0VqdWdEcGJqOENhUVJmQ2ZEYW1XUHVtejJDTThaVGNFM2xDY2YxMU1YYnNFMnJNQ2d5cjBmNi00dEE3RXV2NWFnT0lxYUxXamRfRGlmMnM4dVBkZlRrbGxyX0NwNThUZ05LcFl0WEp3d2hRSjlGVWEtRFNqR21jXzJ6enlhd1BGdldoN3BOcDBEZ0ZQVl92MWtCMUNwZkVSc1MxSUFZZzhmWEI0VE1ra3ljcm_SAbwBQVVfeXFMTklaMzZ2ZmNKdS12Z20yWFhiaFlGWTVndFJqZmxqM015M1BCTkpUX2JKVmpxRmJzM1pQMlF5OFZOUlhlcmMyM1poN0Uzdnc3SHBrMDFCZTJXS2JEUE5rakd5VlEyenVWOUktcURnYVhqNEZ2VDhGOFlXTEpIT1RRRGdWSG0yM2NwNm5NWTlrclh6aDhORUtZUzE1aWZJTUViSzNERjBRMGxfbmRfQ0ZDZjFxOUs0MGNHSDFjZDc?oc=5"
    }
   ],
   "creado": "2026-12-06T21:45:44Z",
@@ -154,6 +293,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOanc3Q1Vvc3dHNk8xZXhMYTc0dTBMZnVzVE82eGxoanZiNkFHenNkVjRnSEdHZ241U0JCZWw3M1MwR3lnV1NGWjY5MFo2eWZRZFVYSnBkZ1Q1UTk0NHI4dllfdm1QZmhjYjNRWGFwYXFPeVc3ZVJiUmFNaFBobk9lejlhTUpMa085bFRVRHBtS0NiUVhFbzhnRGlKVTBXc2pPOFA0LWR2bW83T0YzcEtMd1ZtRzh4MFoxaU51MmVZUkZxZnRZdUZRNNIBzgFBVV95cUxPRHdfc1NSRGNoZ2hIUGRzVjc2aTg5LWs0MTVGWFhnYi1XcVd4bG1aWEppbzRKVFZkOEhUT29ha1VIVDVKUWFJeHNPdXlnTGczRTNUbTk2cXBlUnQwU0VpUFl2VmlLWmdMcEhYMFNwTVZ6bXlMOXU3SUgyX1RmeFBPbmtiSXoxT0RBeWhHVVhMVkRVdWNNWXpxM2EtblMxS1dHdnVrbW9NZllpSG8wYnpMZUpURmZMdFRUWXR1eWR1MFUtTU5sY056U1ZJWDFsZw?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZllpVi1hX1J0UTNIRWdLUlhCSUJLUWpiLVpZdTZXVmZfb2xyQVcweGVRVHRTdndxZ3EyTkxnUDFXTU5tQ1lOUjZuNkVndTROMDlsMU92ZHpnWEI1MzZhLXcwRW9XeDRMeFIyUDhoSDlKTzhxelZUNVVpaEZCZ19UMnp4OFJXa2h0RHpIb3lYOGlxUDZpajNYYkI4Wm1IM0dET0ZPdVdoeERWOGZkcWpJOFlKSld6TFhCc25mcFIzSQ?oc=5"
    }
   ],
   "creado": "2026-12-06T21:45:44Z",

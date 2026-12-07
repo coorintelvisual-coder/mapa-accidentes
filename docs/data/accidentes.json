@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-05:00",
+  "t": "Bomberos sofocaron incendio de un automóvil en la Supermanzana 64 de Cancún",
+  "p": "Supermanzana 64, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWlvSmF6Q2dnZEY4dFRVZjhnRTlLN01Ecmp0cVV6dmt0bGY1YWhvNWhPX2t3VnJzeVBCTW1sVUs1Qmg1SFZ5anZ2TTd5RlhvRlRDOXNBVFZaZjBkS1VGelFva1pXUmZvMXNVUTR0cjlOWGYydnczV0tycmFYVW1jcTRxVG9lN3Z3NS03a29MUV9ueWFkZExwMFl5Mm9FV2RrVFdvYlhqcGVaYzBCRGNjck9DMzBzd9IBuwFBVV95cUxPRHpoR0lxS0Q0VDR6MldmRk1hc1ItclJIb1d1azhlaVBDWmp0Y2RmR0drcTVBWEFvbDRJNGlycmJxZFBERkRidXlwT19CSFhQbi1rOEhjVmRGZ2VrTW8xdXhraTJtU3hTa3BsTHZTYWpKOXlOUC1BUHkyRFVWNWN2NlJMNmhNc3pwZHJwSlhXLUprMC1NY0pyaUlGektXMVI0XzFfX0tRN3Ayazd6OU9fNG9MaW82dVNNLUZN?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T15:01:09Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 64",
+  "id": "2026-12-07_supermanzana-64-cancun",
+  "lat": 21.175041,
+  "lon": -86.82077,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-06",
   "h": "",
   "ts": "2026-12-06T12:00:00-06:00",
@@ -33,6 +56,10 @@
    {
     "n": "La Verdad Noticias",
     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14c2FCOU5fVlkwUlZoQWJ2LV9uVWthenF0MkJIWWlYcjVjODdicWRSR1QwWU44QWJJVXY3T3JrZ0RGOGVRSFVCTjk4Nk4xS25KM2tYWjdwUExNMUptTnhhTnJtMUJFWjBROVpOWUFPSUI4d1dyeFpUcS1UQUlHQdIBhgFBVV95cUxOYWtLVkFoa2FJZVhBVUhxcVRoVWUzcDBhdFVVTkpNTXBrN1NjbXRMNkJwa3dza29Odjc1V0ZBQ0RIWGs1RWl3MUZOSk12Mm8zR1NCR3hqWFFZcEE5NTlzcjgwbFBPRGxLYXNpZTU0NFFxenB6WEt1eEw4TmE4UW1WM2MtYXA2Zw?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHZBazBZYnlaNExfa3ZPRWhZM2w5NzlEQmxoZXNZb1RxVmdfQ2xEckRJMnRpVURhNXlQcC1KOVNObFc0UlNUbVM2QWdvMEZSTUI5dTdaTHNoZlpvb3hSV3BzTmt4SWFiT1o0aExTam0yMnJncEFiWkZ4aF9Dbi1TZG9CdmZJc2dBTjg1aVVkVlRPNHJ3cno0TXhSOEg3LW9nMjZGeWR2eTEzeFRuWnQ1REExZ0dwRzBrQlAzQVln?oc=5"
    }
   ],
   "creado": "2026-12-06T21:45:44Z",
