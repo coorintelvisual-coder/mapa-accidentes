@@ -119,6 +119,32 @@
  {
   "d": "2026-12-06",
   "h": "",
+  "ts": "2026-12-06T12:00:00-06:00",
+  "t": "Volador de pirotecnia provoca incendio en predio de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Diario de Coahuila",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVlLbklFOUl5ZEljZVdTSjdFSmJnTTFFWktwOE1PQkliNDkxVzFYOTJ4aXpIR0U3MW9oOTNucHgzeV91SkRaVHk1TU5UZVpRM0JCQU1OODAwckRfYlBtRUp6RTg3dld3ZHZKcTNDNnZKbkRTdFlYV3ExcW9EQS12RU1fVEkyT3B0bkN5LUVZeVV3R05sY1N5em01Yjd6RWNyOGd6Y2hTYw?oc=5"
+   },
+   {
+    "n": "El Informador",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjFyaGFwLTd4dnZON3ZEaDZxRG5GV3diM0lZMnRsMXNYcnJ5aFFnWVJfLWR5X0VfOTl5bTI1MTBTcnA1SGkyNDZOanJKcWFINTl2YjlER1QzUVBoQVZlMXlzVnRXZ2p3a29oYVlXY0t6TklJbDItTW9pREpjX3FFX3hiWllaWTUyT3ZuVkNmRk1LcmFTMTZhVFBrZkJhclp0RVlUbTNxNUJTbmswZlpBR3o1dzBkSkZBOHfSAb8BQVVfeXFMTVBVRUtJZklRZ2otRVNhWnFpemw2THM2Uks5VDlENTRUSlFDNXFMWEZQdG1mMWQ5WExnc29MZFFhcmVuTDRLRUJJOVRpR1dwZDY5VEU2VGhpUUNlN3lNd1k0NXp4ZnpmUWhXM0M2Q0VWM0E0S0J2Tm1WWXBWQmVWamRTSDE5eGh5eTFaVzZqb1cxTVBwVlJrbkFURlRkRGpnc01fUEFVTndPc0k2YjdTMVNvZnNOMjJ0Y0ZKUTg0Sk0?oc=5"
+   },
+   {
+    "n": "El Universal",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY28xMlliODNVeEhhcXItTVVHODFHelVZN04wM01JLXEyVGx5LVVNblhCYmpQQ1hTd2xvUE9HZ19MdHJnNjJkbXU2aURUQXhZYXVyamdRNkRUeVc3cWpOS0VUSG9CSzRiSkI5VjF4Q0xHQ0gzSmEtWlp0R3lLN1Q0RWZzdE42OEpEVTQtU0hPTzdaWjQ1ckxzS2kxUTdwOGdHQWZELXdOOFRPS2lHQUJUenpzX0FZNG53TF9seGpHMG91OVVGUk1idVdzZzZmZkE3MThRcFdvNNIB6wFBVV95cUxPSS1tVkM2NlpQem1nanE3eG1IVmZpLW5URXFDSGhuTDdCMzhobHB5QlNLbGNYZXFESDFJTENMN2p6YTN2Sm9ESWVpNjItanp3cmUwLTdRdjc1Mm5lZmZrT3RSdmczNDhFbEc2RlI4YlRUWVpNZExzc1hSYXVlLVpET0ZzN1dfVjZ1SkpFaU8xdlNLWC1rUEgxalphbFNzbTRqaVF0d3dWcWpCU0lNbWpDOHlKOGZPWHVlUTJUeUNqSXl4bHF0SVVfRndHWDVKSjlKOVVyTVZ2TVBhQlZzc0FtVXdNaThRdkh2VkNz?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T03:17:13Z",
+  "metodo": "reglas",
+  "id": "2026-12-06_merida-2"
+ },
+ {
+  "d": "2026-12-06",
+  "h": "",
   "ts": "2026-12-06T12:00:00-05:00",
   "t": "Trasladan a mujer a un hospital tras sufrir un accidente en Villas del Sol de Playa del Carmen",
   "p": "Playa del Carmen",
@@ -209,6 +235,78 @@
   "creado": "2026-12-06T21:45:44Z",
   "metodo": "reglas",
   "id": "2026-12-06_playa-del-carmen-2"
+ },
+ {
+  "d": "2026-12-06",
+  "h": "",
+  "ts": "2026-12-06T12:00:00-05:00",
+  "t": "Hombre que paseaba tres perros fue atropellado en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdlZPSV9DTHpqdndleFVhV25pX05GcjhHVnM3WVpoM1lMQUt4ZjBKT2RwOF9Fdk1PZXFwOXVaaFYwOWRacmxoRTVZUEVRaldleHdGNWYtMGdhNzBPMTQwTGpoc2R1MkJ2b0w1UG1TTGJMdEtETWY4aVdxUkRFa3FNSGRJOUgtMEh5dFlvb2dudnlONEk3VjkwVzMzbVpUaVotYkFDZlo3MUlZQmJOVTNV?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T03:17:13Z",
+  "metodo": "reglas",
+  "id": "2026-12-06_playa-del-carmen-3"
+ },
+ {
+  "d": "2026-12-06",
+  "h": "",
+  "ts": "2026-12-06T12:00:00-05:00",
+  "t": "Somnolencia al volante provoca choque de mototaxi en Villas del Sol",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDMzcElDbVkyMFJ1cXNVRVV1czI2Ty12SjJMcGdueUptRkU5dnJUTnV4WXJiazYtRzVnczZPNG9ZWWJOdjdzT0FJbTZlblBJUG5ZZVJPU1hDaXpiU05mNWR1ZFdNdVcxaFl4dTBiOHBPZ1ZJTDZ2X0dteXRkcFVDWHpzcktnU1RrWm1UTF9udlA0VVRHUGxkejNR0gGiAUFVX3lxTE5uOHNRWGVMNHNKQl9xNjB1MDNSTmR3eVkyZDNWTERBc1pZM1FRcnN5a1BHX0JndWdmTE9uQWZaeURkdFg4YkJPVy10ZTYzRmZrZTFTR0RuU2R0UG1oRnVKM3U5NUtCZXR3TklCNFRRSS0zYXd2Sm1TbmVyUnV0VmQ1UUhLcnNCemIyZmFwUllodTZYN1pwM2pkSk16SURKdmRZQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T03:17:13Z",
+  "metodo": "reglas",
+  "id": "2026-12-06_somnolencia-al-volante-provoca-choque-de-mototax"
+ },
+ {
+  "d": "2026-12-06",
+  "h": "",
+  "ts": "2026-12-06T12:00:00-05:00",
+  "t": "Rescatan a Perrita y sus Cachorros tras Reporte de Grave Abandono en Cancún - Diario CAMBIO 22 - Península Lib",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUJQRjItY2tFMVAxV1k0eEo2cDNEb29DS1ptX3VrbXg2aEV1UVRRZnl1b3lSWC0zMjhzU3h2ZTRMdE5LZk5GQjd1YTF0eXpHS29aOE5RRVBCa0Fpd1JXM05UczF6dDRRaXYyMHhYQ3p2ZGVvTmFRTXhrdUNPYzJGWVFZbkpXQUliRm9lb2FlWWhkb2IwS1BidFFIOEdLVF92X0tZZA?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T03:17:13Z",
+  "metodo": "reglas",
+  "id": "2026-12-06_cancun-3"
+ },
+ {
+  "d": "2026-12-06",
+  "h": "",
+  "ts": "2026-12-06T12:00:00-05:00",
+  "t": "Condcutor no respeta el alto y termina chocando contra otro vehículo en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFlQeHVFYkNFM3l6c2JUdmRJT0lYVFl2SlpGUHRjSmVNREMtTHFYODgyZjBhd1B0ZVhvVVNHLURJcVJIbHJIaTlPekJOb09XTHdNUVBTYmZHMEVZUFV0VGZXZG9qQ0FhVm1jb1BObzE4OE05YTllUlMzb0RSRlRDMWd2UjlxRzhWdGk3SklDY09yLW9aWmp0c2puZnR3b2RodjJNQ2hELXJRaDhWcmc?oc=5"
+   }
+  ],
+  "creado": "2026-12-07T03:17:13Z",
+  "metodo": "reglas",
+  "id": "2026-12-06_chetumal"
  },
  {
   "d": "2026-12-05",
