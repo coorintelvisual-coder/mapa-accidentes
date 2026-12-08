@@ -1,5 +1,41 @@
 [
  {
+  "d": "2026-12-08",
+  "h": "",
+  "ts": "2026-12-08T12:00:00-05:00",
+  "t": "Mujer motociclista resulta lesionada tras chocar contra camioneta en Felipe Carrillo Puerto",
+  "p": "Felipe Carrillo Puerto",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWRGVzF2MWw0V056RnRra3BVWVBKZTVoandzUmVQZ1hXT3JxbGdCakkybmlSOHV5NG1HV2QxLUluTzlOb19EbTZCMmppdGx3MUl6ZUtxWmhSUno0NXdXaTU4NzV6cTRxeTJFVzJYSUxkTnBvRHNOWGFrOTdFV1M5RWQ0WFlxNlBSdlZSejQtYmFUZThEeTJrOU1NMUJUUVF3UVZzZGQxZ0piLXQzVjFCMkhPM2xBYnJyNzFkYWlXc2VHRGZRRzZGcDFIdkJxYzNxRndEMGhPa9IB1wFBVV95cUxNNWRGVzF2MWw0V056RnRra3BVWVBKZTVoandzUmVQZ1hXT3JxbGdCakkybmlSOHV5NG1HV2QxLUluTzlOb19EbTZCMmppdGx3MUl6ZUtxWmhSUno0NXdXaTU4NzV6cTRxeTJFVzJYSUxkTnBvRHNOWGFrOTdFV1M5RWQ0WFlxNlBSdlZSejQtYmFUZThEeTJrOU1NMUJUUVF3UVZzZGQxZ0piLXQzVjFCMkhPM2xBYnJyNzFkYWlXc2VHRGZRRzZGcDFIdkJxYzNxRndEMGhPaw?oc=5"
+   }
+  ],
+  "creado": "2026-12-08T16:31:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-08_felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-12-08",
+  "h": "",
+  "ts": "2026-12-08T12:00:00-05:00",
+  "t": "Mujer resulta lesionada en un accidente registrado en la zona hotelera de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb0NXRm52YS1vdC0xSGdJTnBKcGlqVXA5ZDh6cmZKcUZZQV9oVjRoMlkzVHlSbGI1YXdLeEVRNHVxa3ljSkFmVnBhWTRIb0wzZEFHNFp2d1BIaGJSdjdVTnc4X1NPcEI0YkEyN3ZwMUI2eDZFVVdLc0ZVSzdCaG13XzIwSWhnb01VcXNHdVBfYldOa3JTUnAtV184ZWxCYkV0eG1VcXFvcW0zVk9ZSHBvTXI2am5XTXZFUVJMUWNNUmFYZW9CQkY00gHHAUFVX3lxTE9vQ1dGbnZhLW90LTFIZ0lOcEpwaWpVcDlkOHpyZkpxRllBX2hWNGgyWTNUeVJsYjVhd0t4RVE0dXFreWNKQWZWcGFZNEhvTDNkQUc0WnZ3UEhoYlJ2N1VOdzhfU09wQjRiQTI3dnAxQjZ4NkVVV0tzRlVLN0JobXdfMjBJaGdvTVVxc0d1UF9iV05rclNScC1XXzhlbEJiRXR4bVVxcW9xbTNWT1lIcG9NcjZqbldNdkVRUkxRY01SYVhlb0JCRjQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-08T16:31:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-08_cancun"
+ },
+ {
   "d": "2026-12-07",
   "h": "",
   "ts": "2026-12-07T12:00:00-06:00",
@@ -163,6 +199,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0hnNkc1bnhrNlVUVk9FRVVyUnlOUE1DaEJaNUJDeUhZNzFVYTZFR25WQ2pIZFhLX1RRcGFuenk5VTJMR3lpN3VDeTRUZWlHeWdvZTZPa3NZQW5FbWFoeV92WW94bVdtRW5Ec1pKcmtoaE9WVkduVWl4VmN3NEJTcTc4ZG5RMmdiUkVTVmsyTktBLTNhUnRaRFNmSUtQOWJ4U3lQc0FUQnBHTVhhNmttZGxxdWNCNWxLRXBMN2twSnlDZkVIbHFIY3FyalpuZ9IBzgFBVV95cUxOZ0hnNkc1bnhrNlVUVk9FRVVyUnlOUE1DaEJaNUJDeUhZNzFVYTZFR25WQ2pIZFhLX1RRcGFuenk5VTJMR3lpN3VDeTRUZWlHeWdvZTZPa3NZQW5FbWFoeV92WW94bVdtRW5Ec1pKcmtoaE9WVkduVWl4VmN3NEJTcTc4ZG5RMmdiUkVTVmsyTktBLTNhUnRaRFNmSUtQOWJ4U3lQc0FUQnBHTVhhNmttZGxxdWNCNWxLRXBMN2twSnlDZkVIbHFIY3FyalpuZw?oc=5"
+   },
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjlDelVYa2o0dlJQdzFrVnNOQWREaW5pWVI5S1NhUGZReDN1eUhUUkhOcEh5TU5kQmRTalc3TTRJVjhVcURfX0NXd1pka0hMbXpVT3lzZXpINUNuXzc1TWxiWG1GMFBsWGtGRzFEeTdxWVgwUWVlck1ES09ESlI1aGNvNklpZktHZkFITVhXTE9vazdBV1NyUl9kWjhESzV2TGRQYzFkWFpDVC04UUNBbTdFZWZYUk03X2RPUGNNVXJuZHVoVTdzWElvd2xFN01rZ1NEYzFIVC16QQ?oc=5"
    }
   ],
   "creado": "2026-12-08T04:14:50Z",
@@ -218,11 +258,71 @@
    {
     "n": "TV Azteca Yucatán",
     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeExHSVRsZGlZNXF0QVVtZDRQZGxzN0pUNS1NNnFDeG1NcGVZZm5KNmY1N0JnRlBQTWx0eEcwQlZvZkdnRW1GRlZVYjFKV21KdG5IU1FoTEdsVkpUME9VYlQ5Q1dsazlsR1B1X3ZHRXc5NWFzTXJNLUgyUnllU0NZRFNCX3ZUN3RWZkNoeElKZG9xdnZvTGw5SVFCODl3dmY1cUx3OURuRDRiVXM?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXc5TUFXdEpGcFIzM0xWNFU1d1hhdlpaUzQzYmw1T2lrSF9Cd0tjNHgyUTdnZDlGcEVJc1RlZGdWQVZBVzBKVDFEX0g2d1JkMHNOQndlLTBNUnBhVzFxMGRVRUl1LUlGQ1ZoeVdFYnprTHM0TXVmamV4aUh0azhrU1hoLVRHeWFVd3dsdU4wa1o4SXJlTm9UTHRlYVVOV3ktUmJpa3lwQmNEMXZvNDZzQ0Q5ME56M2xo0gG-AUFVX3lxTFBsYkRBTWFDWWp1M1JMX0cxVjY5cHd5SWNVc3VUTDF5WF9BUFp3Y19TVW02NkNSS3RkcmtyQ0VyS2NScDktal9xLWo4cWtPLXVpOTdvOUdOOFRMRG5peERKcTcxUkNBSXZDV0tuU3RMWUZWcTBZWmNpMThodThUZWpEbU9UOGxJZWdzQlZ2XzN5UlZvVzhnSzVMeWhiMzJNOURLSEpfNUZsblo2dnhIRURLZkhMeXlIRWV0d201c1E?oc=5"
    }
   ],
   "creado": "2026-12-08T04:14:50Z",
   "metodo": "reglas",
   "id": "2026-12-07_merida-3"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-06:00",
+  "t": "Tráiler doble remolque de combustible se sale del Periférico",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVFuRnMyMnZUU1Z3WGVNbFJsRFNBdUpZekllM1V3Z0w2VnFnYURXeEpxYTdoQkZUTGk5Zk5lSG1vQ1FCUXRCVTNHMjl6SkJUWDBadVg1NktKZEFYU3JBTE0zemZRYUZ6dGd3U1BUVy1FYTBqV3NLbXNNRnJKc2pwRU1nRWpkR1VDZlJr?oc=5"
+   }
+  ],
+  "creado": "2026-12-08T16:31:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-07_trailer-doble-remolque-de-combustible-se-sale-de"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-06:00",
+  "t": "Choque entre dos autos bloquea el único carril de circulación en la colonia Petrolera de Ciudad del Carmen",
+  "p": "Colonia Petrolera, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUowX29GRkNpaW9SeExnbF96REdycXVRS0pGZlo5a0c5eHNVNk1vLV8xNnBNb3VtejhhTGc1SnpqYk03UFJnM1dQeWQ3NFhEMHBDVnItbEFuUmhwR0JaQU1jMTEzVWZDZFcwU3ZpbzJLOXlhcjZWb2pQbFEzYjdBaWhxLS1DR2Vjbk5uTmdGVzI3ak5CX0NfWG94UV9hVnZTMWQwNlljTWNZUWpDUC1VeUljdzJMTzkyMG9kRHNDbDYxZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-08T16:31:12Z",
+  "metodo": "reglas",
+  "clave_lugar": "petrolera",
+  "id": "2026-12-07_colonia-petrolera-ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-07",
+  "h": "",
+  "ts": "2026-12-07T12:00:00-06:00",
+  "t": "¡Volc4dura en el Periférico Oriente! Reportan un fuerte acc1dente entre los puentes de la salida a Valladolid ",
+  "p": "Periférico Oriente, Valladolid",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsYWpSMGo5NnBrdHREVVRzUTZvOU5fR0pUeVowMlc0S2hUUXh0X3Byc1E4TmloSEZxVHRkV3hYaWtXZjVmWExDU0VQaGZQLXJKVnZvc213?oc=5"
+   }
+  ],
+  "creado": "2026-12-08T16:31:12Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferico oriente",
+  "id": "2026-12-07_periferico-oriente-valladolid"
  },
  {
   "d": "2026-12-07",

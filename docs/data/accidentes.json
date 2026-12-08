@@ -1,5 +1,27 @@
 [
  {
+  "d": "2026-12-08",
+  "h": "",
+  "ts": "2026-12-08T12:00:00-06:00",
+  "t": "Joven jardinero es atropellado por un camión de carga en el Fracc. Ciudad Caucel de Mérida",
+  "p": "Fracc, Caucel",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHhoNmhINkp5WVQxeWN1RlZ3QjdZWkxBNHZZTjZoRTlUVzhudEtkbUx2MGI2blgteWRsX0xYNVp4alZ4VF93b2Ytb3NsZGhmSkZ6OGtYYnZUZjQtOHZpS2RZWDNUMVdDSGVRZGEtX3daT2gwYmM5amhzS05XUktRVmJNT1l3ZHFDdkY1LW1VWU9ZZzgzOVR1b2xQbFRoUVZRcDljZm41SlF6ZVlOU0xQLU1FNWE4d1dYR1RsNzRfdFdLLTk2VTZLMC1XU1ZnZlBJekVNV2xR?oc=5"
+   }
+  ],
+  "creado": "2026-12-08T16:31:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-08_fracc-caucel",
+  "lat": 21.01773,
+  "lon": -89.726481,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-07",
   "h": "",
   "ts": "2026-12-07T12:00:00-05:00",
