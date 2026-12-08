@@ -34,6 +34,10 @@
    {
     "n": "La Revista Peninsular",
     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2tyNVZZRFNfeTFOUUptZXJEc09hdWRyazFCa0FKV3AzOWdleDJFLUtVMXZIRzFaQnl3V0Q1UGxiTEhweVNjWXZtV3J5NDdwWFlaYjZENURpVlFEQy14SlVZQVdDb3BGVzFVaFotSHV4bDhNSU9pMWFqTXVYeXB2U1o0MlBsUGFuUmFyQ3VlVVpjcnRIalNKbzJxYjdsOFpsb0lJT1JkelUtUFY1OFAwZ05mdUNScDQ?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTJ6SlI1VXNybkh2c2I5WkoxZDVrZlpzY2M1NEwzbEdDdi1TVm9mVnRuaEtiTUxfQWVjeExLWW1DYUdFaVFZZGJSaDllajlZUVdaVnpHNWRibTdaM3ZYd2sySU5YR0xWXzh5cUcyTVJCeDA1NVRldkM2b2s3Tmh5TVJXMmp1VHZmNkF4OW02bmhrZnB4bUdFMEw0a2U2TmFrUXFFUHdiWkxCMEhNTzUyMjByQ1NIQUZRY3Q00gHAAUFVX3lxTFBkLXFQbTBlWG1HaEcxZ1BhNU5NaTYtQ0VSM2xUS0lQNFhLYi0zS2diMW41blJ6dXNPcDFBU194dVFiMi12T2tIOFFueUVERXhZSVB1UERIa1lTWFF1UjhxRDdCdzdPbnZXSmRsSzVjLW85eTNLOFpMODZhYzk0cFRIQnYwX0hmZndQTXQzS1QwSGFsVFVqbHdkNmlqX2lpME0yRzhGRjA1bHc0T3g1dy1RMi1qcWVfNUt0aWM2WXVJTA?oc=5"
    }
   ],
   "creado": "2026-12-06T21:45:44Z",
@@ -2035,86 +2039,5 @@
   "lon": -86.849434,
   "pr": "tramo",
   "sev": "sd"
- },
- {
-  "d": "2026-11-02",
-  "h": "",
-  "ts": "2026-11-02T12:00:00-06:00",
-  "t": "Motociclista Queda Inconsciente Tras Fuerte Choque en la Colonia San Juan de Valladolid",
-  "p": "Colonia San Juan, Valladolid",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Diario CAMBIO 22",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZl85VERaZkdpQUpQSDFFU0l6Y2RiSkowU2l6VzhOTG9EbkJOOGthYW1DSW5JZ1ROUUVHUlFkVFBUN0NRSWlWZG1FdHpvR2JacThsaURiSGRxOFlsWmtLbnRVeUNBUWRSZUhJX3lOUHdyNHo1dV9iMjFPQy1IV015RTZtdU1FWnVqdXE2bldaM2xmYjQwV1ZpbjJHR2pfQXZ5R1RDQ1hzVGxIYm9fUWk4ZTVEbV8?oc=5"
-   }
-  ],
-  "creado": "2026-11-02T18:11:58Z",
-  "metodo": "reglas",
-  "clave_lugar": "san juan",
-  "id": "2026-11-02_colonia-san-juan-valladolid",
-  "lat": 20.685195,
-  "lon": -88.199777,
-  "pr": "colonia",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-02",
-  "h": "",
-  "ts": "2026-11-02T12:00:00-05:00",
-  "t": "Rescatan a hombre que cayó en un cenote urbano de la Supermanzana 100 de Cancún",
-  "p": "Supermanzana 100, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "agua",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzVrMlVkNnpLd3ZuLUJlSXhMelFSRmg2QVR6VS1SUWlyalE3NWV5WVkwME5rVHBSekJoZ2s2RnRteXlaRXlITWVjUHJpS0F6ellhSWUxcWQ3MG4ySU9ERXFIelA4emM2ZlRSNTJaZFNSZTBCVFRnN09BVFhSenZYRGplZnN3SGFLVElPamdTNVpURUFHbXNQMnl5cWpEUE9UWC1XNGJ4NUJET216czlpa0hWMNIBuAFBVV95cUxPWHpnVTdMSGlJNWFPTDBxVHAzcGF2d0JvWFFITkdhdllDd3A5QUtWZE1zbFUzTzBTaE84M0RQQUxDemhrM1ZsUGZabVZzd200TDNackNtVG80NkdBaWx1aFFSOEtrNUpHSkJQOWdVVXRtSlJLd2FNNE4zSWt0a1QyXzlndEw5S1NsdGU5Yk1ZMjFiTkR6dFo4cDdFUzA2a1h0N0tUbGJHZC1jd3UwZ2xyTGVnODVzdmNH?oc=5"
-   },
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xajdmd0RKS3hXVHZFUVJRYWdNUWhvcnBrZGN2WDBzYnFRRTY3U2ZGcGh6YXVxMUZtUFZBcmNGT3V4STlwcGNEanBURXdvM25EVXlnUy1NbjVOT2Nid3BaNVVWclBmam9CeVVQNUdHQjI5a0JwZW9rY3UtbWRkYlk?oc=5"
-   },
-   {
-    "n": "Quintana Roo Hoy",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWU9BUGNBLUtRVEkzZ3FEenlzODQ5WTAxNXVXeWEtUXFQeUVfQzQ0YVlTXzNOOTNvaVkySEwwUGtkdWhsRVJaX1FqR0RyM2ZQcUpPdFplQXNicUxlRU5BR0hrd1BCczZURUozV2ZVLTN5ZUlHMXk5UWs2Z2lvVUd0WkpvM04wRGNqb1k0XzZ3X1Q5YmZ1elhPMnR4THczZw?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3lycGlJNDB2cmJiMFhKZW5kR3VUX1RpQkJYSmNLbmlaYWJjTzBmXzAzeHVMWEZzNERwR1ZXR2d4UktIdGhZV3U3aFM2Y2s5ZzZMWWVvTHMyNUNMaGFiT2gxZjZRNEFLNG95ZmtHaklhRlctaGVBMURMV1ZNNkVkcmVxTV9uemFFbU5CMi1BS01OWVJxaktvdDVKTzNsam1laXF3Tm9IM001a3Q4WEFzWk8xV2stNkxSNTFFc0pIOFNGdw?oc=5"
-   }
-  ],
-  "creado": "2026-11-02T07:35:08Z",
-  "metodo": "reglas",
-  "clave_lugar": "supermanzana 100",
-  "id": "2026-11-02_supermanzana-100-cancun",
-  "lat": 21.157214,
-  "lon": -86.871801,
-  "pr": "colonia",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-02",
-  "h": "",
-  "ts": "2026-11-02T12:00:00-05:00",
-  "t": "Motociclista derrapa por pavimento mojado en región 201",
-  "p": "Región 201, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Quintana Roo Hoy",
-    "u": "https://quintanaroohoy.com/seguridad/motociclista-derrapa-por-pavimento-mojado-en-region-201/"
-   }
-  ],
-  "creado": "2026-11-03T01:31:30Z",
-  "metodo": "reglas",
-  "clave_lugar": "region 201",
-  "id": "2026-11-02_region-201-cancun",
-  "lat": 21.149141,
-  "lon": -86.881346,
-  "pr": "colonia",
-  "sev": "les"
  }
 ]
