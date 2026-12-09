@@ -22,6 +22,29 @@
   "sev": "sd"
  },
  {
+  "d": "2026-12-08",
+  "h": "",
+  "ts": "2026-12-08T12:00:00-05:00",
+  "t": "Choque entre Chevy y motocicleta deja un joven lesionado en la Supermanzana 233 de Cancún",
+  "p": "Supermanzana 233, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcURlTWd2WndwNEFRd3VPWFBVdDJHMWt5U0s4Y2NXdGRDcThmUXVwR0s0bC1RNFV5UzBMbEVuNmt1RElfZ093dGdVNWt3a3BXdXVrRmlYVEIyOGNpZVNsM1FxXzFvYVpmTlZmTUk1UWtkWkdqVlA0M21QQWg0WGlqc0lSWjlLdXY4c1Y2dEo1OHh1c1I2ekROSldiV3BNNFUxTHNQdzFOcFQyQWp3eTFKRVctWVM?oc=5"
+   }
+  ],
+  "creado": "2026-12-09T02:28:45Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 233",
+  "id": "2026-12-08_supermanzana-233-cancun",
+  "lat": 21.184722,
+  "lon": -86.844188,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-07",
   "h": "",
   "ts": "2026-12-07T12:00:00-05:00",
@@ -2015,51 +2038,5 @@
   "lon": -86.819945,
   "pr": "tramo",
   "sev": "les"
- },
- {
-  "d": "2026-11-03",
-  "h": "",
-  "ts": "2026-11-03T12:00:00-06:00",
-  "t": "¡susto! explota motor de patrulla motorizada tras reventar su cadena en la avenida obregón",
-  "p": "AVENIDA OBREGÓN, Campeche",
-  "estado": "Campeche",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Tribuna Campeche",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTS1jaFpCQ0lXR0RUZ3BxNUlmY0tFbGRtbDlTdy1nZE5GbnNqa3pCdXB0N0NEc1c4MnlMOUJvZ2lXdmJSTWJ3R0NObjMyeG80eHpOTHVoZlFEeTVnVzFhd1dfTzBUYWZiczdlOFRHSXY0UUVWRTVPdkNBTU9zRFJlbFBFZHJENUtoV1RXbFh2QXcyWUdYOFd4dzBRQWZOckpwTHNsVUYwb09nNEc3ZEpza2JFaTV1TTNpUVJvUHVqRUxuUHpEeHc?oc=5"
-   }
-  ],
-  "creado": "2026-11-03T23:12:31Z",
-  "metodo": "reglas",
-  "clave_lugar": "obregon",
-  "id": "2026-11-03_avenida-obregon-campeche",
-  "lat": 19.849782,
-  "lon": -90.51969,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-03",
-  "h": "",
-  "ts": "2026-11-03T12:00:00-05:00",
-  "t": "Conductora pierde el control y choca en área verde en la Avenida Huayacán de Cancún",
-  "p": "Avenida Huayacán, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2xXUm5FU1UyUXMwbm5PQnNOeUdKdWp6X0ZFQXBlLXI3WGxQZkZsN2RsRWJCUkF0VDItb3kwUkxOTXgyTGJwU1YydkxxTG9peThLNGRWVWZSaWFveHhLX1U2emE1TEJrcnRTeXR4VmtONjNTN3Q1cWxhQmltVzlDaElWaTVNQTdKNTNJbTBpWlhVN3Y4QlREcllxWDdDWEc1c2I1QWZQa1ByblQy?oc=5"
-   }
-  ],
-  "creado": "2026-11-03T17:43:08Z",
-  "metodo": "reglas",
-  "clave_lugar": "huayacan",
-  "id": "2026-11-03_avenida-huayacan-cancun",
-  "lat": 21.11475,
-  "lon": -86.849434,
-  "pr": "tramo",
-  "sev": "sd"
  }
 ]
