@@ -1,5 +1,55 @@
 [
  {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Choque en la Supermanzana 234 de Cancún deja un motociclista lesionado",
+  "p": "Supermanzana 234, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/10/choque-supermanzana-234-cancun-motociclista-lesionado.html"
+   },
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemtFMTlHYTJaVXBFY3RoSzZOcTF3RHdyRFptYVNHRXVkd2FyQzVPRXNmNlF3bldSNjJ5TU53S1BvQkJaLTVHN0I1cUZISV9CUW90R0FhSVZNRzBZeVBYU0xoUk5wQURQeVV5YXo4dTZPOXZiVzg4ZkZKQ2JON0VjMGdadjhzbWNCZWE1ZlBGZy1RX0c2TmhZUlZXMTNlZ9IBowFBVV95cUxQdHFiS2M3SlZmTTNCenE4ZnpCLVR0VEo3YWp5WEtaSDBPUXAxZWc3dWNfRzV1X0tzeEs5d3hHN3JtSjFHdkZYanhBWHhZaDJOWlFCQkJrWFJXaWNLcE1NdFdneDdsUHZSbmI1djZmY2xKSTE0N1cxcmtfazRiQjVfQ1lKV0RNRjIxSEgtZUk2bXVrOWx6T2I4SGlVdGlObk9wMFpj?oc=5"
+   }
+  ],
+  "creado": "2026-12-10T23:57:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 234",
+  "id": "2026-12-10_supermanzana-234-cancun",
+  "lat": 21.190911,
+  "lon": -86.841813,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Atropellan a adulto mayor en la Región 227 de Cancún",
+  "p": "Región 227, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjdUcy1sMHBTVXBLakZHcG82OG9oWUVzd21GWEQ3YmV4TEpkU2ZyMnZtVmVoeGl3NkxSYkpFR05YMHd3akxUSVNsOFNtVGtHd1lFUVNyTS1GSzhodFpJQmh6RFpmUEJnU0FHY1RBeDJ4cTlLeXMzZS0wRE9uTWNnZE9lcjFxRXZI0gGOAUFVX3lxTE9acXdTSzl1MnYyU0trV2VoTDNFTzZBRzVpQUx5MUlMaWltUWZCdzMydm5MNWc2dF8wNldLUEYtYlVfVmJRdTd6QVBkMktwZEZ5QlRzMDVRbnRlWTFKV2dfV01BQVMxY2FxME95RHZCWmVmaURnQlpoZ0dwcmU3V29QY1pyZm5YWXdwOGlEb1E?oc=5"
+   }
+  ],
+  "creado": "2026-12-10T23:57:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 227",
+  "id": "2026-12-10_region-227-cancun",
+  "lat": 21.149141,
+  "lon": -86.881346,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-09",
   "h": "",
   "ts": "2026-12-09T12:00:00-05:00",
@@ -2019,74 +2069,5 @@
   "lon": -86.863225,
   "pr": "tramo",
   "sev": "sd"
- },
- {
-  "d": "2026-11-05",
-  "h": "",
-  "ts": "2026-11-05T12:00:00-05:00",
-  "t": "Accidente entre motocicleta de plataforma y transporte público dejó dos lesionados en la Región 100 de Cancún",
-  "p": "Región 100, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ051SzJoMlk4MDhVRnlhZjY3LVFBeHljYUllMXl3OEU1QUgydkkxMFoyT0xWeXRJT2JpQUdhbWVRUWdReDM0Y2Q3SzQ5b19JbnVQSUEyaC1jdU1vc0d6clA0bGtiY0Z1SXpzTFhuejg3ZFpnVzdzRkYyMTBubGxTclpXd0JuSGROa0lCc1pDTFhxZWpiSlFLOVRGd2pjenVNVm00bkVaWGdRN3kwNnhtQzh3M2Q5aHc3MzZ0V0VTcVRFczVQUURWZ3ZoVTd0VDN6MWFIdTNpRU96aDVT0gHcAUFVX3lxTE1DTnVLMmgyWTgwOFVGeWFmNjctUUF4eWNhSWUxeXc4RTVBSDJ2STEwWjJPTFZ5dElPYmlBR2FtZVFRZ1F4MzRjZDdLNDlvX0ludVBJQTJoLWN1TW9zR3pyUDRsa2JjRnVJenNMWG56ODdkWmdXN3NGRjIxMG5sbFNyWld3Qm5IZE5rSUJzWkNMWHFlamJKUUs5VEZ3amN6dU1WbTRuRVpYZ1E3eTA2eG1DOHczZDlodzczNnRXRVNxVEVzNVBRRFZndmhVN3RUM3oxYUh1M2lFT3poNVM?oc=5"
-   }
-  ],
-  "creado": "2026-11-05T18:40:34Z",
-  "metodo": "reglas",
-  "clave_lugar": "region 100",
-  "id": "2026-11-05_region-100-cancun",
-  "lat": 21.153711,
-  "lon": -86.868533,
-  "pr": "colonia",
-  "sev": "les"
- },
- {
-  "d": "2026-11-05",
-  "h": "",
-  "ts": "2026-11-05T12:00:00-05:00",
-  "t": "Ciclista resulta lesionado tras ser impactado por automóvil en la colonia Benito Juárez",
-  "p": "Colonia Benito Juárez",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUowdmtCSEpTZ05XalZuNU03MmwtckMxYjJMTkVrQUJwaXlQQ3lRSTI0WEJZQm11dEhFSzhzNFZ3REF6RmozZE5rUTBvZi1RYV8xQTBCYUROWklIZEUzc0hOMFIxRWc4cjNGYkcxb2dSSUxpSnd2cEFrcHlDVU1CNGdWdEcxNzE5R0o0WlpxTVVkRU5BQzNBUkhwQy1LTUJCMUZ5aG1SSXRSSmNLZy1QWm5UNHFDTnowdDZlMDFUQVNjUdIBxwFBVV95cUxPd0RKQWNzamowQ0VkbTd5S3ZYSllMX2FSbjBHak9sVmNpU2N0c3FkVWlDSi0xdUFHZU9yQ2tHVExLeU1xZ1RaQWxmSmRUY1lBSU5ILVFrZVYyczAyMlBzU2U5UEpLdXdfNkdyazhOVzRZRHFUYkJqNmVFZE4xWkR5OUIzWndfSi1yLXBaSjB0YXpqTmJ5WlRpRmNGUkN0d1ZYTkZzRHRmOWpMXzdHQUtFRnZRWXQxZ0U3a28yWDVKdE1sSzlTSnR3?oc=5"
-   }
-  ],
-  "creado": "2026-11-06T00:04:28Z",
-  "metodo": "reglas",
-  "clave_lugar": "benito juarez",
-  "id": "2026-11-05_colonia-benito-juarez",
-  "lat": 21.071648,
-  "lon": -87.006092,
-  "pr": "colonia",
-  "sev": "les"
- },
- {
-  "d": "2026-11-05",
-  "h": "",
-  "ts": "2026-11-05T12:00:00-05:00",
-  "t": "Vuelca camioneta en avenida Bonampak de Cancún; conductor resulta lesionado",
-  "p": "Avenida Bonampak, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFBScFNCSHBWUFBrZmFGblF3WllpRFNENko1SUlIVWNhSllScUlmMWtDMVRQZFhMLUg2bTE1NERCaDhGUmY2Snh5OVNvWm1QOWpQWTFVVGpmdkY4ajBsSEw1MDV5eWJ6RW9xdFdQM21ybmJWT09lemR6RXFLaWdYM25tVzFiaFJKNDMyRWs5Zk9KLTFWY3VVczJPalIxY2Fn?oc=5"
-   }
-  ],
-  "creado": "2026-11-06T00:04:28Z",
-  "metodo": "reglas",
-  "clave_lugar": "bonampak",
-  "id": "2026-11-05_avenida-bonampak-cancun",
-  "lat": 21.17531,
-  "lon": -86.819945,
-  "pr": "tramo",
-  "sev": "les"
  }
 ]
