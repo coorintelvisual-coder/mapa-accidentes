@@ -1,5 +1,51 @@
 [
  {
+  "d": "2026-12-09",
+  "h": "",
+  "ts": "2026-12-09T12:00:00-05:00",
+  "t": "Motociclista resulta lesionada tras caer en un enorme bache sobre la avenida Lakin en Cancún",
+  "p": "Avenida Lak’in, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEdzaUhKeHZOY3g3N29TcFBGSE5NY3JEYlZlb2llSWpZN0RRdWJib2F0c25hOGFYLXhzVDhUZXpKeWNaOTBES1hwekZ5ZUJLOE9UdkRsODJEUHBRLVBqLUtzODdxOFFCUkV5aEQwMlBIODVweGsxa1cwOEtJNDA1LXRjbVRMdVowNnpEMDRNWDlTUXdYQXZwY2RFTkdqc2tLcXlybkR1czI3RXVuUmg1VDJzeE5YdnFpTXlIek11TGo4WFpkbGhSZUpONkdSd9IBzgFBVV95cUxPVEdzaUhKeHZOY3g3N29TcFBGSE5NY3JEYlZlb2llSWpZN0RRdWJib2F0c25hOGFYLXhzVDhUZXpKeWNaOTBES1hwekZ5ZUJLOE9UdkRsODJEUHBRLVBqLUtzODdxOFFCUkV5aEQwMlBIODVweGsxa1cwOEtJNDA1LXRjbVRMdVowNnpEMDRNWDlTUXdYQXZwY2RFTkdqc2tLcXlybkR1czI3RXVuUmg1VDJzeE5YdnFpTXlIek11TGo4WFpkbGhSZUpONkdSdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-10T06:45:13Z",
+  "metodo": "reglas",
+  "clave_lugar": "lak in",
+  "id": "2026-12-09_avenida-lak-in-cancun",
+  "lat": 21.151967,
+  "lon": -86.90787,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-09",
+  "h": "",
+  "ts": "2026-12-09T12:00:00-05:00",
+  "t": "Taxi le cierra el paso a Motociclista en la colonia Benito Juárez; terminan en accidente",
+  "p": "Colonia Benito Juárez",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem9pd1kzZHlqb0h2MkNsZnNzNXhIX0NuS29NOUI4QXk1VXBTMS15VWlNTlNQbjRUa0dNVVFTM0ctV2gyeDJza1lKUU1pQklzblA2TVVSeE95ck9RZDJEVFYtU3cxOU5kWTBYTTN5Q0EtME9NeGswbDZyWU9nQlhMeWM3VVZHcVcwb0dVMDZVbnNYNTZyUGVHZkM5X2dJU3BFTVA3cXFab2l4R1RqQW5aSlhJZFRDT05uc1VOWmdmSWdlOEhNZUZWdGU0MlPSAdIBQVVfeXFMTnl5bVFmREJpQllTa3MyR09rdVRxR1dOODRndzlQbmZ5Tm81UUJHOU1jYTVYVS15N25TalNzbDFENGYzNWE4Wk5UTHBkRXpBWTlSbl9sQkd4aFg3QmxnMVhsU0pXQWlMV0k4blZDN0VjM0RiM19EamxJQnZkOEU0MEx2emRTNjFxakQzT0tZbVhpOE0yVnBMRHhQeFRYVkhXaEF5c19LVzY3TzhvSEhmVzVZWHhaMGM0UUMwVkw1WXB2NVRaOHBhM0Z0MGNaR29VdXFR?oc=5"
+   }
+  ],
+  "creado": "2026-12-10T06:45:13Z",
+  "metodo": "reglas",
+  "clave_lugar": "benito juarez",
+  "id": "2026-12-09_colonia-benito-juarez",
+  "lat": 21.071648,
+  "lon": -87.006092,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-08",
   "h": "",
   "ts": "2026-12-08T12:00:00-06:00",
@@ -11,6 +57,10 @@
    {
     "n": "Diario de Yucatán",
     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHhoNmhINkp5WVQxeWN1RlZ3QjdZWkxBNHZZTjZoRTlUVzhudEtkbUx2MGI2blgteWRsX0xYNVp4alZ4VF93b2Ytb3NsZGhmSkZ6OGtYYnZUZjQtOHZpS2RZWDNUMVdDSGVRZGEtX3daT2gwYmM5amhzS05XUktRVmJNT1l3ZHFDdkY1LW1VWU9ZZzgzOVR1b2xQbFRoUVZRcDljZm41SlF6ZVlOU0xQLU1FNWE4d1dYR1RsNzRfdFdLLTk2VTZLMC1XU1ZnZlBJekVNV2xR?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXRXLUt6bTRYbGdGMmdORWl4d3JSTnZjSVF0N2ZzcTJ3STJUXzdSbm14MHZIYlhXUF9tN3k5RWJMMWdYLVZ1a2p0THlURlhwajI4X2JvX3llSUw5R0s1Nk5jNm5Scm9UbG94bFc1REtfM3RIWVA0S3M2eHJ0QUkzV2VwQ25feEFIQmEwTmw2MjBGVlAtVm5IN3dMSGNpNUNqTThKQ29wbnI?oc=5"
    }
   ],
   "creado": "2026-12-08T16:31:12Z",
