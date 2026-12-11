@@ -1,5 +1,61 @@
 [
  {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-06:00",
+  "t": "Derrape mortal en el periférico de Campeche cobra la vida de un motociclista",
+  "p": "Periférico de Campeche cobra la vida de un motociclista",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/11/derrape-mortal-periferico-campeche-cobra-vida-motociclista-2.html"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferico campeche cobra vida un motociclista",
+  "id": "2026-12-11_periferico-de-campeche-cobra-la-vida-de-un-motoc"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-06:00",
+  "t": "Detienen a Conductor Tras Carambola de Cuatro Vehículos en Valladolid, Yucatán",
+  "p": "Valladolid",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT192dGlaU3lHT2VJQnkzb0R0dFhsUi1OcHJ1NV9qOERCcVNJeU9iMk5sVVVhWkZlT2w1Z3ZJclp2a244QlhLTHRBZ3lnOUdzSTNWSW0zMjYzZEhqdThzYlc3SHZhcjR0RTFGNlQzZ1U4T2RLR0FFLXFsUFlZZ0k5aVFPVzlBZ3JsWnB1dlVtSFoyamRrajd1YW1WSUVtX0duT0hvVnlfTQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-11_valladolid"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-06:00",
+  "t": "Muere Conductor de Tekom al Chocar contra un Árbol en la Carretera DzitnupTekom, en Yucatán",
+  "p": "Carretera Dzitnup–Tekom",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGV5LTFQelVIUGxhUEFYbXBycVFjbHdySmk0SVV1c1FhcHlPa0IxbTRPWklJN2FRaUpORWZjTkxCN1VPUFFMQVFFcmhEMDU1TVZicmM5Tk55YUhFaGlsRmotWi00T0Y5enBKaGFpNHpzbXE4T00zWjFMamhneUE0aUU0OFk3NklEY09BSDkxWkt0WFJ3RUhuand2VnQ2NmFTaUdXUXRQV1VlTHN1ZXMtaVNVNzNhYmxKbWc?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "dzitnup tekom",
+  "id": "2026-12-11_carretera-dzitnup-tekom"
+ },
+ {
   "d": "2026-12-10",
   "h": "",
   "ts": "2026-12-10T12:00:00-06:00",
@@ -117,6 +173,62 @@
  {
   "d": "2026-12-10",
   "h": "",
+  "ts": "2026-12-10T12:00:00-06:00",
+  "t": "Motociclista resulta gravemente lesionado y pierde varias piezas dentales",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNclNsQkd0bVpMTWtpX2luZjBfNFduY0xJNUx6ZmVpMTM4RlNxQUR0V0RWaUtGaU9iTndGZjVrRDhWdkxuRWV3WE0xTnZ5bWxneUdMb0pxNWxjSDRUX0dGOFZjaEdlM2xKcnJPazNFTUNfWlgtNlFFbnh1VkdvWWtNTk9YZjl5UU9jTmhKdzg3UnIxSjRrMXh0NzFXY3A?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_motociclista-resulta-gravemente-lesionado-y-pier"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-06:00",
+  "t": "Aparatoso accidente en la colonia alemán de mérida deja a conductor sin dentadura; se debate entre la vida y l",
+  "p": "Colonia Alemán, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbWFadDlXX3dLbmw2Z2lTYXFQU3JjNGtHbXp1NlBhclBZZ0VrRVJyS2M4MmJlM2VvQ3NBVFhxRlplVGl4Nk9GNnlIekJWdkhfeUxJeDY2c2t2Q2lkV2ZBc29LWHhZZU9aQ1o4UlIySEtwak5XNU9GYXJtTGlaX24takc1eHUxSXhTaFNZajJyc3hHdUZ6cnJ0UV9NeHh1RDB0b3ViblEzYzJNaHB1d3Vmb2RKQ0FDU3cwYk93d29oNy1HTjBySVdiOGhRTy1Yc0VsR2lPWnJwb0VXS1lLWUxJdGFxSEZ5UWsxRG5rYlg4SQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "aleman",
+  "id": "2026-12-10_colonia-aleman-merida"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-06:00",
+  "t": "Fuerte accidente en la colonia Buenavista deja graves afectaciones en cruce concurrido HOY en Mérida",
+  "p": "Colonia Buenavista, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV2l1aUxrQjJuMFNOY0FGc24tT25pYk0zWjFNcHdpWi1ZMWVYMzBBblRUOW9kUXJFV3pCRF82dkJXbEkyQmpWcktUalZrZWNCanU1U3NBam5Fcjg5QzFvT0ZJVzFESzhGdFQ0ZXJ1OV9qOXFOa0huV0xHRDRrNE9WVDl0eEU0emFlRmJacTEzMlZDSDk2bUpqTnBVQk9xbTBDaGZ2Wno2VUZKZDVHUWg3VjI5c2F2UkFfNzhmazRIbDA3ek9Ca2pEZlNBUGpWZHpHU3BwampyN08?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "buenavista",
+  "id": "2026-12-10_colonia-buenavista-merida"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
   "ts": "2026-12-10T12:00:00-05:00",
   "t": "Vuelca camioneta y destroza poste en la carretera federal 307 con dirección a Cancún",
   "p": "Carretera federal 307, Cancún",
@@ -126,6 +238,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1BVNlpPZU5tVXl1eXRHblNBYnJjYXhPMzROeFRkUjhPT1VqMVpnb3JabGZoRzEwRmgxcnRLWXNGLUV3ZUUwRTRiQWxKeUdtMmJQdVBsLXIwaTRGWU5hRkg1YkJWTS10ZTF0dEYwTm5VeFl1dlRXMERQWGpwa295ejZ3N3hVRW5jazRsMWpWXzYxMGhxR0FZeXpoaFlFWXFHNkVDS0F6ZlNQa0NWWHBZaTVwS2xKcWxRU2t3ZERRRng1YTF6Y3VaTtIByAFBVV95cUxNM1BVNlpPZU5tVXl1eXRHblNBYnJjYXhPMzROeFRkUjhPT1VqMVpnb3JabGZoRzEwRmgxcnRLWXNGLUV3ZUUwRTRiQWxKeUdtMmJQdVBsLXIwaTRGWU5hRkg1YkJWTS10ZTF0dEYwTm5VeFl1dlRXMERQWGpwa295ejZ3N3hVRW5jazRsMWpWXzYxMGhxR0FZeXpoaFlFWXFHNkVDS0F6ZlNQa0NWWHBZaTVwS2xKcWxRU2t3ZERRRng1YTF6Y3VaTg?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KR0lvOFRWZElqSUJ0bHFqRkQyYVM2X3gwRmpyT2cxSlZ1UjE0X3E5azNrSnc4UkVnTlRJWnotQnZmVGZoXzE5aV9rb1BiRUNnVU5nQ0N6T2pDSk1mOGFNVUtVR1BUb3RrZ3BrWVp0bHBwQ1g1dXdsMktB0gGCAUFVX3lxTFBRY2dGUFZpOTZlZGtzVlA0T2RlU2xfQURZTlJacWllQTVrdkoyX0xUdmhlX2NkZl84MmFSTUwwQUFtOVV5NW91NmxLZWRZano5MThoQ25nM09XRmVFTjdyakxyVDliMWluQjRBeDVLUlJxT1lWVmdfWDdPWm9wczNCcWc?oc=5"
    }
   ],
   "creado": "2026-12-10T06:45:13Z",
@@ -145,6 +261,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/10/incendio-consume-basura-maleza-construccion-abandonada-playa-carmen.html"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGczMGVab1ZhdG9FV1duMnE0ZkZWXzRNekRISUdtQTRydldNd2tWSHdGbGY5LURkbVNHckt6ampNbkpTcndsWHMzZGpQSmptOXpWc0RDNzNaTjV5ZHZralJCNTRWaXRzeFFfUUVMaUEyUVVCREdtWVE3eTNxRzZNRGszSHBUaC1oWDhTeVN2X3Y2eUXSAZsBQVVfeXFMUEpENjdfVTUzempMbk5oWnUxLVZrNzUzdVJKajJNY0xuRWpyMTVXS1V1Zmd0c25FYmNfU3NnQUFuZkdONWZKNVBZd0dzSjltQkdjV2tDSXN3My1PaDZSYjdMMC1WcXFzLTVLUnZMM2stOGlId0RtX0xITG1zbVFKQlZsWDNuYXZHeHJTRGoxamtOdlR0LXJ3bFFTZ2c?oc=5"
    }
   ],
   "creado": "2026-12-10T23:57:51Z",
@@ -330,6 +450,14 @@
    {
     "n": "Caribe Peninsular",
     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xWjJobTN1TDU0VG04RnBtOWJVWjctd1FTX3JMOWpsVFY2bVVRRGk2NVZ2MEg3SE5HSkNUaUt1QWRLV2JYcGNMZGNJaUQ5MVdmMXZNdWxzb3NITnVNcFpmS054UTQwTEMwc045aWxveXJpQXhqUUlaNHFrU2w?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/10/detienen-hombre-presuntamente-relacionado-incendio-muelle-cozumel.html"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVlVablJJdExZWTVMNmpVUWVkSVYza0txRmNnLWRrRDBhdkg4eGpKN09ET24xem9OSWJ2ejRSLUZiaFh5eGlmOXBCeWtUeW9aQ09DT0pxbUM2aXFBZXZwdlRfWnFORHZCVG1qTTRqSm0xTUlXWlNYX0lrbEI0dGhJVnExaU5QaW1NMTBLN2NqVVBuSER5ei1JY0xPQ1FjRmVTcDNmcHF0eU5zQQ?oc=5"
    }
   ],
   "creado": "2026-12-10T23:57:51Z",
@@ -371,6 +499,114 @@
   "creado": "2026-12-10T23:57:51Z",
   "metodo": "reglas",
   "id": "2026-12-10_tulum-3"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Cruz Roja alerta sobre aumento de accidentes de motocicleta en Cancún; atienden hasta seis diarios",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "el quintanarroense",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTdhZDhpUVdrV2hvaWk4NEhwNXBROFJPcGxHaTVZZ0liS1Mxa0tzZHduT0cyWkJrZnZtMm1DVkRzYTBwaE1uaTJfNG1ubTVodmNXZWl2UXhzS09rYUsyUWZKdHloYXQ5cTR3X05qWE85VHVrOXc0bE5EVnYwcWdaS0ZFdmJ1ZmFuM0hNbkk5SVh2WXFQNHNkamswRndZLW1oclBHRHpiX2RxN0h3VW5vRHloNXFfcF9zQkJzOTFhWWQxY09sUjA5SG1YaHpram01STNkbEpGT00zUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_cancun-2"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Capitanía de Puerto Cancún, rebasada tras choque de ferry",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Palco Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2NJSTMwSjhURl92c1JsTVlIa2JUT1dKcE8ycTNzZ1h6VEtCV0VRSjVqZHYxbHp3bFhKQ25aSEI2blhYaXZfVTFnNlZOX2M5TkZ0NkprVzFSUFpHM2RfTHE4ei1EWkIzQWZPLXcwZk1YbDVfTFJ1dTN4ZExRM0VvUm5UTkxDbVZ6NENkbXhvLUlEeUM5eXlJekJkMlc4eFRrLVQ3WUF4R1JqVTBEMmR5Ri1xdVJVVUkyd19FX3JkZXBjaVE?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_cancun-3"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "SSC detiene a hombre con 247 bolsitas de droga en Cozumel, vinculado al incendio de La Caleta",
+  "p": "Cozumel",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR0Rkdm1pOUdWYTV5cjhVLXFVZUNsM0lBbVVVRENqeWFyRWhfcVZRMnBSNVZwSDVTY3JqVkV0M2FHRDNCb0lVU0xxMGpYV05yNHZnNDZ2d2JDRmFDRUw1eElMaFlONkdkTGIwQm9jTzRKVWNIMU1YRUlIYk9HOE9aWkNEXzVKbVVpR2g2bUNiWlZwcGhpV3M5OHliVFdHb29fQ0lSUVRqS0dFeVkybE9FenlPckFJSGVNUGNMS1RuMDZHQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_cozumel-2"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Proponen videovigilancia en embarcaciones mayores tras choque en Cancún - 24-horas",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "24-horas",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaFpGdFpPeWZSSWxTZHotYzdEd1g5NF9BejVyc1NLTm1Bb1VBOGZmMXU1cWtjbFg5N2x2ZDBKR01jV2pvTm5tT2NXOTFHVG1OQmhyc01EeC1WUGRaVFVPcXRvdnFmMGxXcmpzUWtIWE1xNUdYUHpSRnJ6Y1F3YmRPeFlnYktPUFhsTmRXWWdKQzNHbGNmWXpaMGcyaTdGOTlOZmc?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_cancun-4"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Al menos cinco trabajadores heridos tras accidente de autobús",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "laboral",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFlaYjBDUGdEQzN6ZVBPbndRbXRYQnI2cGlUN1M4dWlGcDk2LUhQZGhWR0tRMWtDRUMwTzBfcG50UjIxZ1lMZFo3RkZjYml1RUI0cW1WYmxqTDl3WHR1aDhjajFLdmhNTkw0dWkyNDVWSk5UNVRJOTJGZENjcXpEV0hjR3FZSlhOalU3dGV6ajQ0WmJxY0N2dWZtLW9IMXRpd0RDSklVS0J1azQzUE9UZVpXUGs1UQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_al-menos-cinco-trabajadores-heridos-tras-acciden"
+ },
+ {
+  "d": "2026-12-10",
+  "h": "",
+  "ts": "2026-12-10T12:00:00-05:00",
+  "t": "Ferry parte en dos una lancha pesquera en Isla Mujeres; hay tres lesionados,",
+  "p": "Isla Mujeres",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Almomento.mx",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQem9wVXhvV3BTU2Z6Zi0zbjBfbHpVelkzaGVVX25BQzdZRDhqMEdoeTNjeDRLbTV3bmNnSDdSazN6amNWU2FkaVl3WDRpMkVYM2YzLV94cjItZHdyRmFLUF96bDZpbVoyLUswdDZwbGR2ZmM3dWN2ZzRUTTNJdDVhalBB?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "id": "2026-12-10_isla-mujeres"
  },
  {
   "d": "2026-12-09",

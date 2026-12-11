@@ -1,5 +1,74 @@
 [
  {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-05:00",
+  "t": "Rescatan a adulto mayor que llevaba cinco días encerrado en su departamento en Cancún",
+  "p": "Supermanzana 68, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/11/rescatan-adulto-mayor-llevaba-cinco-dias-encerrado-departamento-cancun.html"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 68",
+  "id": "2026-12-11_supermanzana-68-cancun",
+  "lat": 21.179275,
+  "lon": -86.82273,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-05:00",
+  "t": "Autobús y dos automóviles provocan choque en la avenida López Portillo de Cancún; reportan lesionados",
+  "p": "Avenida López Portillo, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/11/autobus-dos-automoviles-provocan-choque-avenida-lopez-portillo-cancun-reportan-lesionados.html"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "lopez portillo",
+  "id": "2026-12-11_avenida-lopez-portillo-cancun",
+  "lat": 21.150418,
+  "lon": -86.874437,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-05:00",
+  "t": "Conductor provoca choque contra moto en la Supermanzana 519 de Cancún; un hombre es hospitalizado",
+  "p": "Supermanzana 519, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzAyVHhFLWV5U1k0UzcySV9NN3hKR3UySWFwYmVPdTFsUjNyQk5hdnZRNHlkb3BTSkpsUTJYMUY1NGVoRGpGRjJUVDBoY1MzWDNyTXh0bFQ1MDRTR29weHcyVXB2eGVDWnYzNmNEbUxlanJJVGIwRmN6V3RrZ01SSWJiUEI4Q0dySXNMT1dwRHNrQl9DR0ViRFhiaEYwUXJ3TS1SNUF0cTlyd0J5TVNFbm51ZkhnNS00SUVXUzlB?oc=5"
+   }
+  ],
+  "creado": "2026-12-11T14:52:11Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 519",
+  "id": "2026-12-11_supermanzana-519-cancun",
+  "lat": 21.10226,
+  "lon": -86.765321,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-10",
   "h": "",
   "ts": "2026-12-10T12:00:00-05:00",
