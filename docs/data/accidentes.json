@@ -2,6 +2,52 @@
  {
   "d": "2026-12-11",
   "h": "",
+  "ts": "2026-12-11T12:00:00-06:00",
+  "t": "Camioneta Renault provoca colisión a unidad de alquiler en Champotón",
+  "p": "Calle 14, Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/11/camioneta-renault-provoca-colision-unidad-alquiler-champoton.html"
+   }
+  ],
+  "creado": "2026-12-12T07:36:13Z",
+  "metodo": "reglas",
+  "clave_lugar": "14",
+  "id": "2026-12-11_calle-14-champoton",
+  "lat": 19.356361,
+  "lon": -90.711482,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-06:00",
+  "t": "Captan brutal impacto de una camioneta contra un motociclista en la avenida Canek de Mérida",
+  "p": "Avenida Canek, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/11/captan-brutal-impacto-camioneta-motociclista-avenida-canek-merida.html"
+   }
+  ],
+  "creado": "2026-12-12T07:36:13Z",
+  "metodo": "reglas",
+  "clave_lugar": "canek",
+  "id": "2026-12-11_avenida-canek-merida",
+  "lat": 20.991933,
+  "lon": -89.667332,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
   "ts": "2026-12-11T12:00:00-05:00",
   "t": "Rescatan a adulto mayor que llevaba cinco días encerrado en su departamento en Cancún",
   "p": "Supermanzana 68, Cancún",
@@ -34,6 +80,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/11/autobus-dos-automoviles-provocan-choque-avenida-lopez-portillo-cancun-reportan-lesionados.html"
+   },
+   {
+    "n": "Amexi",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQai03MlpOU2ZqdjFFNlc4emFuTGxEN19PejF1VzBQTWZBWUlXX25sNEV4OWZ1MTA1aXp5Rm42VkMxSVlOYkJ2bU41cW1qT2p3WjY0dE9HYXA0ZEp2WFVpS1ZkeXhHOTI5UVJoY2tlWDJvb2R3ZjdTQXMtdGxVRlhaTjR0ekVPYmZBSE5SVUk3ZldwN1VYNF95OA?oc=5"
    }
   ],
   "creado": "2026-12-11T14:52:11Z",
@@ -67,6 +117,29 @@
   "lon": -86.765321,
   "pr": "colonia",
   "sev": "les"
+ },
+ {
+  "d": "2026-12-11",
+  "h": "",
+  "ts": "2026-12-11T12:00:00-05:00",
+  "t": "Conductor se pasa el rojo y provoca aparatoso choque en avenida Insurgentes de Chetumal",
+  "p": "Avenida Insurgentes, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHRkQjVaaDdMMV9tZmd1SVEwYXBkNkRpaFZNajdVc3FmQTRtTXVqLV9tcF9PZjBsd2xDdmo4SE5JVHhEdHpjcTZmd1hmY1lFZm91MkRibWdCYWNiRjd6ZGctc0pUTEFoU1pJT3lCVkZjcWZSdXBZUXAwa2doc3hJV3puMGdEa2syZGZ6Y3NNbDRoY1VrbFlCeXlNSXZqTzh6cHNWOFBfX0ZISF9LbnRWUFNMdTJIcmtwTGlmTnZJcmdSNGNiS0E?oc=5"
+   }
+  ],
+  "creado": "2026-12-12T07:36:13Z",
+  "metodo": "reglas",
+  "clave_lugar": "insurgentes",
+  "id": "2026-12-11_avenida-insurgentes-chetumal",
+  "lat": 18.51996,
+  "lon": -88.291251,
+  "pr": "tramo",
+  "sev": "sd"
  },
  {
   "d": "2026-12-10",

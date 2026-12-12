@@ -513,5 +513,19 @@
   -86.765321
  ],
  "n|colonia alemán, mérida|yucatán": null,
- "n|colonia buenavista, mérida|yucatán": null
+ "n|colonia buenavista, mérida|yucatán": null,
+ "n|calle 14, champotón|campeche": [
+  19.356361,
+  -90.711482
+ ],
+ "n|avenida canek, mérida|yucatán": [
+  20.991933,
+  -89.667332
+ ],
+ "n|avenida chit, playa del carmen|quintana roo": null,
+ "n|avenida cuatro carriles, ciudad del carmen|campeche": null,
+ "n|avenida insurgentes, chetumal|quintana roo": [
+  18.51996,
+  -88.291251
+ ]
 }
