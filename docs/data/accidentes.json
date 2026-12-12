@@ -1,5 +1,36 @@
 [
  {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Choque entre dos autos deja dos mujeres heridas y una ferretería dañada en Cancún",
+  "p": "Región 222, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/12/choque-dos-autos-deja-dos-mujeres-heridas-ferreteria-danada-cancun.html"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ3Nic1Fqd3g4ZklhX01GNEZCVXdMdG9EcFJWVldXQ1NfUXlVVTZ4QnZSSFQ2RFdBZVhFeXhXYkI2RFQxVUF2WjIwaW12R3daZ05xRlY5U0tLbVJzc2F5VVItY1E5RzR2V0p3bXV0LURUcUloUEVTYjJZTm9KeXdJNnNpeWtYZTFfUUxabzFSTW9lcVJfMVFtNnNrY09SSVF3aU9nSnhTaXNGZmVUTzlycllaQzJjNGxLMFNnMzVZd3ZCZw?oc=5"
+   },
+   {
+    "n": "Desde el Balcon",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94eXR4Mzc1VmQwVHRBRkY3c0w4aDRqYUtUNG1nMmRGNmVRTXRBU2lLWFhab1lxa2YwMU5rTERLaTBpZHgwZ3N6elE3WlpJeFhEQkF1eUcxbjdUaVZ0NFJpVVBnbUdvUTZiQ2Y0cU9ZQ3VnQkRrb0NxcEF4dXFPWk0?oc=5"
+   }
+  ],
+  "creado": "2026-12-12T23:57:49Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 222",
+  "id": "2026-12-12_region-222-cancun",
+  "lat": 21.149141,
+  "lon": -86.881346,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-11",
   "h": "",
   "ts": "2026-12-11T12:00:00-06:00",
@@ -2159,56 +2190,6 @@
   "id": "2026-11-08_avenida-lak-in-cancun",
   "lat": 21.151967,
   "lon": -86.90787,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-07",
-  "h": "",
-  "ts": "2026-11-07T12:00:00-06:00",
-  "t": "Choque en el Centro de Ciudad del Carmen bloquea la circulación en la calle 31",
-  "p": "Calle 31, Ciudad del Carmen",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdE9SMFo5dlVXLWtyaFZTTEVSUUhJQ2I1WmRNWlI1bHR2OUpaWFBpOHowZ1lEQlNjZ19zblFiN21FaERaZmJ3azg4TXkyaHV4QVpTVUktY2tRc3RwVWEtUTF6OG1JTVBYYXlIRDNIY1hrTVdBUkJiZ3NhcDN2NGV0WUR0ZWdmcWM1bmZqNUdjRzdBQkw5REZWbU1ZQXdydUFyZlNwRW02NG5tRlFOLXZEbGZvZlFtQdIBuwFBVV95cUxPTWV5NFd5LVIzWjdtakpveEhCdWEySjhuT1B0WmdBSVlUNkpnV0Q0dnlJRVNhb3lGenhlMVFJaW1sTVRXWjFKZDJ1WGs4dFhYVzY4bmxlU3ZEZ3JqRFVvLTNJRV8yTE1JMGJ1alFjUUE4MFFkRDFNMW5DdkRQZDZrNVZrOFhrUVd4cm54c3BjY0FMRVl1MDRUSzIxczZydlBYaDF3cmpmX1FnbkNGTDJTMHZwbmowemthZW1J?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdDRjeUFONDg1NFpISFpqdTVzMUo5RzRrb3U5ZWtmZm9fbGNSMlBxMG42ZjY2bkxPakZsVXQwaWxsRW1kUlhnbUQ2X1N4ZzI0YjJRX1RWU2taRmNsMThYVG1rc21zbTVMMFNrVDVBakVDbTJoVnBVVjFtOXg1eDJxMWN5V2xlU3RBMS1QRWJKYzZISDNEcWx1RjNrMEdaUlNVU05xN1dkVzBHalplT3dVMVdDOXB4bzdFaEg5bkhCMElQdw?oc=5"
-   }
-  ],
-  "creado": "2026-11-08T02:18:30Z",
-  "metodo": "reglas",
-  "clave_lugar": "31",
-  "id": "2026-11-07_calle-31-ciudad-del-carmen",
-  "lat": 18.637373,
-  "lon": -91.836728,
-  "pr": "tramo",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-07",
-  "h": "",
-  "ts": "2026-11-07T12:00:00-05:00",
-  "t": "Taxi corta el paso a motociclista en Cancún y provoca aparatoso choque en avenida Nichupté",
-  "p": "Avenida Nichupté, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGp3XzRGWFVjWnN1UXpfdmN2Z2xDQ3VoZ2lmNjRHS0psYU1MWm1BYVZKZnpPQmpjWlcweGp1ZGxtbnZUOFdIVW1pU1pfRndzRWxxdk1TWTJWZEZOYWMxcmZpdV8ydFVadFExTThVc1RQZWQ0Z3YwNDZvVlh5c2ZuVy1XcEpjQVQwOTAtUXBWblVqVW5hYTZHMHJhOTd5eE5Ebmo4Ynk3elFBQUxqUUEzaVdrc2M5ZjI5SGh1Vjl0QTJCdw?oc=5"
-   }
-  ],
-  "creado": "2026-11-07T18:39:26Z",
-  "metodo": "reglas",
-  "clave_lugar": "nichupte",
-  "id": "2026-11-07_avenida-nichupte-cancun",
-  "lat": 21.139901,
-  "lon": -86.863225,
   "pr": "tramo",
   "sev": "sd"
  }
