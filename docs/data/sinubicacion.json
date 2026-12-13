@@ -1,5 +1,46 @@
 [
  {
+  "d": "2026-12-13",
+  "h": "",
+  "ts": "2026-12-13T12:00:00-05:00",
+  "t": "Tráiler vuelca en la carretera Cancún-Leona Vicario y el conductor resulta con golpes leves",
+  "p": "Carretera Cancún-Leona Vicario",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanR1dXFYMFRCMFY0Y2hmVmlYdFVTbl80bWFOQVpCa0h2cVJXcFhZZWd3dlJDbjJfRXNnY3N4WDhpcGlheGtkVk9XcmtjdnhCSmVWUEZrcTVndEt2Y3YyRG5IakotczN6N1lYVWFRZmw4M2tyMG9CM0dHb3E3dHNVdGNfT1UwZldGOTJqQTFPV0IwWUN5QTRRaVJsVlBGRGZOdzdtSmFvODRncnpjYmNENkxJYi1BVWp4V2ZNT3BmT25Ddw?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "clave_lugar": "cancun leona vicario",
+  "id": "2026-12-13_carretera-cancun-leona-vicario"
+ },
+ {
+  "d": "2026-12-13",
+  "h": "",
+  "ts": "2026-12-13T12:00:00-05:00",
+  "t": "Tulum: fuerte incendio en el hotel Papaya Playa Project",
+  "p": "Tulum",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "REPORTUR.com",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnFBOXZvSGNITjRrMGhlUU5uanVuMWQ0SGRnWmp5TkU3ZHZaYlh6dzFzUDd0NHVhS3dRRTdNUTNMZ0o5VTJBZ2JsRWlNNTZPbElmT3hQMDFaQnF6YlBraXBLN1IzZWRlQmVWY2pRYjlvdWgzVm5YVHYzMm4yelFZemUzUUZuay1ISk1RN1dDS1dOa0M1NjlUUUk3NzM5YU9a?oc=5"
+   },
+   {
+    "n": "Columna Digital",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDF3SnVPS3phb3hfbGk4eElreTgyV1FMSjkwOFdwMnVwSk8wVmJsQ0U1T1JvWVZQVkhKOFdDdTlMbU1KR1JhOW94ci05Rk91R0xfbmFId2daeTV3QjZlT0NNcXl6TmdVcXpjUDkxekdnbWNBN3llYnI1SGwxV2Q3OHI3cGN1M0xaNHNqTzE5TlFiV1NZS3RCMHktSQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-13_tulum"
+ },
+ {
   "d": "2026-12-12",
   "h": "",
   "ts": "2026-12-12T12:00:00-06:00",
@@ -49,6 +90,10 @@
    {
     "n": "Instagram",
     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3VkszVmJkaU5zOWZhN2FoamdJSjhEaEJmaWtrOFptaE1nN0t2TnFIUm1kdFBBclE0QkdfTGdGUVNKbGl0elhpbm1tUTlLa1BEZXdjV3B3?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzRvcmpMTGlKYW1QUVNDQ0JuMGhiRkhzYTVmenFzNHloLVk3RzN1Z3c5U0VZZVlqS0U5MUxJRmM5Wnk4UkFWeGpnWmlyNGgwLW5hbklsX2dFdWVKUGVTY0ZnLVZzNDVTSEVheWJGTXg2NWU5MFcxNE1Wb3Z4V0xVZTVmdlh0bE9hUU9yNkg2NzRVdnFTU3RlOVNnMm1hMEhWdUR5eGpTMzVvNU05bHcyT0N3bWt3dlg3Q2Q0ODR5Z0RuSUk?oc=5"
    }
   ],
   "creado": "2026-12-12T23:57:49Z",
@@ -209,6 +254,115 @@
   "creado": "2026-12-12T23:57:49Z",
   "metodo": "reglas",
   "id": "2026-12-12_chetumal"
+ },
+ {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Incendio afecta Tulum; sucedió en el hotel Papaya Playa Project",
+  "p": "Tulum",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/12/incendio-afecta-tulum-sucedio-hotel-papaya-playa-project-3.html"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-12_tulum"
+ },
+ {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Motociclistas se estrellan contra auto y terminan en el pavimento en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTHpWeU5pR1NUNGhmVk9xOHhjWmx1R1ZyNVJad2NTWUJieTloemNDb3pDeVh0MEpjLWZCUTlMdUNFUG5ubmdrOG9uTmR0R0Z4dVBRSGJPYTVGRjlpcGxGRzl0OEJkazRjSFI4b1Bod1kxeXVkLWMyU3ItVFNRaGlqS0RjY0JEUXhKZGJIR0l4UTJHS0Z4YVR1a3AtVjZFS0k?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-12_cancun"
+ },
+ {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Tráiler vuelca y desata rapiña en carretera",
+  "p": "Carretera Periódico Sol Quintana Roo",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45RGFjbVNBMU1kYTI0RUcta2dWQXdVUk4tMTBGb0JsOVpRa0dDQXo5bnA0cV85SFZZQnRVTENwMk9kNXJPdU9jblNpdUdrSUJCQkMtdVluV3NlQjJXZkdtMFgxZlJTd0J1NGFZdEF1cThVdDNLb1c3U1ZB0gGCAUFVX3lxTFBxVUx2dGtLMFJ3U2dYMGN1X1NZb2s0bXlGSWtDQTlzc2RsbWVnT2U2UG5TXzd6VWEyNWd3VjFmY1IwZ3FnR1RNQWhWVTJ1RFpUcXdTWnBSMl83bFFkc1VPLWoyX0pKbUhZRzZBLXlLQUFmdjNKX2VvaWN5bU9vSUI0OVE?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "clave_lugar": "periodico sol quintana roo",
+  "id": "2026-12-12_carretera-periodico-sol-quintana-roo"
+ },
+ {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Turista muere ahogado en Cozumel",
+  "p": "Cozumel",
+  "estado": "Quintana Roo",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oTUlGTXFONVRmNlZnWVl4dVlSY0M0eG9jTlo3dlNaOGlNMXVtdGxSVHlmdDF0OU5XVkdwQUFaRmhKQk5OSGhXRXAxcVRKSVVSOUxEVG96RE84ekY4a2djRE1SU0xkckhES0xF0gFzQVVfeXFMUDVTN3VhVk43dWltNGIwRk5VZWlmaWVvcy1WRHltVEl1R2laVlpicFpPcHpGNGdwSWc5U09qb21XMmdKckxTZThRdDVhaWZFa1dCTDZ0cFRzVGREbWZXZ1A3bWhyUS1yd19mcWdYcjZtRWd0Zw?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-12_cozumel"
+ },
+ {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Volcadura en zona continental de Isla Mujeres deja tres lesionados",
+  "p": "Isla Mujeres",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGVsRDBiOWRJWEljNU5Va0tILTVIRk1KR2N0Tm5uNGpoQzJYbkg4RFNBWE9keTMxTjBZejJkZ29rS21ybWhIbnpiN0ktUXdoWDhfZVYtNkJrejRvcEhoOVp0VUs3R1M3X2RSa0syMFdHd0NtUjIxRzl0a1l5VFY0MkVMOXRER0hDUE1UZ0RfRzk3MU5VaXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-12_isla-mujeres"
+ },
+ {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Taxi provoca choque contra motociclista en El Encanto de Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0JyYjhvZW80WjFscjJ1V1hiLTFrdk5xcjVkUUFyMUU3SnhydDhFSURNb1ZSWXZkTXBPVTc0VVVTYm9ZYTU3bHBUbWJZdll2NmRWY19tY1U1cm9GMlpfQXBtb0RDMk9sUmMyR3lzLW01dzZ2Z3RrUHBpaWd1azk2SnQyQ3ZOb0V5T0E?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-12_chetumal-2"
  },
  {
   "d": "2026-12-11",

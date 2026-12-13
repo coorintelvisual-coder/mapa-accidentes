@@ -31,6 +31,28 @@
   "sev": "les"
  },
  {
+  "d": "2026-12-12",
+  "h": "",
+  "ts": "2026-12-12T12:00:00-05:00",
+  "t": "Motociclistas presuntamente alcoholizados chocan contra automóvil en avenida de Cancún",
+  "p": "Avenida, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVU91UE4zTm16Rm9Pckl5RzlTZXV2REFkMVlqSVlmNmMyRW5DaS1adDJoRjFZNnlIQzBPSk0tcVdzSk5Ea0lXT0xPUGhJbkQyYktEUGRQb282Sk45RXdLSXFnUzhjMXdDMlNfY0dadEhtZ3cxNkhOTlRrMkV5ZDZjTF9DY0UtUjB0aGhkQTVBcE1FcFhneW92Q2V0R01DUHBSSThsN1BfbGFFUW9BVHpLclVEdGQtalBPblHSAb8BQVVfeXFMTTNGVGwzVUllUlZKel8yc0pfeFRBX1dUUktMRm5vYkdRa0RvT3h4R2IwT1VvWUxsUjJmTk8xV0ZoT1NNTXVLSDlxX2NNVHRTamF1anlHX1FuRXU3bkRsSWJMQ1dYR3pYS2lnOW01RlZwRXZPZkJwWEdmZUZYdHBWTVF1SkFsVVFucUkwT0x1UnlsSUdBODU0QWlZOXh1ZVNMd29pdlVQY1ZRN1J4Z2RoRFFDVXRlS3E3RG9SbGZKMDA?oc=5"
+   }
+  ],
+  "creado": "2026-12-13T13:09:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-12_avenida-cancun",
+  "lat": 21.135531,
+  "lon": -86.918038,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-11",
   "h": "",
   "ts": "2026-12-11T12:00:00-06:00",
