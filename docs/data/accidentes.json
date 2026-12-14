@@ -1,5 +1,51 @@
 [
  {
+  "d": "2026-12-13",
+  "h": "",
+  "ts": "2026-12-13T12:00:00-06:00",
+  "t": "Tráiler golpea a Nissan Versa en avenida 10 de Julio de Ciudad del Carmen",
+  "p": "Avenida 10 de Julio, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/13/trailer-golpea-nissan-versa-avenida-julio-ciudad-carmen-2.html"
+   }
+  ],
+  "creado": "2026-12-14T04:57:52Z",
+  "metodo": "reglas",
+  "clave_lugar": "10 julio",
+  "id": "2026-12-13_avenida-10-de-julio-ciudad-del-carmen",
+  "lat": 18.644549,
+  "lon": -91.808816,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-13",
+  "h": "",
+  "ts": "2026-12-13T12:00:00-05:00",
+  "t": "Fatal accidente vial deja una mujer sin vida y un hombre grave en la colonia Ejido de Playa del Carmen",
+  "p": "Colonia Ejido, Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/13/fatal-accidente-vial-deja-mujer-vida-hombre-grave-colonia-ejido-playa-carmen.html"
+   }
+  ],
+  "creado": "2026-12-14T04:57:52Z",
+  "metodo": "reglas",
+  "clave_lugar": "ejido",
+  "id": "2026-12-13_colonia-ejido-playa-del-carmen",
+  "lat": 20.634372,
+  "lon": -87.089688,
+  "pr": "colonia",
+  "sev": "fatal"
+ },
+ {
   "d": "2026-12-12",
   "h": "",
   "ts": "2026-12-12T12:00:00-05:00",
@@ -2187,32 +2233,5 @@
   "lon": -86.908533,
   "pr": "tramo",
   "sev": "les"
- },
- {
-  "d": "2026-11-08",
-  "h": "",
-  "ts": "2026-11-08T12:00:00-05:00",
-  "t": "Atropellan a dos cubanos en avenida Lakin de Cancún; conductor escapa",
-  "p": "Avenida Lak’in, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "sipse.com",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2tJcUpOV3d5UGpZbUsyLW4tWmdTX1drWi00TzVMRk40STRKSFhHU3dXOWRoaWhzWnpyQ1lPZlRGOHRrTzhneFdjTHZCVEx5aVo5bGk3TTF6ZVZPZUZxRFJjOUVTcVhvZE1BQXY1cGExZUpjMmRhaTNBdUZDMkhLNVpMbnNOa1hEVERFOV9pZXB5d0tpcS12aDJvNENMdGtEd3RiYnJJQTFVR1VfWFHSAbMBQVVfeXFMTUlKUjYwWU0zRTA2eWd6Y2NfX2ZFc3M3dWM1eEZhcHU3bzVyeHk2aGZBSGxsNE9ZaVNRNUZ6VU1ZT3VsWjEwNUZxdW9Ha213ZDFGQVJfc3NvUE5YeHF3N2s4R2VDU2loQ1FBVUxXVnBrdUxuVl9zRjV6UXUwV3R5WUpGMVM2ZzlDcFFMVzM5Z216WkRZenNUOExqWHdnaDZKcTFXd2hleVM2ZWkydFlqVGFzXzA?oc=5"
-   },
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1ZKVXlUQzI5cXlnUnRnNDhmcmx2YUJtQTNMZzhUT3Vxcms5RjZOQlFDUGhJS0k1UkJGUlFoSnluUWd4MTZlNDgwWVVpbzNMeXROV1F2Q1VCZVRKakk5a2xvUXk0U1pyaVVwWEpIZi1DV2FoakdGd3lVenI5X2x6Zk5Jak1pWUNTajJUWEs0WXdWWm5XMlIyQUs0em1xaENFc1NXdGczbExrRnRvN2hOLXRMX3lTUQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-09T00:45:50Z",
-  "metodo": "reglas",
-  "clave_lugar": "lak in",
-  "id": "2026-11-08_avenida-lak-in-cancun",
-  "lat": 21.151967,
-  "lon": -86.90787,
-  "pr": "tramo",
-  "sev": "sd"
  }
 ]
