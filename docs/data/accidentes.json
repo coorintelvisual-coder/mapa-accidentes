@@ -2,6 +2,29 @@
  {
   "d": "2026-12-14",
   "h": "",
+  "ts": "2026-12-14T12:00:00-06:00",
+  "t": "Bache en avenida Colosio de Champotón provoca riesgo para automovilistas y motociclistas",
+  "p": "Avenida Colosio, Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUF2ZHVnb2Nya2VHU2cydVMyT3hZcUVzeTUxbEdtNWFoTGRkb2MyRkhtV0VZbUhYUVZSZExUOUZZRU1YSGFUN2NRREN4VG9lb3hTVXE3OXZfTmxlX0t3Sjk4MUs4UC1UNHBrQkNuS2lHVDBQZzVSb0JjMnRNVnhHaG1KRFFFS29UQjY0aEFOdE80bEZ6MUFkaE05SlZiOXFOd3RpSG5BQ215TWk2WTRqMm9UZ0ZHTzJNV1plY29QbWN3QQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "clave_lugar": "colosio",
+  "id": "2026-12-14_avenida-colosio-champoton",
+  "lat": 19.320927,
+  "lon": -90.72867,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
   "ts": "2026-12-14T12:00:00-05:00",
   "t": "Motociclistas resultan lesionados tras choque en Av. Rancho Viejo de Cancún",
   "p": "Av, Cancún",

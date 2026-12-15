@@ -546,5 +546,10 @@
   -86.829687
  ],
  "n|calle 55 de la colonia miami, campeche|campeche": null,
- "n|calle cimbrón, mérida|yucatán": null
+ "n|calle cimbrón, mérida|yucatán": null,
+ "n|avenida colosio, champotón|campeche": [
+  19.320927,
+  -90.72867
+ ],
+ "n|colonia san josé nabalam, tizimín|yucatán": null
 }

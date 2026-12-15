@@ -1,5 +1,115 @@
 [
  {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-06:00",
+  "t": "Fatal accidente deja al menos dos muertos en el tramo escárcega macuspana",
+  "p": "TRAMO ESCÁRCEGA – MACUSPANA",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDF4MEJpQ0MzYUNtYTZjTUhSRFpkZVVHa0pTbXgtcHBtV0ZOM01teFpkbWtKSk1OVWNPU2FUVk9ScGZZc2FRVGRrN2xja0RrQWotdE5iNmsxdm00ZTh3dUtJV0FRd3NZbDNrSUJIY2xTUkQzaG5PSGFRd2ZNa0ZXdWJnQnJtRDAteDFiTXVrSGkwOVozcVpFMjJJWXBFRWVaaGpiRUxnZ1ozcFdWWTRfeFNR?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "clave_lugar": "escarcega macuspana",
+  "id": "2026-12-15_tramo-escarcega-macuspana"
+ },
+ {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-06:00",
+  "t": "Xpujil reúne a 153 ciclistas en competencia de montaña en Calakmul, Campeche",
+  "p": "Xpujil",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajl4eUZNQlhsbEx5bDdsSEUwMVBfaHZWOWpVc3NoM0stRmtDbmc5NV9ZZXdDV0gyMGEtdU1zX3Zxek5HVklZaFZiOWJOLVVLU3QzNGZTOXV3WXFRZFNEdFdHeHpJR0MtbDJRVUw1a0pyTVRoY0twa1V6dVhVb292bXoxaTQ1T2pSRF8yRE93WlFFNEJfelFDa3BDYzFiLURnSFltR3U1SjMtaU1lTExHdNIBtgFBVV95cUxOUDZEb1VNS1BUa1g1VFpyUWI4WldkOHlyUm93RGNjcFBfRk13NkFhcVVwdVNPZGxtUjUxbVVBaVJ6TmppSjlZTjJfbWFIT3NvUi00azI4TlMyWUNRdWhyNVVOMzlTX1FGSFZmTEhyTDY3Y2d6akNQVFluVlFoSndhN3Zmc3dmYlBIX25sMEt5LVBxSC1KenpWV29rNzd6Si1icEFVakJlbFQ4dlZsNzRTLXpZLW5UZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-15_xpujil"
+ },
+ {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-06:00",
+  "t": "Trágico accidente en la carretera Villahermosa - Escárcega deja dos muertos y un herido",
+  "p": "Carretera Villahermosa - Escárcega",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario Presente",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHRHazNtVldDejFsTkN4dWFONXVnLXVaRHpjRkJ1a055S3VtSnRmQU40QmF5YUNGMzlvWjVCd3Fub2I4TEs1VVd2d1lRRVdiRnFjVGJVUjEtM2JOeExMMGIxV2ZtaG00bnc4R3pZUHh3UUdvaks4YkxIczhSNmxNQVZmR2FLeDM3WXhsQmtGUDNwdWs0OEU3NTlsTjhmQlk?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "clave_lugar": "villahermosa escarcega",
+  "id": "2026-12-15_carretera-villahermosa-escarcega"
+ },
+ {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-06:00",
+  "t": "Muere Francisco Puc Chan, referente de la medicina tradicional maya en Hopelchén",
+  "p": "Hopelchén",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmlPT0NYYzZGZUYzbU1MT0RCaGh3UmdpdEJRdzF3UldjSmFMWHRzUXQwVERqOUxQVU9rcnVVMkdYSkZqMXhfSk42elRQVXZFUC0yWDdxU2xXSGhPVmh4dEJmZ2NaaDF2a3dmN1BHOUNaSVFndjdJMDlMbGFFSEtJb3ctd2k3SnJmLTFhbVZIYUtvQUtFZjFJYWJ4blZKYVZnMHhYZThlZm8xWGtSMEZ1WHZkZXNEOG1BUWthVm130gHDAUFVX3lxTE1iZWpMVlBKU0pjSUduWHdUMEpSNXlfY0E3TGNfWWtsTTFTVnltOGRuQk43cEctX2JJaTBsYTJKZHNicTlMSFN0Y2FVeWQ3cUlvc0YwVlU1dENoX1g3aW92cVcwRWF5VktIRkR4NnY1bUMzeWZJbmh4OWpRSFZsSVh1cy1vcXpzVnd5MXRjdXVvb1RaeTB4anB5SHp5VEZpQnhBOXFKTW1zSVpWVDJCcVcwQ21mVHpDZXptVkh5cHMxaDA4OA?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-15_hopelchen"
+ },
+ {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-05:00",
+  "t": "Bomberos de Isla Mujeres combaten incendio en Cancún",
+  "p": "Isla Mujeres",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Galu Comunicación",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iNXEtVk16MHRhOHBhVHFscmt2ckcyRkZDcGVuSTBvQzZMTEhmbnVNeUlxdWE0X2ZVbnJwS00ybnB6OUY2Sk1CSlQwVVhraFVOSVBsSWNXbngtNUU5Q3dTMjlYNHgyNU0tTEgxNUdDcVgwM1pwZGtpeEd3?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-15_isla-mujeres"
+ },
+ {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-05:00",
+  "t": "Cancún, tercer lugar nacional en accidentes de motos",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0Y4YW55X3R4WjdiREpwREhUbjM4cTRKTGVKNEh5YVE1WW0ybWlEZC1BZXEyMnlwWDNjaFJGZWFuMXBzcWlrV3pOc29BMjVvOVl6RjhlZnVVUDB0RnJmdDBzaG5RTG8td3ZFaFVocndvMTRYNFcxWFpWcW15TkNiSXp5MnJKM0VRMm9ZbGF4b1VFOEJVb2NKVFZQMHpWcXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-15_cancun"
+ },
+ {
   "d": "2026-12-14",
   "h": "",
   "ts": "2026-12-14T12:00:00-06:00",
@@ -174,6 +284,10 @@
    {
     "n": "Quadratín Yucatán",
     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbF9qeVlaMFlEYjhyUGNjU2k4cWpLM3ZtZTdlZ3BPMWNTSXowNnRYRUtSS0lwRk5WNnh4V3dMZTFhaWFWRmttVGVFR0otYXhieXFrWXZ5VWZvQUFPcEFySWo1eFptdGJMQnpCcTR0ZG9oZVpFMi04VUZOeXpuRkhiRnVlUDNrSkM5VUhydnhQbXpFdDhUT2JYZkhrZy1mbHhKQVJzNUctdkZDeW5xSGZj?oc=5"
+   },
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSkRjRTJxaHhLZTlIRmgtMWxjMGI5dmV1ZVhlY1FSd1I0c1pBVi1SNnRVbXpVOVNoTFhQeFdqRFNRMjY3RHFJTXdWNmhyREhvdFZuTms5T0lpZE9hQjBEdkpQLWt0aXVKNmg3QW1RMVRtQVFhdU54blNJV0JUaHBGekZUQ08wQmsxeU04d25wbkN0MDlab2E5NHQ4UWo3TTJCLTlSejUwR25ISWVfdTg5Q083Zw?oc=5"
    }
   ],
   "creado": "2026-12-14T22:17:37Z",
@@ -240,6 +354,79 @@
  {
   "d": "2026-12-14",
   "h": "",
+  "ts": "2026-12-14T12:00:00-06:00",
+  "t": "Mueren tres mujeres en dos incendios en viviendas en La Pesga y Mérida este lunes",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Onda Cero",
+    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYWpNTGFWQTk5U3pWY0F4VUE0ZGdWdTlkRWl6NEhXd0hTWWNDR3k5eWhFSEhlZF8wbzI0Vk12X2ROdTRMZlRwVU9KRXIzLU9XTWZMWGFYS3Y2Y3pWRW41b2hvNkZBZWlkNE15dnRtaXJNdFI5dWZ1Z1dEaU13bjVJNDlrUXJucXpHblFGdjFpSmY5cVkyZ0RyeWRqdkxwb3ZJYWtZdUtqYU1ORFo0V1Z2Q3hhQU9ra1EtWFh4eVdqU25TTTJDY2tIdWY2VFNnbHhTckk1MjhuOXUtWTZCQmRhTzFKLTRWZmRMNV9SR3RmbWnSAfABQVVfeXFMUG9xazV4Q1FvRzhUazNGbTVxMWVzRGNHWDFNM2dtUDlvR0UwN1Zvd25sVVE4OTRqVVN5X0pvWHM0dlpqOWU3WUxvSXFfZUx6ZFR5QVl6aFdjekl1cHV2MFNHQXNHQ1VzdzltalpjQ19kQVpxV2ZjRnNnOUt3ZkQwQ09ZbExUNF9qRFN3TDJyZlpQYXB5c1liLXEyM0RxVVpUMTgyT19SZlNROHJ3ZkdZZ2dUUkNZcUQzN0J0NVB4SlhMQ21EeFBuNk0tQm8tSEU3N2RTcnZrRDFHbm94czVEY3I3WW0xYkhsNU0tdEtkdl9h?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_merida-2"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-06:00",
+  "t": "Pierde el control de camioneta de la CFE y provoca destrozos en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeE4wSnhsd3BnanBUNWRORWhXZkRuM2F6NzZ6WUFuaWhNUnZ2LW9BME5Ga2RwYnQzYUV0c3FQUy1Pc0diZVlOZW42dWNlOGNMd3BQRkVVZFVITE11VElva1hrbVcxTm5mTnBpaVJsSGVMUXFwOU9YWjlnNGRiSXZYSkVfYmRpcGJZRDNreV9aSmJkNDFOeGdxRE1XdWFwV29WdUZWb2tuTDVybnhRMmdOWGoxQkc?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-06:00",
+  "t": "Choque entre Camioneta y Motocicleta Deja Daños Materiales en Colonia San José Nabalam, Tizimín",
+  "p": "Colonia San José Nabalam, Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGN0U3FfLV9TLTY4Y1o4TGtrMTdEZ3praGg3Nk94SmpEd3MyZDczekxwUnhWNC1nUVFYSWYwTkViNTBDWEtoOFFFSldrSU1jRHpkSVAzcy15c3JUTzh1QTFVUmpZUWl6Y0VQaE5kaDVKeV9STkhIaWxzeElYd0lOTUltVDRaOE1UdWFiQnQwWjhCQ19jOEM1RDFQbVlsMzBvaFVaQ28ydkN6OF9lTF9JVzJRMGFMRWRNR09TdTFB?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "clave_lugar": "san jose nabalam",
+  "id": "2026-12-14_colonia-san-jose-nabalam-tizimin"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-06:00",
+  "t": "Motociclista en Estado de Ebriedad Derrapa y Resulta Lesionado en Plena Vía Pública en Tizimín",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbjhYVlJMOC1jY21sQ1F5NmtwSndrdDFCLUZXVXhkcEx5N1VGS0VlcWNiTGl4OTdIekZ1Wm5LV182b1hyaUgtanQxZ05keGpmVTdDUUZlUWNfM19YN0prT3ZzUzhYeFFkOVBnYkdUTHZqRVZVbVNjR0hrN0cwR2Q3RmxDX3FubWQ0SmRJNVdqSFdGZms3RnhaNGRnZXZaVlZkZl9MY0tZcDR0M2NIRmJQQUFWT0ZyQl9ZQjZ3dmtn?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_tizimin"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
   "ts": "2026-12-14T12:00:00-05:00",
   "t": "Galerías el triunfo vuelve a arder en Cancún, 13 años después del incendio que la destruyo",
   "p": "Cancún",
@@ -265,6 +452,10 @@
    {
     "n": "Quadratín Quintana Roo",
     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkg1N1ZDajh6VHBfNXpaaldKYVNOTk91eGlueVNjSTBaUFZBSjdPS1RIck9CWlB5cFZhdHdaY0U2NEdUVWhJSGZWRTdtUldJMTJJMm1JbXV6dlBkM1lVTmg5bmd3OTNhcmxPLVgyN0xQQ0lwNzkwdXNUNTBkQUNiTnpNTDQ0bTN1YXFwLTlXZFJ1TWpWVEU3amtrLUp0N3ZIQUV6N2ZSaw?oc=5"
+   },
+   {
+    "n": "El Momento Quintana Roo |",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZGMGhVeUwwYVd2dVZXajZWUFotNm1WVzhCQlhxVFhielRHY2tnaGFHVnFvNHBPTzJiZzFldTB5MFhJOUlSNHVHNW5PN3lGb0ozc0d0R3lBUkZ2cjlGMXJ2N0xRZkJLMXQ0OHR5WE5wekRMVWZ5VWZxcVpuT3FzNFBvT1hsYXBkUGljeWprV0Q3UnpCVXhlQUJrMDlreUdUSnVkU2VBZXpiemJncXlDNg?oc=5"
    }
   ],
   "creado": "2026-12-14T22:17:37Z",
@@ -283,6 +474,10 @@
    {
     "n": "Quintana Roo Hoy",
     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWF4NHdpZjlYODA4dGJYWUxQNUpxMnM1TlBpOTY4bkNnZkp3M19KQ3NnLWItMDRPRnBsVGdpYmhzdTd6bjFtZDBvbDdRYkpnVVRqdFdoWVdPanZsWldsMWJZSTF4clQtclE0YU5EX1duMDR3MUVDSldXVTA3eXRNcnprNEk1V01pRkZnVDUzdlZjNVNQSklfMEx1b29OZw?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JX3M5X2RtWkpwSVpQWFJja3RFMWFjeTktOWtoOUI3c3YxbHRtMUxSTXZ0d0E1Ukxzd0FxVlZfd29iNU1jRkpQT2hPRWhGQml6Qm9Cc1J3X2ZSLTNzbG5zcW530gFqQVVfeXFMUERYbzVaSWdvN2RZOVI4c2pCMEFmRk5aXzRud3FjNU0wNVJQM2VqX01Ja01kQkpJdWEyRi03VUgtZVU3N1FGZEJGYWxHcWZEZHV5WE9RZlNKZFl3aW5uRENDWjRiMVRqSjByZw?oc=5"
    }
   ],
   "creado": "2026-12-14T22:17:37Z",
@@ -377,11 +572,106 @@
    {
     "n": "PostaMx",
     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUtwczdpdmMxdVpEOE1SOThHMEVTWlNlZ0p3bWRBd19lZ0FtUkZRcm91eXdzb21TVGVua2dyN3J2RG1JVjlKWGI2dXdTdFdBSzQtY0tfR1ZtMkFITHFnbE9kQldRbzBYWE5zN1NKY1BoRGdQb0trMnltQUM5RjJUVVo5dUtJaHlsM0REM3lTYUZDVlVkaDhubDFpampRc0phdllDc1djTdIBrAFBVV95cUxOOVA2bm9ERUN3dDN1UWg0NVdFQlR2a2cwRVdpTWVtb045a3J2LUZFSWVEOFpCV2llQWlVaXVNZ29yY2EyQWExVHc4ZzFGM3I4QU1PN253S0xfUS1taVI4LTJhMWlzVl9NMjJjRS1SWkctYTdGbUVralZudkRwYWxBRFMzZXpvbVRZSFFwYjAyNUdjZndtRkI5RHZjdk9VZFNHaWo2S2VmMnZyZ29W?oc=5"
+   },
+   {
+    "n": "Inspector Nocturno",
+    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ORGItSXFHdW5nTFN5elowRXJGWGhoT1BNWDBYT2xUOU9IVVhmOW45V2xsSS1Ba1RfazZPNFdBbzlUSkJFVE5YNi1LeDJRU1B6bUh6VQ?oc=5"
    }
   ],
   "creado": "2026-12-14T22:17:37Z",
   "metodo": "reglas",
   "id": "2026-12-14_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-05:00",
+  "t": "Tras incendio: piden hoteleros de tulum restringir eventos masivos sin garantías de seguridad",
+  "p": "Tulum",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTl0bkR1azd3SkN5R1JIdXQ1UFVsRUd4U0s0Q2tjZlRHOFZ0djBqcV9JUnFWdXg2ZjdfOW9WNVpOeFBlUzVPYXVhM0pHMHlUTndZVmRjSmZaaEdMbS1sTHBtZWIwOGg3aWM3bV9QWXhkUnhIRzluQWt4QkZWUEZGVV8yYm5ITG5HSVVHcFA5ekE3TjRMUTd2S3lrandQSlV5Q256WHlYdzkwNWtJNncxYW1USENCeDN5YXhsb0F3?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_tulum"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-05:00",
+  "t": "Vigilan inmueble tras incendio en zona comercial",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWG9aRUJmdzNoSmpFMTF4T0I1dlNPeTA4aUREOF9ZT0Y2Nmo2bkxCVk9jajY5b2FuN2E5Q2lXZ0FrNW5HYzZjRGt0QUt4d3FzUGhzeV96UndCSDBDRGl1TVdhbVJJVURKMXBzU0JHRmxfelNuZjc5VXdVNHpVS25XZNIBiAFBVV95cUxNS1BsamZ5UXpKVW1IdDdnVmNraUV0YnhDc0JJaWFiOU1GX2ZFb0pvSmpDX2dobXdSR3hxdzEwcDUwMFk5N3p0OU8tWEl0VGp6NlMtdGdvMEFQUEluTXN3MGRtUkNBU0pzQkZTdk5sVldtV1ZhT1lSazZWQ3FLUVIzeWR2Mm1PU0RY?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_vigilan-inmueble-tras-incendio-en-zona-comercial"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-05:00",
+  "t": "Motociclista cae en zanja y resulta lesionado en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnhscW1XRXp0R0JJbU9XelVubGFsWGpRV3haaFlzNEl0X3YxS0dQUzBwZzBqODljYi1yMEdwdG9US19tRXZSNDJJeVBLWWxBM3FDSzhXeG10OGpNRGtZVlBERnNwamNuY3F4TERJN0huZkwydVYzeW1LZDJlbE9RQld1eUJIcDdhZmIyWGhkbw?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_chetumal"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-05:00",
+  "t": "Mueren madre e hija de 9 años en aparatoso accidente en la carretera",
+  "p": "Carretera TV Azteca Quintana Roo",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb3ZORnNaQ25lQUNnVGZ4S0tvcTZMc2NyZV82UW1NcGNMc2pEUVZZOTJNTllKVnZJX2tDNkQxR1dKaW1aQlhDTEI0TjJOT3pGc2FsTjZsWnZVaVJESzVZNEdXWG5MQnE0LTBMWXBmX0hsbGdocVhBb3VVY0hjSmFhc3RBM1V5Z2NNZGxXU1M3ZHptUU83X1VzZlNqYV9FVWVyS184a0pRUXBVMjVGbTU5MDd3?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "clave_lugar": "tv azteca quintana roo",
+  "id": "2026-12-14_carretera-tv-azteca-quintana-roo"
+ },
+ {
+  "d": "2026-12-14",
+  "h": "",
+  "ts": "2026-12-14T12:00:00-05:00",
+  "t": "Chofer de combi agrede con tubo metálico a otro conductor tras choque en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaXRzVXM0dWE0S3c5M3hBYWZIalliMmhEZ0NZNHhhMDdKZzAzcHJPTHMySlJLcWxCdXh0N3hvdWNGcWFXOWtfV2duN09UTVRtNUY3SjBBU0llTmdHTndhY3dUdDl4OXhnOW02OWVtYm5FSG1nWk1tNk9aY1p1anRkMWFnU0xqWUdNT29aWkxjbUF2QUdCWWdwSUphSmhHY2hiSXRMQXdoal92M2xNT092UEktczluMmZqS3VJazhoZjI?oc=5"
+   }
+  ],
+  "creado": "2026-12-15T16:40:31Z",
+  "metodo": "reglas",
+  "id": "2026-12-14_cancun-4"
  },
  {
   "d": "2026-12-13",
