@@ -20,6 +20,97 @@
  {
   "d": "2026-12-16",
   "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Incendio en pizzería alcanza taquería en la colonia Santa Lucía de Campeche",
+  "p": "Colonia Santa Lucía, Campeche",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/16/incendio-pizzeria-alcanza-taqueria-colonia-santa-lucia-campeche-2.html"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "clave_lugar": "santa lucia",
+  "id": "2026-12-16_colonia-santa-lucia-campeche"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Alertan en Peto por un hombre que pide dinero con falsa historia de accidente escolar",
+  "p": "Peto",
+  "estado": "Yucatán",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/16/alertan-peto-hombre-pide-dinero-falsa-historia-accidente-escolar.html"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_peto"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "¡Quieren cobrar fotomultas en un Periférico destrozado y sin mantenimiento! Mientras el gobierno de Joaquín Dí",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zQXdaVklHdm4zaW1QV3BYUFQyNVIxS2UtNG1abl9rSmdpWDJyXzRmNnJtS3lUelBrRnh6S1JvRHVKek0xMk5NUHVPaUhGd2RRT2c?oc=5"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_merida-2"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Dos automóviles colisionan en el cruce del puente de la Caleta, en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjVZR01rYVhieW1GMVhrRjlwaDVhVnpQLUE5dV95QXVfcWRXWGhRZ0g3NWdlNWF5OFBBdWJJX2tHa1VnT0FyRmFYX2U5TmhxRm1SVW1lWnBQa2QxVnVHVzRZNV9YSG91UDhDdG5BUGpPNUJtYVNUWnBibUVEaVpjZjVsQ3JyNlk5b3U2VEE5TV9RV29NLXk4MzNPcnlDTDh6X1F0eFAxUWdsZG5ETDl2YmF6SjdpTDBtc0VlUnVwZk5PQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Motociclista resulta lesionado tras colisión con un automóvil en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXUzVUl3Uk9wX3BINzFIOWtDUkVlV20wUnpOS1NVdVNILU1NcGdFM0dVV0RoSkliakVISGlaTGxNZzN0NUtHMG9OeFZpaU9MX1BoWkJJclMtN212M3E0TFYtdWtVbVlfTlN2bFZSOThrZU45eUtFMDVuVkxibzNsSGNOYWI0c1pfZHRBX0dkM1UzYWZaWllHMm9rZFgzSnZ5eVFnT3FpT0RwWmIycHhpQkFFSE4zTnFIZ1BGLW95eEc2dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_ciudad-del-carmen-2"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
   "ts": "2026-12-16T12:00:00-05:00",
   "t": "Vuelca pipa de gas vacía cerca del Aeropuerto de Cancún",
   "p": "Cancún",
@@ -29,6 +120,18 @@
    {
     "n": "Quintana Roo Hoy",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaGRJb1BrQ1lXSGZDeS0wYm1KM2w0QzViT3UwRnhmaGpySTE3am9pOGs3LU5TT0F4UGZMc0s1WXRES20tM19DRGJuNFdRbVIxckExRnBuSFQwU1NYZG9NdEhZRmtkNHBJU3QyMmhfSURIMHlzcFZ1U2tsZTQtZWNNSW9qMjNCbVc4RkU2c1p0Ql81WGJTLUREREZhQUJxQzdnT3JacQ?oc=5"
+   },
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbHdES1JPZ3JOLUlOLXpfeFdOZ0FzY1k1czFPNVFjek1FUG9pUExPS2pqWHYzMXIzeWx0Qm1mSEIyYXhKN1hjR092cTFCdEd5czEyazRZUDRjdWFNX1dGUl9sYm9WZW9xM29WeXpES3lHTXhjM0lzc05UZDBYUl95X1JQcm1wSm1HOEpB?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ09WYUxaWkpLRGVKS3g4dlF1c0xPa2FVdlJ0Z1BiV18zZC03cDl1YThPWkN2dGpRal9NSEdvdERuRDMyVUg4OVdTRFE5YTVuM25IVzVrNDFtaWpSSG1qLTRLS05NeE5feDBJdEFGZkswZGZEQjlIVnRFLWtRWGRVZjEtYkU1Ym5X0gGOAUFVX3lxTE5HZFNBejFKSUtEcGZPVkNCTWUxSFU4N0l4d0J0QU45WWRPLWxuUWxlQWVkZG9Cc0pNcFE2Q2R6ZXBIWktrdE1MUHJqUTZaNk5SdzZROHN5U3pGdThBT01ObS03eEdxdzNqNmJxLVcyQzRza1E0LVVZeFk0RzdaZU5nd2RHdG9HeTFOT0pGdnc?oc=5"
+   },
+   {
+    "n": "La Verdad Noticias",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zWDJFN1BBaGY1WGpXU1AwajZzd0NSeXN4T1haQXNSRlFTR0NHRzJaMFBPMWdYeHAwYjBtQmNDaHB5NlJlTkdLcnZBYnp3MWJqMGFwVXBvQS1lNm9PaklNMEk3ZGw2ZXpzRG0tcktyblBPVzhOS1RramE3b9IBgwFBVV95cUxNSEI3NDhHV2RFTTJxbXAwaDRNNGhQSjFHdERlQUVaODJaRW9TYWc0TXRmTWdJc1UwU1VMQ3RxSXRWMWYwWUlLLWtDNmx4RmJTWGVZbFJBWnF1bElhN2ZHMkY4UnRYNjY5SHhiS3JMb3VNdVNwVGd5N3NKQXBBb2o1YllTZw?oc=5"
    }
   ],
   "creado": "2026-12-16T07:57:49Z",
@@ -65,6 +168,99 @@
   "metodo": "reglas",
   "clave_lugar": "caribe",
   "id": "2026-12-16_fraccionamiento-caribe-chetumal"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Transporte público de Cancún acumula 359 accidentes; usuarios denuncian inseguridad",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/16/transporte-publico-cancun-acumula-accidentes-usuarios-denuncian-inseguridad.html"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_cancun-2"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Conductor vuelca y termina sobre el camellón del tramo Playa del Carmen-Tulum",
+  "p": "Carretera federal 307 entre Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/16/conductor-vuelca-termina-camellon-tramo-playa-carmen-tulum.html"
+   },
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzhoNENqSk1hMnhnRXdCWWRFd1czanMzUnlYMjNzVUJJTUZ3dXZvVUkzNGxFWUVBMl9mWEpYUFJvdUxYV2pXT1RvV01xM20wZ05nOV9mZVRwQ0YwYk5aLWNuOUg1bDZCZjZ5NWFidlZ0ZFJlcmh4b3I1cmFyWnFFX3gxM1kzWThtSjFXd2FjTQ?oc=5"
+   },
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0tCNVFPU3ZDSjhJVjhPRWZLN19pSUFqSDI3cUtQQklWNmpSd3NfTXUzVlMza2dJWFZJTGtVd081b0dUNUluQ2lpLUpYeE5RWGJmdWtFWnh1OTBjeDhybDY4N2EtY2dLOURYVTVCY0k5MkVvaWMwRnJjeEhYQmZsbE13?oc=5"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDVndm9zUW9JUlZRU0ZsckwzQ2ZDd0FIOFlzOXFHd3pPTjl5cnNYTHp3dFhpYTdOQXpMNklCS29neFNDRHQxYlR4WXlrYi1udnR1U2JxQTZoUnJOU3VVSnhrdkFNR2hlMnJVa2dMR29Vb0hOeUl6b25aaHFVR19HZjJWcGJhdDRaYm9xR3owN2tsLTk4b1hKT2lrb3NQNVFTcVBFaUxUUXNYRUoxQkg2QnZIc3V5bF9VVWQ2b2tWRVlRbi1I?oc=5"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal 307 entre playa carmen",
+  "id": "2026-12-16_carretera-federal-307-entre-playa-del-carmen"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Choque entre autobús y van deja tres pasajeros lesionados en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGdpRmNCRmRTVW9PWTdKSnJ6c1lkTmx2c0hoMHZUTnNERGhlWVY1Ul96UEd0QWxaVW1jVzg1eXJ3ekd5Tjh2U2NBVUEzRkFsOUVUNldoaS1vaVpCbHRTSUUtc09VaW1Fc3Z0eGs5c1V2ZXlyYXRkdU90SGNvU0Mza3FqWWk4VzVheWJKV0oxTHI3LVlIUVBaV25XR05XdGxrVFVnVmY5TkdVNVM4SVFzTTlwalhRT3JFUVE?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObERkRk5UR0tQTW9QZ18wbTAtWDBja0l5R2ZOb2tKOWJLSHRZZEx4UDZXZTZnTnpnM0FZVVF3bldZYUVjUkNuWnBvWWRGSDVaLV9jS19qT1F3eTBBNVdpTUFia3lDRjBHaUU0eTFvdUQ0blNFamRfM2psU2t4ZGpGMExmcHhwUWNtaVhpcER3RzBFOWFTQ3d3S01JWW54TEtTTzVRa1B3?oc=5"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_cancun-3"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Rescatan con vida a seis tripulantes tras hundimiento de embarcación en Cozumel; buscan a Canelo, el perro pes",
+  "p": "Cozumel",
+  "estado": "Quintana Roo",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "NewsDay Caribe",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdmo0QTRobjZTa25nSUhUWU8teklvbjhqdTlpU1c5MTNvQUdIZFBQeGViUVdaSEY4Tk9KaTVXMjFVSXc5STFCYXU3ckRDYXBVMEtoUjJVajJOSzI5Qk9EaEVWSEZPb0o4TjE3TUpXcFZHMWI3Z3hCUmU2bU52TEFrYWJuZDBpT0hpUFlqVzF5QnpjUzJNN2w0VTlMTzJ0bUxvdnBUZ2NfLTlIaVRocGdzVm1TNWMxd3dacEFsdEYtV0YxY2xiSjMyY09yaXBFa1BVQk9YU2s0NA?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdU9vazVta0hNaWVBSkotRWNxc0wyaU9oeVhIWldfWUlsTzRLTEFZcXBFaHJBME00amtoVjRUcmRTS3A0V1hDbG4tTTZKeHp6LWhPVUw5R2FPUlhvTmRwNldaU19lQkxJMzAzWXdkeGRrWDAzNFMxdmpaSkg5RGx6NU1zSFgwa1FSQS1mLXZ0MElBcTN1ZVU4S2V3?oc=5"
+   }
+  ],
+  "creado": "2026-12-16T18:50:54Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_cozumel"
  },
  {
   "d": "2026-12-15",
@@ -343,6 +539,10 @@
    {
     "n": "Digital News QR",
     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMC1OWURCcDAxRG56b2tVc1NFYjd2T1pUeS03QlVyRkdfNGVxVTA0WVljNFpPT3pSalBFeHNjMDMtaDFFM05MQWduX3NVUU12Nml4UGEyelg0M3RJd1c4YnN4cHVmbnVnV2FOVzI0RHMwZFNnMWRpdndXdDlvNDlybFh3?oc=5"
+   },
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUFCUUc2amM4bUdfWDAxYmJhVlhsRkNwWmtCc204WU1kbFNpMURmU1FsbDVIV3YwQlk2OHBIRU12bkhtdzNodjlpOF9BbjZpWHFXRjFxVEIyMnE1aG5PQmJwLVBjOXYwZUJxSUxLTDR1QTgxalNYc29yaVJ6WHJJNTNGQzJnTEY3Q2pOYkJJRVB1eGRrZGNYN2ZSZGtxUVhGTWlMNmhCbkJ6N0dzcHlXNw?oc=5"
    }
   ],
   "creado": "2026-12-16T07:57:49Z",
@@ -15882,379 +16082,5 @@
   "creado": "2026-11-13T16:07:36Z",
   "metodo": "reglas",
   "id": "2026-11-12_pierde-el-control-y-choca-contra-porton-de-una-v"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Bestial choque de motocicletas en el centro de Progreso: falleció uno de los motociclistas al ser embestido de",
-  "p": "Progreso",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "- Infolliteras",
-    "u": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOOXBDWlAyWlRidDdqbXhTc3p5aE1BbmQtV0dSTUxZd2xBbmlfenRLZWVpSlEzS1BBMGNueXBsVHdqUWVYU3B3djFZdGhpS3E1R3JVT3d1VzBOUnh4WXBvN0xoTVJiRDJwZG9TSEJEN2RwRjJEOG50ZzBzQ2hwdGcyeW5oM2FSVEotVmxkT21xTDFXWlJLejNieFVrY1VTeHRSTlZVMmdGejZ1SFRpZjRSQzRoWFUwR2liWHd5dk9GdjkzTkxhcFB3dTFwVHN1ZnE0cWJlNVh2RFk5cHFyak9naF9jQ2NyQzJXcXVKZ0JBWFFJQjBFRk1pREx6QnVmMDlnbzRWdC14UU82YW1YT293UklFeW5waTFTRHRLemZDQ0c1bE1vMnZEQXRzZm93YkhkSkE?oc=5"
-   },
-   {
-    "n": "Yucatán a la mano",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM09QRzd2YlF1LVd4MTVnLUtvNXJ2OHNLMV94NnVjNEpVS3otTmRIVGlJMU5RamlDMmZSZ2liLXJmdTd0OGpYd1Zrb0pWYTR4bjdkSk1sbTdBbEJWS1hDRDFnRHlwZGFUV0FJd0pnVWdLb3ZEUjNQbG9mbXpuaWRxQnlDQ1J5bE9BWVdlODZFcnM2VTVPcnp3YnI2T2s?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T14:01:51Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_progreso"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Cable de alta tensión mata a una vaca en Palizada; habitantes alertan por líneas eléctricas caídas",
-  "p": "Palizada",
-  "estado": "Campeche",
-  "tipo": "laboral",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/11/cable-alta-tension-mata-vaca-palizada-habitantes-alertan-lineas-electricas-caidas.html"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_palizada"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Vuelca tráiler en la carretera Mérida-Valladolid; conductor habría dormitado al volante",
-  "p": "Carretera Mérida-Valladolid",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/yucatan/sucesos/2026/11/11/vuelca-trailer-carretera-merida-valladolid-conductor-dormitado-volante.html"
-   },
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdENROUVMODh1VzdsNmZ2NjFsNUpPSmdYT1JGX1dzem5BM19WcTNqQmZ6Y1hDaWdPV1RZel8tRkFUbUE4VmRsYXFFZWxyYTZtMXNrRXZ3RXVoV3NJelpEb25Jbmc0dHVYTGtvc2RpcnB2UDN4R3V3dDNZUEtjdUFOTVBhWTczMUY2WVZrV3dSLUpJMnZPU1lUZ2R1ZVJKalJvMDZQY25UbUUtQk5NQzM3eHF5bWMxc1FIbGdTLVVoalg4RzlRMTZLaXlBUEM3eUNJa2NsekdGRQ?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0FscF9tWUQ1c05ITnU3c3NIa3RVYVduUGZ0YUh5c1VUYWVHSFpmQ2xjN3JyaUdPek00MXBuMkNLM1UydHROSzRSS1JyMG5VS0tEdmVpaVN4VGZxUFNtYjZ6bUJJM19veEJwX3JScUlfQXpRZTNQejdIU1JLOTdiQ2ZHZzdJYU56N2t1Y0JFUFVocThYZmpPOS11c1RxS3N6aUR5SkFfRlYxbERpUmswRlNtR0V2Q2UtNVBn?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "clave_lugar": "merida valladolid",
-  "id": "2026-11-11_carretera-merida-valladolid"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "¡Camionetazo en empeño del Centro de Mérida! Guiador huye tras el choque",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Quadratín Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3ZJNUZLQjJmZm1yd1lRU281N0EwMEJBa1NCQkxVaXF4ZGhpeEFLQzFwd1BMZ19Ga2VtRTB2Zlg5V0ZiWFBzQkNSQndDYXZJQWY3VENiRkx4bE9ENjhETVNBeVBqUHpybmtoY0NmNU1kS1Y4d0hGV1ZYNDVSUTBqT0xtRUs4X3Z3c05ELXhzSW95LVoyNkhVeVEyV2VjWDA3NlVQN09HYktyeVFVYXJQWlR3?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_merida"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Volcadura de camión en la Mérida-Cancún: detalles del accidente",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Digital News QR",
-    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnZmhuZllZcFdiZ2gwSWpMWFlyNDFiYUFaNVg1M05qR3pJbUM0SWVkTGF6ZENSWmktV1hnVjNaMkFfb1dzQVBLY3J1QWhvSlJkQUNlZ2VFRXVPZzZERnFMLUdYUFlMdVdUdGxuSGNsVk8?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_merida-2"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Camioneta termina dentro de una casa de empeños en el centro de Mérida; ¿hay heridos?",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLUdheE1iWGtfdlNEMEF3d1RHZUswdFc4UERnVDREOWEtLUJBcVZBbjFJbEtQeGRObDFrb1o1UnFCZWRsNVZHRzRsZi1mY2hnRTRMMmlDeFBDYWo2SFV0ZXQ2ZHdGeXhVRlpBSXVOUE94MHV0aVdMeXRmbnh0VkpEM1QwV05NaEZKN1FaMHFKemc2eU9YWGFieDg3LUFWbVliR1dLb3VRd1NCUU02b3B4cU1zMDh1ZHF0ZXlTdUFKNTdfakVqdk9TanB0WktpRGp5dDc5Sw?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_merida-3"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Tráiler con más de 50 toneladas de maíz vuelca en la carretera Campeche-Mérida, en Hecelchakán",
-  "p": "Carretera Campeche-Mérida",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/11/trailer-toneladas-maiz-vuelca-carretera-campeche-merida-hecelchakan.html"
-   },
-   {
-    "n": "La i Noticias",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUdFdkd5eU1wTHRiZUtFck15X3M5WU4wQ2huMUVtU0lFcnlDbTlxdUZUT09kNU43bl84SVlyaXhhYm9VNTY4VTVfRVk3MWdYbXgzZ1M4OWVBZGN5VGdtWmZQTkZ4S0JPdmdjMmdfclZOTzlLLXo4LVBkelZQTmJFYTB2RnNOdDc1NS1aM2p2aDMtRHgtaHhLT3dxdE5uOHdKME1rSXpoWXlNUDNoRjB6MktYNA?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnJrN21vOWlaMUJHV3B2TExVREU3MkJSTkNleUZUXzhDZmdZRXFVUTVrSEtnVEZEVnZLQllmLUh4UlZ4azNvQ3NYNjVpcDNkdDlLUm9za0J0QWY0Nm04ZHFlbUE0NnQ5X0YzallPM1p0NFNqSDFkY01rUGtGRDlsNGI5LVItdXhkbFo3ODV4VWtZU1p6ZXluRUFrZWVWZlJzWFdTQTRid0xyQ0hfZHdPWTdJUkpXdw?oc=5"
-   },
-   {
-    "n": "Tribuna Campeche",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTE41Vl9ZVHBtbmw2MldMRUZtZlM2bTk3UVNVeUh6N2xRQzN2UXZPVU54R2NFSXI4dlAwZU5tVkdrYjhLdW9ERmpHU01pWEFYalNjME5jRlZOaHZ1cG45ejZkZjg4VUN3bFp1MlloRVBudnBQeEVzODE0TWYydlBwalZJa1pBaGVPN3hZRnBjU05zZElsb3dmYjVMa1p3cnhvOTRWVk5DS3NzSjgxQmhrR3B5dFRRemlSR3lyeUduaWQ4MXJZYzBWaFFaNldJTElZYnFLUkxQaw?oc=5"
-   },
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSm02ZExIOVVvWHd2aXgzX2xocmEzV3NIOVc5MXlDdC1ranh1ZzZEZ2RRenVHYmlFQzR2dktlQ0JRNkR0ZW5qWFA0d2dBMUhGdEhQelExMlFCU2RtX25icENXemU2UFdoU1A5MG1TWndQU0J1Z3F4Z2VQR18ySmxMWGNja2pvekJYa3dVSmRhc0FRYnF1QUFpaGlDWnd3YlRBZDFTRVZ5R01jTDZ3N1VPVVA5Z0tlT05xdUE3ZVpCaWVjWWFYV1RicUJvLU1ZMlljZmtvVHpDdGk4NEVmZjhUWDN3a2ZoTE5Hemtj?oc=5"
-   },
-   {
-    "n": "PostaMx",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTDF4MGxXemNoY3IwSEVjM1RnTmdXUUVYdkYyMk00TUdRNWloYUZhVWtsT1ludXFtQzE3UXplZzU0eEJBcHluR2NXdXAyQm5OMWhfZ2NUZDdCc0dZZHhVR0w5X3V2TDVrUUh6NEZjMFdYSWlEQlg1STJ1SzVvQThMdy16M05ianRhTEFNaXVGME9rZzJ5OW5vVVVoQ3ZGUGRmOXVwdGtpb2VnQm5FNXB6OUtnUmZWSTd4b3JKTU4xQWN6ZmdjRHppU0RKUdIB0AFBVV95cUxNM2pSVDI0OW4za0w4eHp0UkFrTXFIZ01MNjhRUWN4VTYwc3JQaW1yVVlWRm85NFM2STVYcFJINS1NZS1SR0JjcWdmZmd5ZDZEM2xNdkZBcEFZaUh6Unc1QjE5SWRabktVZ0xna3RTQkJBOEUwTW42Mm8tR0JfLTh6eGdPMmJ3dmNScFhvenlmMWRJUkptMnJ5Zk1MSkJHT0ZFWU9uMUVFMzFvR0tRZEtWQVlOWWRiZkxteTQwUVF6RzN2SnR5eU9tWm9GQlBITlFo?oc=5"
-   },
-   {
-    "n": "TV Azteca Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQkJ4eC1wWEVlTk5qOE53cWl4Q2Jia01VbXdOUWhYX0syaUZ1S3I3dW1jcGlPR05DbTlBQ1ZHTUYzWGlvcDJOaVFqQjlPUngxSldoN0JVd0M1dVZuZXNfS0k1amxKU2VKNmtwcF9Hdy1lVXptU01UVkVSX0pBb08wZ0FudmZZWTBKY0lhbmxDN3QwY0d4UVRwdUdXcjFRSTNFTjRXVElxaXZwVkh6blRkS1dHSVJMbGhfcHZGbGRFVWp5RVEwdklZTlJMU25RcEVKLUhBNjU3bVpfS0FpVTRzdjVEeW1Bbm5xNXVKS3BvTFBiZTRtdW5mM3hDQ0loTUk5?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "clave_lugar": "campeche merida",
-  "id": "2026-11-11_carretera-campeche-merida"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Una densa nube y un fuerte olor a basura y hule quemado sorprendieron a habitantes de Mérida, su zona metropol",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Instagram",
-    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2WWhXQmlMcmU0SDNOdGtnc3VJT3BuXy1uN0ZGcWF5REFsX3pJb1ZGSkZSN1F3Z1hqTW82M2MwNnhnMFdSeXFVUVNwY092N0RzazZuR3d3?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_merida-4"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Poste de alumbrado público está a punto de colapsar en Champotón; lleva tres meses sin reparación",
-  "p": "Champotón",
-  "estado": "Campeche",
-  "tipo": "otro",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJ2Qy05Rmc1aFdoZGM1MzdNbWhDdWpSYXk3WS1XUGdMWUF5NkNwbHJEYTNVMXBDNnZYNW91V2tDTUMzU2laSmstNlpLaG13RVJZS1ZPRjN6U1lQMUNmNnZpQmpNM1B5aHg2b09oVHpmU0prYlhsQS1lVXZoUG9lVG1sdzNyUW43S0paZ1NWRlRjNWFGV0w4SEdNeFhqYTlQTW9GWjR1cHhiYkF3T3lCejg3bS3SAboBQVVfeXFMTWdTcWZMcURWT1lUMVNVN0NuUkFXN3JQcThTbThSam5HdjhyaXExQ1U4S2FlRVVGeHpJNldMbWJuZF9TcFNVbElUUExrTXRWY0Q5WE03TjZGX2ptZUhYb3FwTkZ4VEhKdW5zX0tuanMydnFsd2loQWJwRGJGdDNVLUMxVE5oYUNhNzNEeHhzNHVNbDJzODM4dEowQjB0UDJRQmxxcGs0YnVnZ1R1OXBOUjd0czg2ZFFFVWp3?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_champoton"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "Basurero de Baca en constante riesgo de incendio",
-  "p": "",
-  "estado": "Yucatán",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Sol Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBveWtubkdsdy10NWh5VWxwVmNqemRVRlVHSVF0NVFiTVdSM2NyRzJ3WVNabkE1aG9vQTQ5aUNZbS1fOGdvZnhyOW5BMEUzSDJlN3lYR1ZSVWxSaENmSXlKUzV2M0VIUFJxdjJhcUtCX0w1Z3FHenhSTkFxaw?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_basurero-de-baca-en-constante-riesgo-de-incendio"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-06:00",
-  "t": "¡Susto en el aeropuerto! Hidroavión sufre ACCIDENTE y evacúan a todos sus pasajeros",
-  "p": "",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNTBXeGdHNzhrQzlyM3JUWXVhUVNfeHhsaXUyU0d0cXpteWJpT1BBRm9oc0dUM1lsN1FFREZVTjItN0JUZXUwX19PVUdlWXotVm1MRXlYMm5WMmxUcG9VRHYyWE1HYmRnT2k1MkJyWnV5Y3FHWG5zWERIZ1RLV0FsU0sxaEdSUHM1aFFVa3FYbHVJUGxoWWZTZlFBcVoyUVRNZzJ4b1l5UHRVc0dBeXFMVnpWWWxCQktQaTJlZE9aOXRTSmNQMUdzT3lmcw?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_susto-en-el-aeropuerto-hidroavion-sufre-accident"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "CARRETERA 307: Colapsan dos accidentes el tráfico entre Cancún y Playa del Carmen",
-  "p": "Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Caribe Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU01RMWwtZWw1YTJCYkpWTTV4R1BQZ19FcGhNcGMtSGVreWdZUFM5TUJ2NTY3TjFGWVdUQWQ4LWx3U3dyd1VONkY4dzItS21JVEJVTl82dzkwd1FteV9qZURmaEFTeHF2ODlmZHhuVzNJSWFia0ZNX1NNSVhubjlkdE5FWFNkekNwaXZIYjd5MDlmS1VsX2Z1SGl2TFpiMGdlRE51U29hNmVSeGcyeWc?oc=5"
-   },
-   {
-    "n": "TV Azteca Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFQtZ2pIUDJmeWhmRkliemU4Z3RhWC1mRDJCSDJ6aWsySWtTVThNc0FkdGt2bU55TVRfZFluWE1oaW1uTmVyM0s3UmZPMFJCV0RGYTdpSFJVY3lCcXY3eVVzUzhmN2UyZmRadVVqUlk3UE16akNESFIweFBhXy1oQnBrWjhUVUxrdk81RFFid0NsdVY1S3doaG1fTUh0TmRrb2R2a2VvTQ?oc=5"
-   },
-   {
-    "n": "Quinta Fuerza",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMlUya1lpUk0zeGlrd205TmN1RUxJYXJqU0hnY0tTMVlKNWpJYWZZa1d4eWIzdDc1V3ZzU3RsQ1E0bVkzcTNraHBpRDVuc0U2eEMyQjFVQjBGWGRDMWNRQTlhemhEa3VWOFllazk3cnl3UDdrSmN0VlBISHo2VkNFNE1ka3d3QW1BV0FkYktTUE40Z0xxMFUweWRrZU9ZclJFdTlF?oc=5"
-   },
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3V2ZnRwcWNLSk5iU00tNnNnME41bHRUclpOaUxybjJZRHhhZkFtc3ktcDlNb2lERTNyd3lMNWRCTFIzdDNKX19iOWxmSldQbVhFTUliZmh0OVJlZkFBNUNWakhFQjdsU2doLTd4YmJkbGJSZE1BRzhDUHRINUUwM2hoaFFvWTVnMmFSVXRCSjNHZElUT1hNcWJBMHJWQ0Vacmc?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_cancun"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "Zanja sin señalización provoca accidente en Chetumal",
-  "p": "Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Periódico Sol Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR1pRdGNGZk0tcGV5aVVLTVdmSEhzUlREY1ZmdGtfbHpuOVB2TnFITGdaN2ltRjBMYmZuSGJCV05fVHhNVnpFQ3d4dG1ST0FNMHZ2ZFBYVFhxY2NCeVA0cmJoS3hyTmd5Q1k4Wi00OXRocWd0VzhoczR4NkdpcTd2Zm5SNlkyd9IBjgFBVV95cUxPU28xeEwtVkhNVkh4LVd0ckVjN3VWYXEtRmpUbEl4WlpFSWlacHNvb09hQlFNWkV0SkktQkxTT1Uyd2JrVUZ6Vkk2RWQ1LWo4STA5ZnVjd0J0V1lqWW1pRVJvWnVJaFhOUU1VeUxMa2xLb0g5blY2YWhrV25ad0pUMno3M3E5emdvLThqR3pn?oc=5"
-   }
-  ],
-  "creado": "2026-11-11T21:15:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_chetumal"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "Frankie Muniz es hospitalizado tras accidente durante prácticas de NASCAR en Daytona",
-  "p": "",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "El Momento Quintana Roo |",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUi10aU0zR3l2SHVLX2w5QWl1QUVwZjZsa0lpUTJyQUJCZGI5NndEdS1YcVhZVzg5V0pQMUdGT3lseFRHVC1kWk1BOVdybVQ4X05Da2dlbkFYSjZTUGNrMVNEY0FIdEllNkVxekZ1dHlxVFJTNDFaNi04bF9kenhOTTJLZHNZVlhkOS1tbmVYVHVfdVUzX0JOQmNLNlRzU3JjWG1waEpDcUpuOUlpeWV3?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_frankie-muniz-es-hospitalizado-tras-accidente-du"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "Mujer lesionada tras choque entre taxi y automóvil en Chetumal",
-  "p": "Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1dXQllMcHFDOVlJSmtwRmdhNExQdU1fY0lIOHRfdjFFbjVCMk9ualQ4SVBaWXpTQnVJWG1FZXpMcFF3TzlKRVlNYVB2SWFzV212cGpiR3d0N0dOYUktMWZBS0hxNFFtSnJMc0VwZFZ5b1Noc2J5U3dnTGZ3ajZ1R0xxYV9KZ0ZlZWRudS1BRlRZWm5KMVE?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_chetumal-2"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "Al menos 12 mu3rt0s y 50 h3r1d0s por carambola en carretera: Así ocurrió el m0rt4l acc1d3nte",
-  "p": "",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWZjRGFWUHFoOWp0NUVxcE1vSXhUbzQ2eEVvM2JVN2dMQXZTQlJ3eUJOVENKQmxSX0c0XzlCSDh2NmdaOWZ3dkNTd0VKZXF2ZEFxcWpwdEZvVXZZemFWbXBZdTNXVW5pU2JhczBHUm1zdUhYNjZtakNuQnE2dkZtYnlhR0RIbGtIRXRwbVgzdjNmWDg3SHdmTjdpVWxhWWFFQkFobVVqUk5RZDB3N2ZzRkhtNlk0LUh5eGdNb3d2T2dtc0M0SHVEcW9xdUpXQXh4?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T02:50:09Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_al-menos-12-mu3rt0s-y-50-h3r1d0s-por-carambola-e"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "Violento impacto con camioneta deja a motociclista con lesiones de gravedad en Cancún",
-  "p": "Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnhPcWl4dGhURnl5Vno5elQ1emJCQzBvOGtpWlo3dTJELVJLeVA4YklXb25JQmx2WVhHRVpranhGdTgwRFowcktMTU5RYnFKNkthX3IzQXZucG1Ub0dDX2cwejlKY0M4S1ZIby1YMzBSV2FrbWZ0Qzg5TWhqVW9RZnJ5RXBJWTRjc1A0R29rVVlhQktuS1hya3FVaVFJdWxYSmZjTUxsV0Q3Wkw0UFhGRXB6MmJUb0U1T0s0MkgzOGtmbXdyLUk1MtIBzgFBVV95cUxPY3NQdDkzWGlDS0Q2UVlYenpYbTljS3lYQzA2SU9oMUhrUzZaeGVoVG9QZmxVN0EtUnFlQjVvWk41QTluMWZ4aXBvOWlpYlo5cEJkRG1WTy0wdFF5Zk4tZjEzZ05XeWtFX21pYmVwcmlIdU1wbDk5M0NDSWEtUHFCblpzNV9Ba0gyUXNwWm9zVTBnWHQyaEtRWm04RnRQUzQzQ2R4dkRoVFVvaWt0aVJ5ZmhXUHNGaXkyekdSVlhKQ1gwWkhSbFR5WEZmQlFMdw?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T10:53:31Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_cancun-2"
- },
- {
-  "d": "2026-11-11",
-  "h": "",
-  "ts": "2026-11-11T12:00:00-05:00",
-  "t": "Taxista provoca Choque Contra Motociclista en el Cruce de Insurgentes y Andrés Quintana Roo",
-  "p": "",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Diario CAMBIO 22",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR01sSHg0TUpXYm9TT0NRY3FsR2F5S0NlZkJ6aTllS1pCaVZSY2lkYXBoZmd0dDBwTkhOa29NMzZHUS1WZzFoVEY4OThoMVNEWkZRQTNkLU94UE5mZGl4NFlqRHpKQS1WMlVZVmZ2b1dCekk2U1FzdG5kZGRGd3ZOY2tKQWRmWEpJVXBNdGxqSmU0NE5KV0xxanFPbTdWMEZja3ktQmpiYUVBTG5xT0gzcng5RVdsQnhocHc?oc=5"
-   }
-  ],
-  "creado": "2026-11-12T10:53:31Z",
-  "metodo": "reglas",
-  "id": "2026-11-11_taxista-provoca-choque-contra-motociclista-en-el"
  }
 ]
