@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Motociclista resulta lesionado en choque contra automóvil en la Supermanzana 230 de Cancún",
+  "p": "Supermanzana 230, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmo2X1FmM0xJdTdGQ24zTDU2R1kydDUxVXFTM2dwbEU5U3hQTDc2UWJjbldvcDllVVg3M0NUSmw0SWs0SGFKN20wQjJuemQ0aE5iMW9LQzd6TDgweHhUMVVHTWhSeFNHcVdNQnZNazBXSERaaDc5QlU1el91cDR4XzVPTk00UHVuMlFRU2tKT1Z6MXZlZDREQUtqUXU1X1ZqaFpPeHZOUXpDVktRZFVTQXdpZWZjMmhPMV9sY25qQdIBxAFBVV95cUxPU1kwMXl4aHl2VnAyVVVVbmJDY2Z1NTd0VFNzamVyZlp4dnhDT0dUdFZlc0FRUS1CZW1HemF6YkdyMzZNZnhvMWxJMHpyY196SE01eEZzZFJKZ3NNcXhwbHNINk41VC1RcURNZ09WVXFWTUN4cFFpUEl3bHZaQVpKaVlhdEhRMzRBakZkMURnQVdyZFByeHJJRENRT3JtdHA1RmFQeWRrZ3dtZ3VGWjQ2Vll0UmVBYkEzUmtJbThiREdkaHFy?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T07:04:41Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 230",
+  "id": "2026-12-16_supermanzana-230-cancun",
+  "lat": 21.174336,
+  "lon": -86.852359,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-14",
   "h": "",
   "ts": "2026-12-14T12:00:00-06:00",

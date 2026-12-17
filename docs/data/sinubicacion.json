@@ -120,6 +120,14 @@
    {
     "n": "Sol Yucatán",
     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTVCb2lXbEsycDhBSUFBdkhUWU5nblUtSXBwTDhhX2hRWFB6eVBfbHdPU0F5Wkd1UWRmMnJVY09Sa3FBQ0VzN3gwX1doTHFXV25jUjFfVWl3WUJRWUtmcVBkTkU2cDF4aXctQWdtOG52WEc5cEl1Um5KZTl1UzhXM0VaOXcyc0FtZERyR3podm1tTjA?oc=5"
+   },
+   {
+    "n": "PostaMx",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS05qQWluTFR6SDRuVWlWWEMtbzdMZlJrWlFIRlN6LVZFdnNMT1pCZkpiSGFxMHo4RkNDTjRoYk1rUkxacGZVekVsVDU5NmsycmM1dGNFMkgxNTFzQ3VrX3BpV2FCZVIxek1TTXJPRkJvYnhtcUFFMWVSYndybnBEZlZJcloyWWFmdVFMblJWOTNSbVEwSk5URDkxaUVJYi1tT1J4cmo0VUdZWWVfSXpGaWJfcmvSAboBQVVfeXFMTkgzbzVTVklhODhRUWpVY0tiUnJmSXE4XzdIckZrNUlFRWFRdzlaYTRnRUNqQi1QeV9fR0ktbEJ6cHd0QXRQby1qTjUtcnRfU211SGFUckFqQlhOT1o2X0hfSVE3MC1acHpjVDR5eWdBM2FoVzFfRk9Md1NlRUo2SWJqWVNWTldVOF9kWnVMWTROMC1nc2FNbzVFYmFFM3NubTM5clR2Q1JyWkRwMWt4cnYwZ09mMFRMTmhn?oc=5"
+   },
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0FjSjhJclplTV95X1o1WXpXSDZjcFREQUpWd3BzSnNWQkNGY3FDMDBTWlpZQUIxU0VqaFVkTExXUEZZZTlVWnFQd0YySFp5WHhYVDNwUkdTZnA1a2xfOEllUk5aemt0emxlcGcwQzFMeGpJcGdsMEdqdTNsOC1ic3BVWHA4NzJZUG5yb2hvVUtNdDdFbDFTRFRIMk5kQVlhNk42SHZoejZGVUZsLWEyVw?oc=5"
    }
   ],
   "creado": "2026-12-17T00:52:12Z",
@@ -198,6 +206,24 @@
   "creado": "2026-12-17T00:52:12Z",
   "metodo": "reglas",
   "id": "2026-12-16_campeche"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Motociclista de 62 años se accidenta en la Valladolid Uayma",
+  "p": "Valladolid",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0RfalVLU0VRMVVKaUY4aTFFR29maV80ZHdCSWp5cE5TNmxxVXJueFRMUURTOWNhbFlqMXhwUTA1dGlxaDMwY20zV0F4anA5bDZ4Nmd0b2Fod1NqZGZPM0FNelVUX25tNm9ERzd5aW9WN3RrRHV3ZElHeDdWY0pTcFBGOEhtZkUtUXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T07:04:41Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_valladolid"
  },
  {
   "d": "2026-12-16",
