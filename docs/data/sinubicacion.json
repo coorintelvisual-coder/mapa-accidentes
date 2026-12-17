@@ -111,6 +111,97 @@
  {
   "d": "2026-12-16",
   "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Trasladan en helicóptero a Mérida a motociclista herido en Tahdziú",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTVCb2lXbEsycDhBSUFBdkhUWU5nblUtSXBwTDhhX2hRWFB6eVBfbHdPU0F5Wkd1UWRmMnJVY09Sa3FBQ0VzN3gwX1doTHFXV25jUjFfVWl3WUJRWUtmcVBkTkU2cDF4aXctQWdtOG52WEc5cEl1Um5KZTl1UzhXM0VaOXcyc0FtZERyR3podm1tTjA?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_merida-3"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Taxista choca contra piedra y termina entre la maleza",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEdwWml1bFF2M2FndnM2ZWNIRVZRZXNfOUhFdVR5T3hiMkNMX0duT2FudkVmVzZyV2JvRnMyODcwc2ZNYnZNZVJrQlZVRXlLS052ZTVYNUdYM3VoZldrNHF3TUdkQlBLU0ljcVY1NVJYNTZ6eDMySHdPQnFrd2lUbEZR?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_taxista-choca-contra-piedra-y-termina-entre-la-m"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "En Mérida, aparatoso choque de Tesla deja un lesionado en Ciudad Caucel",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3NHZWxnS3UzRGp3UVJWQlhPM0hOV3h6TXVJYmE3ejVVemROQzI4SmN3YkZuNUNLbG1xQzJyY3dySVhWOVA3NFVmS0piejNNN1U0OEUyWXdJRExGRENwdkNTMVBHWkFGWE9VZzNNa2k5Nng4d05aLWpEQ0YtRnFSUlZoWm5KZUwwLVNFYzg0X2RIeWhmZnlHOExuczBMVjI1SkZtY0l4UEJvZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_merida-4"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Aparatoso choque de jeep contra volquete en la carretera edznáuayamón",
+  "p": "CARRETERA EDZNÁ–UAYAMÓN, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3F5WXRCMUZtYlNqTDVwOVRSek1WYlJ2V2JUVzhNNjktT1Q0TlR2Z29SVUo4RHpYaHJpSUdjc0p4Qk9RaUxkcnFzTkJoV3R6OFRyR0F3emUtUXpLYThCMEY1dUU0TkNpU1J2OVAtcmdDRE5Pd0VwQk9NdmRrbGI2RVJHVncyemlpTHpFdllMenN5ZXdoRnJFd2l3cHM3OHJWcV81U1FTdTlWQV9BeXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "clave_lugar": "edzna uayamon",
+  "id": "2026-12-16_carretera-edzna-uayamon-campeche"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Conductora pierde el control de su camioneta y vuelca en Sendero Seguro de Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnRydXI4X2FCZnh5dHpjY2JQbGZWU1FkSVNRV3lYbVpGZWlGQ0FNRWZjdThTcFo1MWR5SHY3YnNwV094QWlYOUxGUUJtcjJGSXpFby1CQUp5UjJVdVRZMVFKY05DSzBxLTNTT1VFV1pQLTdlY0xEZTFvdUR1TkladDNRMVU2N0hZWlZxSEd5NW5oajVMa2xEZFhYcGU4U2haNEdPeTBLUTRzRXhPekdvOGNVdWlfSnY30gG-AUFVX3lxTE1BMmNxcmVPRXhwSFFQZWMwNjhHN0ZUNnVBcTdoU1pQb0xyRnN6cVQzU1JmcW1uY01mQmpLQkVoZGZ6THROVlEwcERkS0RWUHJ3Y0VjUjhHckd0MUhtMUZEY3pkVm1JQW1sRXNwUC16ZmNXN054dHNGZDZEMjNqY0dnYmFVZXVWaVdwbmdtOTVMNnBsQzNtXzZBZWx2Q1I3eW9mOGlheVpUQmwxWEJkZDlNd2ZraThmR1l2U2dWeUE?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_campeche"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
   "ts": "2026-12-16T12:00:00-05:00",
   "t": "Vuelca pipa de gas vacía cerca del Aeropuerto de Cancún",
   "p": "Cancún",
@@ -132,6 +223,10 @@
    {
     "n": "La Verdad Noticias",
     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zWDJFN1BBaGY1WGpXU1AwajZzd0NSeXN4T1haQXNSRlFTR0NHRzJaMFBPMWdYeHAwYjBtQmNDaHB5NlJlTkdLcnZBYnp3MWJqMGFwVXBvQS1lNm9PaklNMEk3ZGw2ZXpzRG0tcktyblBPVzhOS1RramE3b9IBgwFBVV95cUxNSEI3NDhHV2RFTTJxbXAwaDRNNGhQSjFHdERlQUVaODJaRW9TYWc0TXRmTWdJc1UwU1VMQ3RxSXRWMWYwWUlLLWtDNmx4RmJTWGVZbFJBWnF1bElhN2ZHMkY4UnRYNjY5SHhiS3JMb3VNdVNwVGd5N3NKQXBBb2o1YllTZw?oc=5"
+   },
+   {
+    "n": "Galu Comunicación",
+    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uQzBQT1NBQUtqZVVZSUU4Mnk1NGJXdDllZ0hVTnNxSHkyc0tsMmc1bGlIdk5vQXFVQ2lPRVI0Y09pQUd3R3gyT0w3MFhpSDVOMHZqQ1B5MVpselZ3N2lsLUNMSVBKMm5tOFE?oc=5"
    }
   ],
   "creado": "2026-12-16T07:57:49Z",
@@ -181,6 +276,14 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/16/transporte-publico-cancun-acumula-accidentes-usuarios-denuncian-inseguridad.html"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUVJRnZHOGVDUS1LaWoyYjJtdDhoMUduaU53blFQYmEzZm1KWUFaQ1FsTTF1MnM3SENmU2NSSnVDWHE4QVZrMnJmYTc2aU84RTJQek9GRTlqX2I2emU0elljX25GVndnT1lGT2RNYlpKak1aOS1oS253WFExWE51S2t5TkzSAYwBQVVfeXFMT05EdlY0VUk2cU94c2hPcGJDMEVwMVZHWlRrNHJSSE9LbllDWTlSdDdwa0R0MTZGaHlSM19LdWdOQzZjMXJfOU1FUWpzaHFnZzRobFVuWnA1REJkTkh3N2tTaXgwTlNpQWFFZThsNzYyekxGTDNHNDhCX3haT0x4UjFVVDJNTkIwMktwNEs?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3VwUHlXdzlnbmgyNUlPUWdvUHdKLURnMDQ4d3hOVDdHLXlMWXloRmMtaTBBUWp4Y0J0N0NfaXpBQlZjcmxUYl9jQmN5dG9PQmN3V1pJaUstZ1JwYmtGbFJlNWdrTDJkd1c4a3ZzTDlRdTVZRTdjUU9PY2Z0aVhaYU9YdzZ2NVB1cE9RTy1lQ2VOeERTNmR5NzdPdG9PWkdWOUhTVU9uVzcxdlpvX1pSaE41aV9iT2M?oc=5"
    }
   ],
   "creado": "2026-12-16T18:50:54Z",
@@ -261,6 +364,136 @@
   "creado": "2026-12-16T18:50:54Z",
   "metodo": "reglas",
   "id": "2026-12-16_cozumel"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Accidente vial entre motocicleta y vehículo deja un lesionado en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTmN1czZBNlZrZ0ZoRW9TWHhGV0V2a1BvVXd4RmtyRm02elp4MDRKN0hQQUIxc3lWVmdkTm16dDVZbkJ1Q0tFTE1UMkFSRUJYeUF3bkFPdmh0VTdzdHBYTnRrUE1vSlZ4b2RxU1E4QzdJczdyZlRmdEVQTldYY3k1SzBvVWhqYjZSRWc0RndGVG10NXdwSjFnR3lkUWhQXzJKdGo5dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_chetumal"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Derrapa motociclista en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yZW9SMDNGZVRwT0x1Ym1sVVNhZksxbWU0RXUzc2cyQ1pnd0VodlNjTEFsLWstRzJ3MkNUV1Y0MGNVXy13Y05jLTZiWFNQSUQwbXRZWUpzWjRwQkF2TmM4dXRMX0lCSjBKM2930gFzQVVfeXFMUHMyejhfeUVBY3Jsdjdqb0tYVHdXRlNFMlF2bmtOdkdKek10YjJwWHBCU0FnQldOM05pUWtHZklwWXJteUxoZ1dlZ3Nid0dGUF9kSEh4QWZkekcyUFQ1TnJJbjJ2M2dEYlRGcV9yeFptc0RsOA?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_chetumal-2"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Choque entre combi y camioneta deja daños en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVXZrZl8yQkNfeDdYWkJkVWRzc2liVlhzQjk3aHdSM2R0SldnYjhOYUVtUGFLX2ltNVRYdWxPWmtrSGVLTjBBZzFCdWE2Z0xEVnVmUWJBeVJkamRsdGc0aDlhTU1hanhKaGR6aDBtZHlmcFd1V3VnUVFaZHE1WGRIOHJodXo2bWVDbmdRTVZaU091d9IBmgFBVV95cUxNVjU1Z0FuUWhVUTJUem1kWmxwblJHdXpYLVcxcjJ4T09hendVOGpTWjJaeEpTclhKWFJNMkMwd2ZJY2RzeGZLSUFfUGprWm1aQklfRGFqNmQ3TXBCSXNRVmRZX3ZzdzA5VkhIZHZjbHNDZ2NRZ1pLS0d3eGNKeDdvMHpxZ2lMbXBKVFdfTUhjNHBiQjRUZ1VEaDJ3?oc=5"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVh0V094NDJmb2FCSGo5bUJ2bzRNclpkTzVnb3N0UnM1aXJPNi1QWEtVTEF6U2wwVUNsSG9WcU9ZYW9ZUXAyZmt3YXF5Z2xyMHJkQ0tuQS1HczB2NFk2OE81em4tOXd0bHNQOVN1RDAzZkE3SGI0MXl1TGZMU1d1NlltdTMteThEeFEySjJraERhVkl6aE1MMy03cWZKV3o3YzF1NXRvTE5vRmlZUkNJ?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Explosión e incendio sacuden planta petroquímica en Texas",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdS1UVWo5M1VLRW9zTXl1VHRQOVpCdHJYNzRwNTdRTW9Fd3ZSUllzd3ljRy1yOWlMWUlscDVTem1TNVdfS2txMFF5a0NkZ2Y3ZXZhZjczTk8wMVFaLTNDVDNqb21DZ3ZtRlBJbEE2SlZUSzNVLTJKZXctUWlBa0MtNEVIZk83R3hsQzl1NdIBlAFBVV95cUxPeHExR1pTZmE3X2xkdkRjLTZ3RndxVnVDZFc5M0JhTTdHbVdETTM3TVZsN09JNnhSN0JyMTZDMVhZZ0VBWHdjWG9WME1zdmhsWFAzT19fNjkwYnF2TnN0aE9CNjE4VGlHbHJNcWJsZ0NDbDIydmN0cEttTU9XTlI4N1Q4cjlGNVNzQWd2NEpscFhfVzFY?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_explosion-e-incendio-sacuden-planta-petroquimica"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Rapiña tras volcadura de tráiler en Matehuala",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ldHpjUGNXLTFjblN5UHR2S3RsZER4dUNWN1BkTkxvb3AtQ0FqbGhCQmYzTUEwRXpGaHhTVVIzbUhxS29iQmFyaV9US3l5Y25Udm5zRzRFWE1GTEFJb3ZSOU5oRlo5ZktNelV5NmVFZzVPbG9YRWd2d1dac1jSAYQBQVVfeXFMT3c1SnE4N3VsS1BtaUozN2R6bHFGVDVHMzA4YVIwVEZIcG1Gc2ZnRUp5SDJkZk82ZDF2WEJkMzhFVVV2YmI3eVNLMEh5T1FNQzJkR2dFT2NzTHZIR3ZHQVNXdkg3NzdPM0xPTFUyTlNBR1lJRGtOLVdHNXBGdjJYZDIyZ1R1?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_rapina-tras-volcadura-de-trailer-en-matehuala"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Carro de golf casi atropella a un niño en Isla Mujeres; señalan a menor como presunta responsable",
+  "p": "Isla Mujeres",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXA5eFhhaFloMDZjeF9kRXJ5MWxjVUF5VWZKQ2xwazNsWkwyRkdBeTlGQl9CWmM4eHFabXhjQ1hUV0I0dWhmdVV6aVUtbXBGMmJsRm5BQTdFSU9rMS16bExvd3loWWhCY1NzME44TjdKVDJ4aVlhcnN2MmdyYUFuQzhqekd0a2VjbjZtYVk2eW0yTndmSk5EQkN2WUNySWNxdTBBR1FvNUx4MGhmWWMyQWN6T2UzNWdqM01XSmZxczRDdlpCMU01OU10Y9IB0AFBVV95cUxPbkdPWmhQSGRTUXQ0NWZJaFRQemdBZWdwVzcwTFhnVUoxUGk3bUl0TWNEUEI5QUQ3Nnl4VEJXZUgtWGZwbms4akFCbnhFbF9TLTdNbVZJRUtPSzZzSzJXVlhRY3VIM3JwbnMxNnNfQ2ZvbnBkZ0xBMy13a2FSb3ZtRjVud1pCWEIwelRBQS1hb2w3aEdLV2Riel9GRmRHbWpWXzZ3SUFkNmFDWGY1Qkllb1J2aG5UMnRaZUcteUQwT3NnWDZnc1dfMmpsenpxZ1d2?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_isla-mujeres"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Caída de árboles deja sin luz a comunidades y colonias de Felipe Carrillo Puerto",
+  "p": "Felipe Carrillo Puerto",
+  "estado": "Quintana Roo",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRURiSDM4Q2dXNVlmWEJRTkpaa3UwcXRRZ1U5SzNUMUVmbl9NRXlRN2o0cEFlckg2aXJnODFaTlFIRlZUdDVnTlh0eWp1MmZYOGItQk1rYkgxQWFheUh0NmtTU19JcUpNY0dXbGVVRmwzQnZoN2cxaEtvQ3lTcjJaSEZRZFc2c0tWc3VoMjBubENZZGNYOE1tNHUySjZZSkJ0ZXhwQnI5VWxscG1HVWQ0X2szUkczTmV4VTl2dnM0UnF3eVhjbnFNWkw5U2vSAdIBQVVfeXFMTnJlR3BjNlJmSVBHbFNCdG5GQkRrbkFjQ1M0MUNhVEpyNHZwaDg2bEtzTG04SGNJN0VGQVloWW1EcnNyMWRoeUVCMHZGd3p6QXktQW5IU0p5UDBSUjFVVDB5T1NGZW9nNlV5YXh5VDFadFV0MVFkd0NiNjBNcjcyLThPUlFRLUZfU2ZWYWRKbWpBbjVOcl9fQ1FpdWtUTmpIT2xsM2dwSWZydDYyelRNU0steUZCVVhEM0dVY3dvMGctb0ltMk5WNmxoQnhxRXlWc3pn?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_felipe-carrillo-puerto"
  },
  {
   "d": "2026-12-15",
@@ -647,6 +880,24 @@
   "creado": "2026-12-16T07:57:49Z",
   "metodo": "reglas",
   "id": "2026-12-15_cancun-2"
+ },
+ {
+  "d": "2026-12-15",
+  "h": "",
+  "ts": "2026-12-15T12:00:00-05:00",
+  "t": "requisitos seguridad comercios Cancún extintores salidas de emergencia incendio avenida Cobá",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Momento Quintana Roo |",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2xKNzRFN2ZOUGNsUHdINFBmVGpyM3B5OHRlWVJUOWtfS2lDa3BsRkQxU1ZabmhVV1psVmlERVlIbndCbXZjbFgwWnhHQ19Xdk1ZSExMczVUX3ZXQy04RHEtRlBzNDZFM3RfRnMxZERhTkVwTTFSejFNU3UwTXpkdW5vTHI1OWppQ3pPUWxWX0UwZTdOREZTQlpEUGY5XzUwSFRYT1JMOUhtb1ZXVVlVb2FZbXEtREtWNkF5MWFkRQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T00:52:12Z",
+  "metodo": "reglas",
+  "id": "2026-12-15_cancun-3"
  },
  {
   "d": "2026-12-14",
