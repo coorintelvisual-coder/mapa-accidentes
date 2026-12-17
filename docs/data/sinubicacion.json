@@ -66,6 +66,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHhhRE9NM0F5Q2ZSbkYtaE1QWnozYTYtcS1wTlpsSS1fTV8tNFY2Ny0zX3B0ZVFSU1NnVm1XY1VOaW1fa2Q4ZmRFQUhYVG9jV1RCaWg4R2MwQ0JoX0VqNTAydUZFOVlPem9mRHV3RDA5UjVPZW1iZHFPNzY2cEFHZU4xdHpJQUtyRUdTeWlpXzlnRndoRUtYUVBaRnJBYUl2eUsxZnZHSkVWeUxBV0luMlRSTDJxTVVjY01fQWNUVmxNMWF0Q3JHaTNtOF96REdsRkxN0gHYAUFVX3lxTE5haXBCUDhvNklkMGppQ3NnY2dhdUpYSkgyVndoQlhldVd6dVFIeGN4V3YxS1pENk9DQnBhZVRWcmR1SVIybXNDczZBS0V6RnJwdkMwYXZVU2paYm4yeVBoc1RqRXhWb1RmTnl1LW51bTRZTml3VTdPRTBNUDVyOFQ2bzFzOVZCZzF5UDVtNld6Yi1UWTVicG1QbzRXcmVRMFNuZDdqOV9JQTQ3djdMcUY3c0FNaU90LTl2ZmRyd3hVamxfZVBwWmxOdDJUdFV4dVZRdEdYNjFzdw?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpZV21Eal83NXRKMkxxamFVNWxBTEFEb0xaRFl5NE4wTUdmNnZ3LTRLM2kwczlTR3lQVkhUT2JEX1JMMHpseDJGUlhhaEhPT0I4VngxT3lvbTgwUF91ZnMxQ21wOHdGS0lyNU1iSlpMSFZBQjdvNVRHTnpSYTh4M24yaExfS2tvWmpNMkp3eFdWMS0xM2JJa0xiNVYtdm95OUQzY2tqMnFIdTdSLVJHV3U1aEFneDVmYWRj?oc=5"
    }
   ],
   "creado": "2026-12-17T19:39:52Z",
@@ -91,6 +95,24 @@
   "metodo": "reglas",
   "clave_lugar": "yucatan",
   "id": "2026-12-17_carretera-de-yucatan"
+ },
+ {
+  "d": "2026-12-17",
+  "h": "",
+  "ts": "2026-12-17T12:00:00-06:00",
+  "t": "Fuerte Choque en Tizimín: Automóvil Queda Destrozado Tras Impactarse Contra Camioneta",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjkycjZCQm0yTi1HVGRlNXlUVGFYUWl4RnNzQ3dnQjNaUl9yVVcyQXJUZGFhelJoOFBwcTM2a29hQmxNaVBRSTNWU0JRUkRZV2g0aExYMWFQelZwclpDMlJvSUFzT3o3aFc2YkF3RS1YcDlrTW9vaGJhZXZQYkZFbG01OUplWHFkRlJ5NTlQZDJ0aURhOEVYQVF5QmxyUFpZZk8wQ1d2SUx5T2JuYTVHWA?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T23:31:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-17_tizimin"
  },
  {
   "d": "2026-12-17",
@@ -128,6 +150,42 @@
   "metodo": "reglas",
   "clave_lugar": "bulevar kukulcan",
   "id": "2026-12-17_bulevar-kukulcan-cancun"
+ },
+ {
+  "d": "2026-12-17",
+  "h": "",
+  "ts": "2026-12-17T12:00:00-05:00",
+  "t": "Choque entre taxi y moto deja dos lesionados en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXkzd09qOFZYeUNjdHFpbVRlRk5fYS13OU40cThPam1mWUhJOXVKREVqajRXYi1JZnZsc1NZRXBIN0NMMEFRZGFlWVo5Vk5XN0dscmtwU1FQYUtIelpTN3FiQVpDV3F5Q0RQWU9zdGhxYXNNdTZXX0hyWjlOdWwzNkZueGxtZWtRWHhtNlNhcm9TU0Z0dXZDRHkxbEE?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T23:31:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-17_chetumal"
+ },
+ {
+  "d": "2026-12-17",
+  "h": "",
+  "ts": "2026-12-17T12:00:00-05:00",
+  "t": "Conductor huye tras chocar contra motociclista en Mahahual",
+  "p": "Mahahual",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVko5Zm1md0pWTnEtUVdGZHl2bUladjNqUzhSWG0wb2Z0YzU1TnF0UzNvc0ptVUlXMXNJc0dKUC1VdEdHWmtSTkc1RHhnU3A5Ui0tMDBSemZ0NUxMRDE5aHZac0lOcVV6eFpIWmtwNEFiOHVVMFVTd29xOFRMSk1YSUZrcG1OU04tSDc5UHNlTDM?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T23:31:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-17_mahahual"
  },
  {
   "d": "2026-12-16",
