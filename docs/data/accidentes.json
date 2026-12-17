@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-17",
+  "h": "",
+  "ts": "2026-12-17T12:00:00-06:00",
+  "t": "Ciudadanos persiguen y retienen camioneta involucrada en dos accidentes en Ciudad del Carmen",
+  "p": "Avenida Periférica Norte, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/17/ciudadanos-persiguen-retienen-camioneta-involucrada-dos-accidentes-ciudad-carmen-2.html"
+   }
+  ],
+  "creado": "2026-12-17T19:39:52Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferica norte",
+  "id": "2026-12-17_avenida-periferica-norte-ciudad-del-carmen",
+  "lat": 18.651324,
+  "lon": -91.814621,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-16",
   "h": "",
   "ts": "2026-12-16T12:00:00-05:00",
@@ -11,6 +34,10 @@
    {
     "n": "Turquesa News",
     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmo2X1FmM0xJdTdGQ24zTDU2R1kydDUxVXFTM2dwbEU5U3hQTDc2UWJjbldvcDllVVg3M0NUSmw0SWs0SGFKN20wQjJuemQ0aE5iMW9LQzd6TDgweHhUMVVHTWhSeFNHcVdNQnZNazBXSERaaDc5QlU1el91cDR4XzVPTk00UHVuMlFRU2tKT1Z6MXZlZDREQUtqUXU1X1ZqaFpPeHZOUXpDVktRZFVTQXdpZWZjMmhPMV9sY25qQdIBxAFBVV95cUxPU1kwMXl4aHl2VnAyVVVVbmJDY2Z1NTd0VFNzamVyZlp4dnhDT0dUdFZlc0FRUS1CZW1HemF6YkdyMzZNZnhvMWxJMHpyY196SE01eEZzZFJKZ3NNcXhwbHNINk41VC1RcURNZ09WVXFWTUN4cFFpUEl3bHZaQVpKaVlhdEhRMzRBakZkMURnQVdyZFByeHJJRENRT3JtdHA1RmFQeWRrZ3dtZ3VGWjQ2Vll0UmVBYkEzUmtJbThiREdkaHFy?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE12R2xuZ2FSaU8yWm5mU2g2ODFfT3NObzRyUW96eTdTS0d1SUktaXRrUkpkSEl3QkRZWF9QWjRBQ0JCNlIxemx1QVViNHBzaWJmcWJEdFhUREtHOEZZWHh0aC1CM0VoVDdzZFJUTDhsekpVZ9IBekFVX3lxTFAxVTdZMnhWMmRXM0F1LUIyZGJCbVM4X0Fvck5WaUJ6Q2UwUk1rSTZlRWJ5LUVhdFBOTUtVcWxHVmJmUmUwS216WHJveFFfS0diQzRpcGFRemRBR250eEZ5R3cxM21FOHFJS01rVXdVQ1BhbndyakNWWjlB?oc=5"
    }
   ],
   "creado": "2026-12-17T07:04:41Z",
@@ -1944,74 +1971,5 @@
   "lon": -87.089688,
   "pr": "colonia",
   "sev": "fatal"
- },
- {
-  "d": "2026-11-12",
-  "h": "",
-  "ts": "2026-11-12T12:00:00-06:00",
-  "t": "Encontronazo entre motociclistas en la avenida Concordia de Campeche deja tres lesionados",
-  "p": "Avenida Concordia, Campeche",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/12/encontronazo-motociclistas-avenida-concordia-campeche-deja-lesionados.html"
-   }
-  ],
-  "creado": "2026-11-12T18:48:23Z",
-  "metodo": "reglas",
-  "clave_lugar": "concordia",
-  "id": "2026-11-12_avenida-concordia-campeche",
-  "lat": 19.834997,
-  "lon": -90.502161,
-  "pr": "tramo",
-  "sev": "fatal"
- },
- {
-  "d": "2026-11-12",
-  "h": "",
-  "ts": "2026-11-12T12:00:00-06:00",
-  "t": "Automóvil de empresa refresquera queda en sentido contrario tras fuerte choque en Ciudad del Carmen",
-  "p": "Avenida Isla de Tris, Ciudad del Carmen",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/12/automovil-empresa-refresquera-queda-sentido-contrario-fuerte-choque-ciudad-carmen.html"
-   }
-  ],
-  "creado": "2026-11-13T00:07:34Z",
-  "metodo": "reglas",
-  "clave_lugar": "isla tris",
-  "id": "2026-11-12_avenida-isla-de-tris-ciudad-del-carmen",
-  "lat": 18.654126,
-  "lon": -91.789598,
-  "pr": "tramo",
-  "sev": "les"
- },
- {
-  "d": "2026-11-12",
-  "h": "",
-  "ts": "2026-11-12T12:00:00-06:00",
-  "t": "Choque entre camioneta y auto bloquea la avenida Camarón en Ciudad del Carmen",
-  "p": "Avenida Camarón, Ciudad del Carmen",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/12/choque-camioneta-auto-bloquea-avenida-camaron-ciudad-carmen.html"
-   }
-  ],
-  "creado": "2026-11-13T00:07:34Z",
-  "metodo": "reglas",
-  "clave_lugar": "camaron",
-  "id": "2026-11-12_avenida-camaron-ciudad-del-carmen",
-  "lat": 18.660458,
-  "lon": -91.824847,
-  "pr": "tramo",
-  "sev": "les"
  }
 ]
