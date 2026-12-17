@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-17",
+  "h": "",
+  "ts": "2026-12-17T12:00:00-05:00",
+  "t": "Galerías El Triunfo: 13 años de advertencias antes del incendio",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3JYbk1MVlZ2cjFVc2g2NVJ6TWpHd1ZXZHdsNzhwUGRINnB6UTNEb0prMEtfc1dYMVJ2cUhIemdrNDVXa2Fyb1d6dWN1RndZMlBTRXR2RnFFbU1WS0ZqNThOMTBrVU44alBySzVMQnpjN2hTZi1DSXlPN094bHlaOXQ1b0M5VTN5dW96WmVzbmRjTkhQMkNfd3hIRUFlSWJfalY3UFU4ZUNYaWZMR0dLcm5zeFFCc2tsdHA4Yw?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T14:12:59Z",
+  "metodo": "reglas",
+  "id": "2026-12-17_galerias-el-triunfo-13-anos-de-advertencias-ante"
+ },
+ {
   "d": "2026-12-16",
   "h": "",
   "ts": "2026-12-16T12:00:00-06:00",
@@ -48,6 +66,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/yucatan/sucesos/2026/12/16/alertan-peto-hombre-pide-dinero-falsa-historia-accidente-escolar.html"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3dUam5IWjcwTmtCTGlheWZIRnNTZGFtaS0xb0ZjQWVfM1FFVm9ycUlCeFhhQ0VkbU5CY1FZOUNVQko1VmlHX3pQSmpOZWFreTVBMW5OajZHVlJ5d3BZR1JNZ3pxZjRxem5peWh0ckhyV0J5el9kaDRtMUFwRFlvTTA3NDlYak9wU0t0aWFiYTZUT3RjR0FHRm5pbXA5dmxrREE3ZFlWLXJpdmg3X0hRWW1EYXBxTUNmeThnY2haWDlCdw?oc=5"
    }
   ],
   "creado": "2026-12-16T18:50:54Z",
@@ -128,6 +150,10 @@
    {
     "n": "La i Noticias",
     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0FjSjhJclplTV95X1o1WXpXSDZjcFREQUpWd3BzSnNWQkNGY3FDMDBTWlpZQUIxU0VqaFVkTExXUEZZZTlVWnFQd0YySFp5WHhYVDNwUkdTZnA1a2xfOEllUk5aemt0emxlcGcwQzFMeGpJcGdsMEdqdTNsOC1ic3BVWHA4NzJZUG5yb2hvVUtNdDdFbDFTRFRIMk5kQVlhNk42SHZoejZGVUZsLWEyVw?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/17/reportan-accidente-motociclista-volquete-carretera-merida-tixkokob.html"
    }
   ],
   "creado": "2026-12-17T00:52:12Z",
@@ -224,6 +250,24 @@
   "creado": "2026-12-17T07:04:41Z",
   "metodo": "reglas",
   "id": "2026-12-16_valladolid"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-06:00",
+  "t": "Fatal accidente en Escárcega deja un motociclista muerto y un conductor detenido",
+  "p": "Escárcega",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0xCd3RxVUQ0ZkpOTEpCdGRncDlSRWhGVEVCNkNKd21scGlFWml3cFF5Q3drRnh0VHRmWlZTUTRaU2xxOWVGeHBKOHFDUElMNTgwUXRaNHNYVFBjNmVwYWZldmNTdTRSbzJqSlI3cnF6cVdNeklYM0dYNVJkdFZXVlQ2dllpWGNOVE1YM3RFSHpucDh1Q3Q0eXZWek5FSmJjY0hzRGliZ2cyNFgxV3hPOEpVTllJZ3J6ZUNlUFFHWUl2dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T14:12:59Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_escarcega"
  },
  {
   "d": "2026-12-16",
@@ -520,6 +564,24 @@
   "creado": "2026-12-17T00:52:12Z",
   "metodo": "reglas",
   "id": "2026-12-16_felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-12-16",
+  "h": "",
+  "ts": "2026-12-16T12:00:00-05:00",
+  "t": "Frente Frío No. 12 causa tercer accidente marítimo en mar de Quintana Roo; esto pasó",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLWhmRHVZZDJXSjBUa19LMl80RVFkcVd1cExyYzZVSWpIdlpvM0pDbE1Wai1sNUtyZ0dEeE1zWDUtLXlrcm1QU3dNYmNTYTBubTkxMlR6V095VjVyNHNfZmJxSm9YNEd4Z245ZkJ6VzVJMnFXR3c3Ui1oSnJ1UXI4MzJkcUNPNHRNSWhQTDhJSHgzbGlDNW9IdTJIZHJ5NkMzS3VRUmVEdlY3WmNtYVlseF9EY25QMVMybkJXcHg1TQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-17T14:12:59Z",
+  "metodo": "reglas",
+  "id": "2026-12-16_frente-frio-no-12-causa-tercer-accidente-maritim"
  },
  {
   "d": "2026-12-15",
