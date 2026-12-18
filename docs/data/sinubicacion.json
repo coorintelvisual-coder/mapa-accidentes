@@ -163,6 +163,10 @@
    {
     "n": "sipse.com",
     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXkzd09qOFZYeUNjdHFpbVRlRk5fYS13OU40cThPam1mWUhJOXVKREVqajRXYi1JZnZsc1NZRXBIN0NMMEFRZGFlWVo5Vk5XN0dscmtwU1FQYUtIelpTN3FiQVpDV3F5Q0RQWU9zdGhxYXNNdTZXX0hyWjlOdWwzNkZueGxtZWtRWHhtNlNhcm9TU0Z0dXZDRHkxbEE?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVhUNmVzWERXcTRRU3BNS210eWZKYnN1bWdsbjZfWURFQmVYRFhnZ05uZ1hlNkZQYm9yZjJLSXRydi1xYV9KTlZGczNwX1UwUllkV2otYnMzUFpzUXA3Q2dUTVFBLWVMSXQ5aEdtSmhpYnRQNkNQRDljaWNsNWlzelUwY3loaXF1aGFGRmZ3?oc=5"
    }
   ],
   "creado": "2026-12-17T23:31:14Z",
@@ -186,6 +190,24 @@
   "creado": "2026-12-17T23:31:14Z",
   "metodo": "reglas",
   "id": "2026-12-17_mahahual"
+ },
+ {
+  "d": "2026-12-17",
+  "h": "",
+  "ts": "2026-12-17T12:00:00-05:00",
+  "t": "Galerías El Triunfo Cancún: clausura, multa y dos incendios",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Palco Noticias",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFZZaXpvMWg0bGg3SmhvUU9GaUloVHFTQUFhakVOcThfZjRiRmROTHFjVkFETTEycDJ4UExrWFdxWklWMkt2ZlhBXzFyZy03Q2lLcGxVNlpEX1lDejNpMTRNVUh3aUgtcjJ4RnFUcDJHb05aVVhjS19TT2pPbE9MckJwTldhOWQteVJBM25HYXBuMEVtNHBRYUQ1S2ZkZ0hyWU9tcGlla0kwdm5KQUw2eA?oc=5"
+   }
+  ],
+  "creado": "2026-12-18T05:01:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-17_cancun"
  },
  {
   "d": "2026-12-16",
