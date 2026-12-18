@@ -1917,59 +1917,5 @@
   "lon": -86.855211,
   "pr": "tramo",
   "sev": "les"
- },
- {
-  "d": "2026-11-13",
-  "h": "",
-  "ts": "2026-11-13T12:00:00-05:00",
-  "t": "Choque entre dos camionetas en la Supermanzana 505 de Cancún deja daños materiales",
-  "p": "Supermanzana 505, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMmxkSTNfZmlYT2R2MWQ4d2hUZzVfY2RrUm9LYi1Ba3lXNk1faW5ha29ZbWNWZkJSYzdBTlF2VlZCR1dLdzFLTHIwWE9IT2RWTkNNaHdnODJnTGFtb2ZQUklzdDlLbERnYmd1S3JtRlZtdEs5WEpuR1Q4Rzlka2ZQQ2xwbFBsLUxUdTdkYTdUbjMzeHVqQmtTU3FsTEx2ZC1Mc051M3ZvU1U5VDQ?oc=5"
-   },
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblEyTjVmN19haVFCN2JaQkRQQ3A2VWp4QmV1WDlVYWh4ejhrUmdtUnV4V09tQkNhVmhMeWVKeDBhTF9udFVpdmViUUpLcFd4UnJWZDRfZnlVRlNrRURYODJIazBBdUNiWjhINnlFQmFrVjR1V1FZZEl6M2MtSXIzcXA1MG9JY2pvak4yVWFxeFU4cXpYZVNfUnJjQ2dlQQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-13T22:29:51Z",
-  "metodo": "reglas",
-  "clave_lugar": "supermanzana 505",
-  "id": "2026-11-13_supermanzana-505-cancun",
-  "lat": 21.10226,
-  "lon": -86.765321,
-  "pr": "colonia",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-13",
-  "h": "",
-  "ts": "2026-11-13T12:00:00-05:00",
-  "t": "Muere hombre tras caer de un segundo piso en la colonia Ejido de Playa del Carmen",
-  "p": "Colonia Ejido, Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Noticaribe",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUElBMGpHVzJkNjhzN0l6NUNjdHZvTHcxRG5IRGUwQlFBUmFxNmZpenVBSWVib1NIeUEyZFl5NEM1dS1mcFJJQXR6RnhIOFN1aVNZZDRDZEYtSTdZel9PeGVVa3RhV2hsbFFoQXE5alF1cF8yd2V6V2VJSDNIZ3pYOXd5T1dlQlZvNk9QZ3hQOXU3LXEwdkxyYW9aTk03ckNkb1ZEYXJUMGplaE9BRXdzOE5pd2pkX1VmTlJr?oc=5"
-   },
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVBHR1I2Tk9SU2xpblVJN2ViQXprRXJ3MXJQSkF0c19tTHBVaGpXRkROUmJvMHlXZXNIXzllWGxYaXU2Q2dDTmFOOVFnb0ZqdnJyc0tubk9jenktQXN2NzBZOXhBeDUwLUp2Y0dic3N2QzhjMDh4cEM0YjhSenFzVjdxMG5YQ0ZEVmttaFk2eWdycWFIU3VMNUxuQzNQT1RHTER4U0ZIb3BkSFpQamNQbGJ1NTFfSGd1SDJwVVZHR01LMlNS0gHKAUFVX3lxTE5hMmVJSkozRFR5RURpVnFQNkpROHhVRnlGcUotRXctbXZhd3JLV20zSGM0S0Mwa1BpalNzT2otRFR1VmliQWN4SlY1OFN4WVBOQzB6a1JKM1N1aU16NjJKdlp3cC13TUtOVk5QYzNKdTlsenQyNUNMOW51OXlrMWJaYlFHclhCb3hxVEdCd01wZFE1WXhxUHA4Z3JfOGhXNTZhWFdSSjBuMlZXOEtBbDVrRGl0MWYySF9Cb2ZwRWxLdnBydmFsclpEaXc?oc=5"
-   }
-  ],
-  "creado": "2026-11-14T03:02:14Z",
-  "metodo": "reglas",
-  "clave_lugar": "ejido",
-  "id": "2026-11-13_colonia-ejido-playa-del-carmen",
-  "lat": 20.634372,
-  "lon": -87.089688,
-  "pr": "colonia",
-  "sev": "fatal"
  }
 ]
