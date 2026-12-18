@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-18",
+  "h": "",
+  "ts": "2026-12-18T12:00:00-06:00",
+  "t": "¡Movilización de emergencia por incendio al norte de Mérida! Un presunto flamazo desató el fuego en un local d",
+  "p": "Avenida Campestre, Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGSms3ckhvWDg0UFA4c1FsOUJRbnpkSUwyeTJVeXM1ZGZtUDZwOXhmMHBaOTctSkhkVnhKcWdHV0o0VzA2dzZrVDZDOElXS05Vc1NPLW1R?oc=5"
+   }
+  ],
+  "creado": "2026-12-18T21:50:43Z",
+  "metodo": "reglas",
+  "clave_lugar": "campestre",
+  "id": "2026-12-18_avenida-campestre-merida",
+  "lat": 21.003367,
+  "lon": -89.620456,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-17",
   "h": "",
   "ts": "2026-12-17T12:00:00-06:00",
