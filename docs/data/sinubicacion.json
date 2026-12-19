@@ -1,5 +1,61 @@
 [
  {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Funcionarios tienen 5 días combatiendo un incendio forestal en Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Emisora Costa del Sol 93.1 FM",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0MzTEpDWDFKUmtuOVBSVkJxWFIzZnl2N1l0SFN3RkNSYkFKY0ZoMzZmSkZYb0Z1MHJEYldSbmZ0cGMxamlnSHpwNWppRUpGLTNlVmpNcEJwV2NSb2tRWlJlamtWUWpuTFNLbld5TkQxTVpRWm44NFpNdzdyQ3NGdUNzek10OWtmQmU3LU5aMVRwbU0wSUJoR1FZMjVGaWstdGdvbjZsdFRCMmQ4?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T14:00:02Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_merida"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Mueren dos jóvenes motociclistas en choque en la Región 233",
+  "p": "Región 233",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMG1sUVg0Q3RZTGQ3R2I2MEpzMlRFQWNtZzRTQV8yS1FrMUQ5NmhVSG8ya2djUnlxZEpsb3FlZ19paFVhLUhPcnNubGlxa25ubzJpYW9WdE5jYW1wajdUaF9iYVdrYjMyTVBnVnNrbk9hbGlXMTZEY0N3RlBLVm9NaFlDTE5pYTRyVmkzTUVvONIBlwFBVV95cUxOU0VRTHhZWk8xenV5aXRqeGxhVE1TT2dRaWRoeXEzWGszbTlic2x4dlhvUGptTVRWaks1MzZDcWx0Wk1idHJBWm9odVVNaktyQjRYMWQ4MHpHLXVqT1dxWXhFRTBGQjE0eXRrWXJlMXotYl9rcTVFajd4QXJmY3lPUzhES3hYQUVoeEUxQXdNR25vZHMxbUlB?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T14:00:02Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 233",
+  "id": "2026-12-19_region-233"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Fallece motociclista en el puente del aeropuerto de Cancún",
+  "p": "Puente del aeropuerto, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YUWVjMzNyNDRuUmk0Q1ZYYnlMdmUtaDFwZk5BZWJoZTRIMWhEV05CTHlONjRhNmdWOXJmTFRNdllIeWFheFNUYTFoZzBpWmsxWFRWdklXWmdZdlpfVUNFM0pzQ3l1cXhtLWRKOFVR?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T14:00:02Z",
+  "metodo": "reglas",
+  "clave_lugar": "puente aeropuerto",
+  "id": "2026-12-19_puente-del-aeropuerto-cancun"
+ },
+ {
   "d": "2026-12-18",
   "h": "",
   "ts": "2026-12-18T12:00:00-06:00",
@@ -85,6 +141,10 @@
    {
     "n": "Diario La Nación – Lo dice siempre",
     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnFlNWVSdWd2SlZCUWJuRlR6VWVJeGZkZW44ZEd1UTNaTEY4RzlzYng5aTVmNzFiSEw1Q2hCSWJxU2IwUFpVd0dXc0xuT3NrZkszWllaWWdZSURTU25aX1hsdlBhZWl1RnlXa1pyRVJmemIzZ0dwdUtoUmRRWDN5c09rNE9ncHc?oc=5"
+   },
+   {
+    "n": "Diario de Los Andes",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1NmMUJnLVpGOEZMUjF2cm5RVlpYZEZ0dkxoSzY1ZmJuNFktNEdiTWtPUklrb3JISHVZVk53d0ppUW5nTzV0OG9NQUZzcFFOTzJJeE5WeWR5b0pOYmFrc1ZhWHkzZldXcnRwNTRqUEQ2N1ludnMwMV9ENTBPelFLbFFPcVFtVkttTWVub1drdGcwLW9TZXBpS2hFV1M0NWg1VDQ2dlBHVnBuMjhWV2440gG0AUFVX3lxTFA3cVZpM0pYQmN5em1ZYWZfbDB2Zm1ZSjZKMjJoUmJRSURQaHkwR2N2a0NFSmtnX19zSDNwdzFjTXpIb2dteXRKRGNMWVJLR1BwaThrMUFWN2REVGFSMzd2NmNnUmRhc200SlVZRUNxaEtDdlRMZTRpU1pDb05pdTNyQjEtekcwTVZsamowZEQycDhjN3U3eXVsdzhNamN2dlRoYWx6UHZQWHlibzh2VGFzRnV3LQ?oc=5"
    }
   ],
   "creado": "2026-12-18T17:38:33Z",
@@ -717,6 +777,25 @@
   "creado": "2026-12-19T07:44:15Z",
   "metodo": "reglas",
   "id": "2026-12-18_cancun-4"
+ },
+ {
+  "d": "2026-12-18",
+  "h": "",
+  "ts": "2026-12-18T12:00:00-05:00",
+  "t": "Aparatosa volcadura deja varios heridos sobre la carretera del km. 45 de cancún - tulum (video)",
+  "p": "Carretera del km, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGhvNjRtSlFwQ2s0YXBKVkpvbXlwTUNldnJDbGJERXg2UVluUkJEV1EwS3JGODVMN1FLRzlVU2R6OW9FNkpudzFoNDZ6dmhqaWJjSWpYSkwtNDdnRnZucm5Gei1yWmh3QzI0eE9RQ1dfNnQ5RTNYbDk5a2ROQzNueXFlLXJPb1MzdkJDNmNzbFdobDFJaXhVVVpFYU1Ob1phYkphN3g4R3h6a0RSQW5FX0wxNFJuMzdMUUpXeFJwYVJUWndKWWJfcU0xcw?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T14:00:02Z",
+  "metodo": "reglas",
+  "clave_lugar": "km",
+  "id": "2026-12-18_carretera-del-km-cancun"
  },
  {
   "d": "2026-12-17",
