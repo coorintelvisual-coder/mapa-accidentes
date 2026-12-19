@@ -81,6 +81,10 @@
    {
     "n": "El Aragueño",
     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE53cHRMa3BsSm1VQ05yTUZXMmhMSzhlOGlTMElZS214UHpKbUpvSW83Y0wwU0VfczJnSzFDanFjNnR2YWhXdHZ4NGxSaTJ0dG13SUlhNU42R1g0alN6bG1wZ2tvOUZCUnc0T01tUXhjVlVTVUVKTzJraTJTVkM3NlVFX2l3YXBhMGg5dndITzNWU1gtbTNoaWh5S1R2T3Q2THk1UlZPU2pmTlNfT2dxbw?oc=5"
+   },
+   {
+    "n": "Diario La Nación – Lo dice siempre",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnFlNWVSdWd2SlZCUWJuRlR6VWVJeGZkZW44ZEd1UTNaTEY4RzlzYng5aTVmNzFiSEw1Q2hCSWJxU2IwUFpVd0dXc0xuT3NrZkszWllaWWdZSURTU25aX1hsdlBhZWl1RnlXa1pyRVJmemIzZ0dwdUtoUmRRWDN5c09rNE9ncHc?oc=5"
    }
   ],
   "creado": "2026-12-18T17:38:33Z",
@@ -520,6 +524,10 @@
    {
     "n": "Ruptura360",
     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94dWUwNkROY2lGYmw5Rkk3UFhBeEJfaHh5TjdVMzlOWU1OOEJXWWtxRHZvRTVRX3VZd0tKNEtLX2pWVDROZ1ZyYVdXcWRXT1FNcmVYY3BmcGdnMVMyaXk4QVVFdV9ldTRRMk1Bcmp3djg?oc=5"
+   },
+   {
+    "n": "Nación321",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenJ2amp0ZW1HM0J3UDNkakZFSlpVZVJUNEtBT3BhT2NIdXBOenFJUUhIRFVISFBma0xyWl8weFRuMUJzaTd6S1Z1UW1JdGRmUEdhWWVGcnpMU1F0ZWJScV8yTS02SjVocm15VmdOQzRlOXpkY0tsNnNQTzRLWWZvcTlWSEQwUURCN3BIbC03OHNIazRRbGxYTnZvOWZRYVVCR1R2OGR0WmdhZ0dkZnY4cjFkNnQtT2lCcHB1em4wdndEOE0?oc=5"
    }
   ],
   "creado": "2026-12-18T17:38:33Z",
@@ -596,6 +604,18 @@
    {
     "n": "Turquesa News",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVF0R2d5S3REeEJsV2ZCOUNEcndsRk55UFlHX2hPU01xOS1JZUk1bWozakN0YjVxbjA1eFhPdkNLbTROZmViMHItZGJZTXRPdXZTcTNteG0yZ1IwV1l5WVQzanJQYTBfWGJabUptNmZWbFdSam9SMzlpb0hna0I3THdfaXZCTVRQajBiTEE5ZVI5eU9GV0NraDVlY1JvU3kxV1NXS9IBqgFBVV95cUxPZVRDR3d4bmU0WWtfVTNGMFg2bGJHYU9pVVB1blZMWDhPWm9qNDJUNXA4WVY2RW15a3BBQlJERmZ6Skd2X1UtT3Z6YTRmM0otN3RjTzA3dUtQaE5wUENRQkhYd2VRVnJ5MmQ5Z09lS2duWjNNQS1ZYXV6dURiNjZtWmNHZE81aFdiQjlUdkgtRndvZGdQSTktWVF6OEtRUm5DTHRGU29aZFI4dw?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85STZENlVIcnR3alJrSGJ2UHlrZUVTdXBwaGRmaE1NeF9fN2ZFN2RBQVlrclBlSXhjSnBHWUZmYVpQNHYzQjZQdC04aFdkLW1NNjF6TUNDRVBJVHNGcnFmYlhaN3k4RHNyTDU4RkE3M2Rpb0ZW0gF8QVVfeXFMT1BRdXd0ekNsd0N6elg3YlZiZllKdG12Q2tObWNua3hLdjItSHloQkFILWtJckR0YlRwLWVORGxKRVk3bzJFMmR5Y3R4OUxhQzRuZmJBSXFRbVFhb1lUT0VsS0lNYlFvcHN2Y25HTWkxNXJDbVVIMGNTUnl0Sg?oc=5"
+   },
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0thcDJidUhhNHZoZGx4dGdrQmE5U1R3WDc1RmV4dXE1NXdwMHFDaEd3aUZfNGY0Qk1HSDd5ZUVWYWNfSGRWOHd6bF9sZnowSFk1ZEo5VEVXV2RfaE9ZYWF5NVpEZnM4X0E4d0ZESWEteG9nWVNTa1ZGZ01TS1dmWXJkTUJNVERrbDJSZzRvR2ZYZ3ZJYUZyd19Mak81SmhqTDFYTVFSWQ?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnVHb2V2WTNIQ1BQdndadGpyQ3d4aUxSRGNNYjlJTDQ2ZDc0RTBMOVJDNjVjZEZRRm9LRUhNbkQycFBRNVRoUkkxQjI2WnFiZmRHS2k5WHpFTmpuWlhlbFVORzdrSHEwYW9mRXpYdUJSYTBReHlsMW5XQ3M1TnVQbENQLVQ0RG04WVYxWFRB?oc=5"
    }
   ],
   "creado": "2026-12-19T01:10:19Z",
@@ -675,6 +695,28 @@
   "metodo": "reglas",
   "clave_lugar": "cancun playa carmen",
   "id": "2026-12-18_tramo-cancun-playa-del-carmen"
+ },
+ {
+  "d": "2026-12-18",
+  "h": "",
+  "ts": "2026-12-18T12:00:00-05:00",
+  "t": "Fallece motociclista a la altura del puente del aeropuerto de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajBFa3hBaVZmYWtkZkkybTFGUjg1ZWJzMzFsNDhfOUpCLW9XVk1BaHZoTFhIQXNFWlJQMUxpRy10dFl4V2htMU80UUJUOHc1SlNOQ1U1V1JTc0FJb0dPbWJjX0RKSjBCMlJJLTZFUkZDLUwyRVJYVW9FLW40em83Wk5OTG1VZHV3THlRNDQxQml0NEJ6QlRjRDJXZ0J3UQ?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQXpMWVhYQVp1Yk55dEhZNFFZXzl4ZlFmRHNmNWEza05CR002UDdJLW1BSnNoQndxUi1fc1QtUlVNcHVsZUZtR01SWUtuNV96eDFoVjlOdnVodmZiejR3bGVHQmJaZk1MYlZ4NjVZRjR6eFNLU3JOdUhtQXhDdGpfU09zMFRFa0ppa3QxTEMyUUI3OGhraWJxTlEwVldURGthV3NNQVp0Mm1qM2lrV3BMb1dueTBvVlFaVXNJWWJldF9YNE1tTXhyaVpoM1BhSDDSAdQBQVVfeXFMUFo5eS1HV3QxUzVlVm9lWjJSVE04WnF3b0VWbGhGQVV6eUhWVjNpOW11Q3ZQLThsMDZKVWY0aWZJSkpSXzFoOGRMZzdQa1lMUzFKaWZfNlBsQWpvbHQ4WVJRQ0Npc0hOdTNvNmQ5OGxVbWtudFgxOC1RWmZDcTRSanRzLWFPdVFVYTFUUW5YZmVZakcxTEsyTWVUQjJ1b29ERjFsN05vMlphNGQ4dU9pZGR6bXRCX3hTNHAwMjB0S1RZem1DSnlrb3QzV2RiRzlxNndTMTA?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T07:44:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-18_cancun-4"
  },
  {
   "d": "2026-12-17",
