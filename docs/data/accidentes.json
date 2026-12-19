@@ -27,6 +27,28 @@
   "sev": "fatal"
  },
  {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Muere un lomito electrocutado en colonia de Chetumal",
+  "p": "Colonia, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1k4T1VDZ1RleURFTGlycXhHVHBzU1QyT1E3NXBSbm5MMjVfenk3ZHRsQlk1WDNId3lPckdpSnBNcFB4eVpFbURiQV8ySm1HMVo4ZjJrMTRJOS0wSFJrdmhzQWI2WVllZ0N5bDQtVGtZYjA0VEt5d3RDTkRqcE8weFNyc2xmc1Z4?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_colonia-chetumal",
+  "lat": 18.526359,
+  "lon": -88.276964,
+  "pr": "colonia",
+  "sev": "fatal"
+ },
+ {
   "d": "2026-12-18",
   "h": "",
   "ts": "2026-12-18T12:00:00-06:00",

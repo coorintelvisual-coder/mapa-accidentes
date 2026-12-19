@@ -60,6 +60,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/campeche/sucesos/2026/12/19/dos-traileres-chocan-alcance-salida-champoton-reportan-danos-materiales.html"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemFVNzFoN1BxaVEwU2dqM3VTb2lTUHlCZHZtS1dlb1E4bEFmajczRTJ0Qk9QVmxCQnRLQ0JmMXViLTgwUVllVFFIOXVrZ0V2ZHBUZDk1QjVGbERmeG9qaEs0UFlFVE9KWkNhZTNGMVdPR25fRVJZMVhPWE5oSmZnWWNXcE5WbjExWE15WVM2V0M1Y0VSME9leFpnOGhQcXAtZm9qWEZnMGxCR0lpZU5uY3BwdXIxMWFRdjZrR1ByMzY5QQ?oc=5"
    }
   ],
   "creado": "2026-12-19T18:14:43Z",
@@ -127,6 +131,63 @@
  {
   "d": "2026-12-19",
   "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Incendio de Vehículo Deja un Lesionado en la Carretera Mérida-Motul, Yucatán",
+  "p": "Carretera Mérida-Motul",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "N+",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSDV1OTdHeFd5ZEJ5QVF5QTB3Wmc0RzVGQmJVemJNTXlTOU1DbGtWQW94b0JCMlFFNWtpVmliRTBPSUJmTXcyT1M0cTRzN2RLdk1VMDJCMnRReU9JMWpwSmI5WTBNd2pmNzJPOVZtNi1LdVMzLV9BaFNkbjFOSFBiMHEyZ2o5Qy1XaWZaRkFJcF9la3NwNkYzMHFKQXY4Z3B0S3FTTF9faUF6N0JibVhjX041ZXNXNXpubnpETUl2OUFJQlNXd19LUWFRUFRuSFg3?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "clave_lugar": "merida motul",
+  "id": "2026-12-19_carretera-merida-motul"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Vuelca automóvil en la carretera Mérida-Cancún",
+  "p": "Carretera Mérida-Cancún",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JVlF1bmtvY19KZEZTXzBNMlM2YnpfbVF1NUgzSHNIY3dNem1hcWdCZDBIcUlpeDlJM0NGQmgwZXB0NF9OaElIeF8zd2Q0SkowaVpUQ25LdjRkSHF0VjRmWXR4djNNaXZKQ09jcGNETTZTOFJzQUdsVg?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "clave_lugar": "merida cancun",
+  "id": "2026-12-19_carretera-merida-cancun"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Vuelca automóvil en la carretera Cacalchén-Motul; hay un lesionado",
+  "p": "Carretera Cacalchén-Motul",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHpkS3czNmd2Q3IxRmxKV2RTcHJnX0hjdmdmYTlDSy1lNFBZeHpOM253NGlLeDNicHVzYi1sY2wtVDFZN2JoajlUM2t5c0pvLXJTSzYwcl9VcDl6aDhqUkVFVmNaQ1ZHWW1ydG05ZzBmelh5S1ZVWDI5X0FTYnFUNHBfeFRTZkhoakNaVkxVOWwtZTJNaTVWVWtMRjNtUFFUZFBTQlZNcko1a1lFS0owZDMtU2F3MkU?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "clave_lugar": "cacalchen motul",
+  "id": "2026-12-19_carretera-cacalchen-motul"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
   "ts": "2026-12-19T12:00:00-05:00",
   "t": "Mueren dos jóvenes motociclistas en choque en la Región 233",
   "p": "Región 233",
@@ -144,6 +205,14 @@
    {
     "n": "DePeso",
     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEd0OTlOMy1ObEVuSE9qckVwQzVzQ2xzUnF6ZVQzenJqeVliN1NQa2JxZkF4NmRrTnRBbklRWVhxVXdvbHlaNXZCZy1lbHd3WWFNd21sUmdZRkFqaGotWXRvSUF2SF85dGZ4bXlfdUQ0TmNRcUExcWpoWmxhQkRlZVFxVFo0dTAzLWRFUldkZ3M5QnFVdWVDQXU4TDNIVDNwWEhn?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOblJYMGdscEFtVlpwT21CRG5aN0xTUW0wc1B5bDVIa2tZNnpvRVpXVTdTdnhpSjI3MWx1Rnc3T25qYnR1UFo3UnJHYjFwUTZpejhBdlRsR2xyX1RtWVYtanV5TUxQUjRITnRzdkdma19mVEtvZmpUOVhJMnlQX2Zuam1KSEk4czFhQTlJaUFEbHRZZ3hSSmlmeXhfZE1KMC11NVHSAacBQVVfeXFMT1lST1V2TWwyWGlCVDBGMWQ1SnJFRjBQS1NpMEUwZk9HRWs5Z1hRQ3FBMzNEMkg1X1pEWGFNQnVHMEItZG5GVE92TWZQRHM3cnU5RFFaS1JqYnVJeFZ2X1A1U1M2cTkyZzhVWEd4MlRXUWU3aW9CZ1VyQXgtMk14VDNRWGpRTGZFTWpJWlN4blA1Q3Ixa3RHb3hkMk4yWi01b1NkTnFwQ28?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXzB6bGFPNmk5aEhYb2NKOXdEbkNSblh3RFIyQnpWS1pXckh2VDNBZjZtMXVTWm50YkpCU3ZWUzJKc1VLRk9HZkFvQnVoVmh0SkV3aE9CdUt6SWpxOTFfU2poM1BVaG1wY1d3bHJBc0lVa2t0MUo3YTZxZkxKYUwwczdKRVBWbGhzS0RMa2U2aFFDQjhyZ1JianJuNVoyN3BHclY5emstZEFzYXg5ZFA5bzdNOGJNWGE2X01XVU5hMnM5UQ?oc=5"
    }
   ],
   "creado": "2026-12-19T14:00:02Z",
@@ -272,6 +341,62 @@
   "metodo": "reglas",
   "clave_lugar": "miraflores",
   "id": "2026-12-19_colonia-miraflores-chetumal"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Automóvil choca contra un árbol tras perder el control en la colonia Proterritorio en Chetumal",
+  "p": "Colonia Proterritorio, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/19/automovil-choca-arbol-perder-control-colonia-proterritorio-chetumal.html"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "clave_lugar": "proterritorio",
+  "id": "2026-12-19_colonia-proterritorio-chetumal"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Motociclista sufre fractura tras choque en avenida Kukulcán",
+  "p": "Avenida Kukulcán",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzhFNUJXUEtiNzJsSDB0VkF2X2lXdWpxajJYQ0s2WktndVRMWFB4ekRwSnFQLThuWWxYZ2xxYWFqQUlxNks1Qm1TN0x3UWFnYkJvbFhzanFzVDk2Y0hzQTNyT3NyX0V2SW5EN1gyS0ZtSGg1c1hHNTJ6b2ZqZVZhcGFzTF9wQUNlTHVQeEJ6VE1SSEMwMXhZWERQZEl3dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "clave_lugar": "kukulcan",
+  "id": "2026-12-19_avenida-kukulcan"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Chetumal acumula accidentes pese a las boyas metálicas",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWw4a0N0UGNTMExOd1h4ZVBfd0g1SUVWdzhGZTVvc1FBZXZ6LW9uNnBxc1c5OUNxMDNKbXlLRDJ0bWJ3UnNid3RRd3lLbHJ2TFhhNmFwVGZXMzVXMG9kZGtKNVV4TloycHRjaDFGY0hVUUxyNkl2bGNPU3ZFc2RSeUtaRFZaamdI0gGQAUFVX3lxTE0xUWEwMHJ3VTllaExYWEtpX2h4V1FPbDdwc1J1YUhoUWRIckQxWHFvdklKLVllR3BtcF9JOTk3YzlqbWEwOFo4bWpiTEJoT0c1Q19Cal84NlBWYUlMUktEdU1UOTU3ZENCdEVoWHZPQVhNellWRkphdy00NGFEaFNwVm1wMnJqdmVRN1ctdnlacA?oc=5"
+   }
+  ],
+  "creado": "2026-12-19T21:59:30Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_chetumal-4"
  },
  {
   "d": "2026-12-18",
