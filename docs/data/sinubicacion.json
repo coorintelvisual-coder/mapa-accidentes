@@ -23,6 +23,10 @@
    {
     "n": "Yvke Mundial",
     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlVtdHZEMlJJUWEyYVVHdjNtaS1yYzhWOHpSOTdEbkhBQUpIZUZ3Q3UtcXpXcnctTk12WHZlMi1PandNMXZNWjJfZTI2cHBqbmw0SVdSOVNhbVB5clVFV1NhR0pObkpUcTJPX1dkVmFxTFM4OF9KME0xRU0xM2E3bWtYR2Fvb3JNRktENC1NWXZ6UGotd0UtamdjTTZUU25zZmZIZGZSWDVBRU9TLU9r?oc=5"
+   },
+   {
+    "n": "CiudadCCS",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRmFiRFVzamd1eEhvVm11M2xyanJNdkF6YWZXQUpia1NSbU9nRy1od21jb0VhUk5Vd2hoWnNRLUJfVWZ1UngzeDVoN1hDY2RPSGVVQWV4QQ?oc=5"
    }
   ],
   "creado": "2026-12-19T14:00:02Z",
@@ -184,6 +188,24 @@
   "metodo": "reglas",
   "clave_lugar": "cacalchen motul",
   "id": "2026-12-19_carretera-cacalchen-motul"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Motociclista da vuelta en U sin precaución y un automóvil la impacta en Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEhaY0hBM1U2YVhXaGJBUXFMX014QmttakdoWnJCbnZldGhDM3c4d091bGlUd2t0cVlrX1p0WDc5ZVhpVWNzOXpqbUVCSEJTd2xPX1NfUFRXMjM0LThuRTdnLXFtbG1RTXdZNGd6a1dmVThFaTF2WHk5SXlBWDNpWUpmVmVwQ3pWSmwwX2tMS1ZJY2pMRUZ1cGw2cXhIeU1vOGdOM1FkU2ZlU3hyWURja2xWTQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T00:44:46Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_campeche"
  },
  {
   "d": "2026-12-19",
@@ -397,6 +419,24 @@
   "creado": "2026-12-19T21:59:30Z",
   "metodo": "reglas",
   "id": "2026-12-19_chetumal-4"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Camioneta termina como chatarra tras choque contra árbol en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0FPM1JQU2doZXRJa2pPZEktWGlhUUJkdkFmMkF6UTd2UUZYNFZfbjZLZkFxMnJFaXdxRHJ5dEo2dGw5Mlg0WVlZUnNyblRQaXpIM01iRUlycHlQdHhrbnRhNXhfNlVBMFg2MEs2M01LYWJNSUhlWnBLdVJ0ZlpZRldpYTNvbXhycFRZVWJR?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T00:44:46Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_chetumal-5"
  },
  {
   "d": "2026-12-18",

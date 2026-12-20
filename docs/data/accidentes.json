@@ -49,6 +49,29 @@
   "sev": "fatal"
  },
  {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Choque entre auto y camioneta provoca caos vial en la colonia Benito Juárez",
+  "p": "Colonia Benito Juárez",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWjlieVV5NUdsRUNYQmEtRnpWMFVoRFR2MEd4Q0pLaEU2X2paM2lKN3Mway1rUjczN01GU2E4SzZfeW52Xy12WFpKS1Q1VkVMRXM4ZkdEbVUyRnZ6OW9CTzlZdmpqZ2dNdmJwd1BWbHZCUWlUTG04UndEbnJEMkFPOFFXWXloeWZhcXpxdmxQT2R0enRJVzFpLVJYUFIxVWFrVl9vMlkxVF8tVjdLbkxUUVlOQnZVcjVwb1pqQVVwNHR1UdIBxwFBVV95cUxOY1NMQjBQdWdKSEZDeWpQeHBPRnRpa1FVamZZQzU3cC1tRzNUTkJ6X1pvaXl2THMzR25hMmhPSV9ITTJjb0J6VXBTWmxHbHFXQ19DcEp6aHRYZENZeDVOd1hpOVFacXlmWWsxd3plRzVZN25JdjJVZjE0NkxsMHE5aGJXNU9PUVZyRUZoNVFmVGl2QnlPb25YYmo2UXp2NTBuNVI3ZVg3aVpSaDBsM0RBM3BQbWtLX0lJeWtyR0ZjRzlmZkRYMkFv?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T00:44:46Z",
+  "metodo": "reglas",
+  "clave_lugar": "benito juarez",
+  "id": "2026-12-19_colonia-benito-juarez",
+  "lat": 21.071648,
+  "lon": -87.006092,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-18",
   "h": "",
   "ts": "2026-12-18T12:00:00-06:00",
