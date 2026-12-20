@@ -570,5 +570,9 @@
  "n|puente del aeropuerto, cancún|quintana roo": null,
  "n|colonia castilla cámara, mérida|yucatán": null,
  "n|colonia miraflores, chetumal|quintana roo": null,
- "n|colonia proterritorio, chetumal|quintana roo": null
+ "n|colonia proterritorio, chetumal|quintana roo": null,
+ "n|supermanzana 228, cancún|quintana roo": [
+  21.181891,
+  -86.853154
+ ]
 }

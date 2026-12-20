@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Riesgo de accidentes por infraestructura dañada en el Centro Histórico de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYm03UGczc05fVF9zV2VOSkVXZDhCbjd1VmprVTdJQzNnWHhvU0lyd0ZhRVJCbEpSeVgtZTRBNnk1RnlOeVVnbldYWG8xUEY1emhNV21sTlhNdWtPM09EYXctdnYxN2U3WEZ2RmhsdlFMMUR3RVhlNDFFZXlZQ1ZLY28xNEhuOWhNeHMtUzVoYWZHNjE0QlNXRDZtZVJtVUkwVDdKU3l0S3FZYmdSQjZjOUFCRWdkZDl2ZDVQMW9SUXRxNGhHNk1yX3NR?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T11:58:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_merida"
+ },
+ {
   "d": "2026-12-19",
   "h": "",
   "ts": "2026-12-19T12:00:00-06:00",
@@ -27,6 +45,10 @@
    {
     "n": "CiudadCCS",
     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRmFiRFVzamd1eEhvVm11M2xyanJNdkF6YWZXQUpia1NSbU9nRy1od21jb0VhUk5Vd2hoWnNRLUJfVWZ1UngzeDVoN1hDY2RPSGVVQWV4QQ?oc=5"
+   },
+   {
+    "n": "DiarioVea",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV19uNmM1TzMxY3Z2YjdWVFBuX2hBcjRhaTRwY3dMcDFrVUI2V1RONE54bHotQ3dHX1pudlBxWjk3ZGFYd0c1QjBDUmlKX25JU21DcUpZSVA3OEs0aDhuQTlIZ2JkSTJKeE54OHZnX0FldXdKdzZLdEFRcno3WUROQURnX0xaRC1aMmRvUmtSa3VYcWl2SC1BaWNxaUFpcVVORkVjVTlhSQ?oc=5"
    }
   ],
   "creado": "2026-12-19T14:00:02Z",
