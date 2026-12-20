@@ -210,6 +210,42 @@
  {
   "d": "2026-12-19",
   "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Ciclista es Arrollado por Camioneta en San Pedro Uxmal, Mérida; Sale sin Lesiones Graves",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0JFZWJPekxxTHd5VnhhNWpUZEU0UDdaQkRPbm9JNVBCdXZlWjZ4ZTduRHlHdkx3ZUMzNTdiaElDdjhEMlZVOVE4NHdvc2VpRDFHSGFsOThlYmVKY2JTZHlaOTBZcV92eUlCb0lvSkZKU1lSbWpKZ0I4bzVWODZtQ1dqZlNWUXVFaEFUVVA1M3hweG9JV2FuTks4TGotVE1XYW5BaXpwZE9kRW9QR3VjVHdNQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_merida-5"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "¡Fuerte percance vial! Reportan una volcadura durante la madrugada de este sábado en Francisco de Montejo tras",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wd3NNYzFqUkNLMVBzMHdjQU93RC1wNlVIcG54V2VGeF8wMy1ORUFsMHFZOVFYNm00M3AwMXA1dXJacXV4ZmtoZThFcmcxS0djMGpOUXBn?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_merida-6"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
   "ts": "2026-12-19T12:00:00-05:00",
   "t": "Mueren dos jóvenes motociclistas en choque en la Región 233",
   "p": "Región 233",
@@ -437,6 +473,101 @@
   "creado": "2026-12-20T00:44:46Z",
   "metodo": "reglas",
   "id": "2026-12-19_chetumal-5"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Incendio consume mototaxi cerca de Cancún Mall; reportan pérdida total",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkx3U0JfcW1ZZTNYVGtjTnhCM1dyRmd4M0pDVFpiYy1Mdkd4Nm9SWWtFeWpET0FtdDZLMm5ySV9vejUyamtJU1dieXNudU80OXRBRmlCeGZReTJHdHRrSklhUjQ1WHhTSm9RNW5LRjltY1R5S3pLOHNTYl94V3NoY0tOUVdkbGZkUDVoS1NEZldUNUUzVVE2Zk9CS3dxaXZPdE9PcGtrVHlZdjd5T1RqOF9QUWZJclNCSHVOWEpuNl9FRjZQ0gHKAUFVX3lxTE5kQUFLdDdKRWM5UFRnZ3drLUFISzRxWEZkR0k3ejhES0dabG0yMXU5c0tUTkFIdUtNek9XYml6ZGV1b0M2T3RIemVGY0pnNGhuTWRaTGRVeV9SQlpEc2dEQmFlUFdVaXpFOUd3RDc2WWFuM2ZEeDJETVRBM0pPczFfVFpVN0RTV0dTaEtRWW8wSU1BSnMtblJaMGpJcTFFZXhhYk8yUzJfbE9zdnJGb3liNGl5YWw0UEx1MFJNam9UeFNPTEYxaVZKMWc?oc=5"
+   },
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHQweW1VTXlwSGVYT19LZTVtOW5rYVNQa0cyRWc3WE16OXBTZFo1MWE3S3ZrT3FPc1R6OUNzRVVFcU1iTlNMUzYyUVpuaE5KYlVyT2ZicDNNcGhrZWFSTHlIODBmUVoxekxnYWdFdmZxRXFDRGlnYW15YkpDeUNadTVSRktKSHQyVUtFNDNtRnpvR1VJRWVDOU45cnZlZlZiN0NmeThCMzVWQzQzdUNmRXlGUXdEVWNPNzJrS24xVUxuMzhmZjZiOA?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_cancun"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "¡La encontraron sin pulso! Rescatan a mujer tras caer con su camioneta a una laguna en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Azteca Aguascalientes",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQTZEX1I1WUtvbGVZYWtUTjl1Ny14QTY2ZEtvM3hITjhJOER5bGQyZzd5NUhwdE5hQ1VPQS1IQUhGTmpRb0xodHNnd08wLVJuTXJvQXNGY1N1SGE2THpfdnlZaXlfM1ppSnNqSi1mVHNXYktvR0ljTncwMVBxWFBqNExkdDBkM0RHSXRXLUs2MVZFWTNtX29ZSTZTcmlOcnRmNmlWMUNoOENYbDZudWlqbktzbHc2YUUtVFFob21LQm03N3dGdllrbG96V0FMRUwyQ2V1ODJwcTgxSnJmLXd1TDZJNWZ4Zw?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_cancun-2"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Mototaxi se incendia frente a plaza de Cancún por un corto circuito",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHc3a3JOU3FaVElKamNfcmNBZklabnlOT0k2Z3NxNDBHZGoxeEFSNkFYRXUwbGk5V19LMWRqWmZlTGY1MW1KeGxTTFdwUlRTc0Z5Rm5LRERETFNkdzVqZEZsaWxPUE1OU1NVd0ZWTEZzWmlEQTNrbXJRLUNaUk9RdkJyOW9KRkN6Ymc?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_cancun-3"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Fatal accidente cobra la vida de dos motociclistas en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmxZd082ZlZhTjN1dkEwUTlFZVhEOFBFZklYcW9mT3ZOXy1mWElQWDR2OHRmUWFaQkJKby1NSTlFcTFSTWItajVQVVpteTJSd0lPeHlrNWpOYVExS3lzcnotaE5lb0J5SFMyRnZDeW5vZmg1eGFDbWNLVi1GaXhjOE5icHJfcmp4cEZZLU9TMUt5Yl9PbnJzTXNab3lvRXF6REE?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_cancun-4"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Lluvias Provocan Choque entre Vehículos por Alcance en Carretera Chetumal-Bacalar",
+  "p": "Carretera Chetumal-Bacalar",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ3FHeHVfYzZDaTJqV2FoYkhKdVp5RHJPa1pJcjl1UXJ1cG9lUmdiNjBUSlkydmxuMzA2U1NnRXhSM19QN3VBYWdKUm1HUU5BWWUtdDY4d0I2WE9sT3F2OGlIRG9wU05fUUhTQVVoZkFhM21IUmRLZ21XR1d2dVhKR3U1cG8xM0pURVNzRjR5VFg0VE51U2pPSTJsQW5iQmVSUThWQXFUbk8yQ0Z4?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T06:04:55Z",
+  "metodo": "reglas",
+  "clave_lugar": "chetumal bacalar",
+  "id": "2026-12-19_carretera-chetumal-bacalar"
  },
  {
   "d": "2026-12-18",
