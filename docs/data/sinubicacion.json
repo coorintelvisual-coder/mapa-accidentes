@@ -18,6 +18,125 @@
   "id": "2026-12-20_merida"
  },
  {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Motociclista le corta el paso a mujer y desata choque en La Arrocera, Champotón",
+  "p": "Colonia La Arrocera, Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/20/motociclista-corta-paso-mujer-desata-choque-arrocera-champoton-2.html"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "clave_lugar": "arrocera",
+  "id": "2026-12-20_colonia-la-arrocera-champoton"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Motociclista muere arrollado por camión de Bachoco en Champotón, Campeche",
+  "p": "Colonia Cristóbal Colón, Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/20/motociclista-muere-arrollado-camion-bachoco-champoton-campeche-2.html"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "clave_lugar": "cristobal colon",
+  "id": "2026-12-20_colonia-cristobal-colon-champoton"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Se incendian tres vehículos con poco tiempo de diferencia en dos puntos de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1JMZWo1RU1nZXM1TXRVSzJTV00zLVBodFNhTDM5NWdlejRzb1owWWpTc2lWU3VhZTBrS1pxYm04NEMtalgtTmsySm9scnowNTVwVkRPZ3VBWWZWYTlJRGVhYkVFQ2lWc19NZnZVZVYyTnZOclVHZFIwS0NZbDZVczljaHRkZ1V0STZOMEFNQ1gwYkFNZ3hJODJXNk9YdkUxMExTYmY3bw?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_merida-2"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Autobús con pasajeros vuelca en la carretera Cancún-Leona Vicario; reportan lesionados",
+  "p": "Carretera Cancún-Leona Vicario",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/20/autobus-con-pasajeros-vuelca-carretera-cancun-leona-vicario-reportan-lesionados.html"
+   },
+   {
+    "n": "inspectornocturno.com.mx",
+    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80UHZnS1VDc2RHa2RPSkg4b3hqX2RoRC1GMWRCY0d3T0Q0T1R1RE5GaXBMcEtNLVZTUlZVdmRMUXU0U0I5b2N1blNROFZ1VUhSdDhscQ?oc=5"
+   },
+   {
+    "n": "Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xOXpZY1RvdG0xd19YTkRVMTBYb3RmdEJHYnp4WjFoa2h3MER6NXpNOTQ4eExRZE9ERFhLNDRkUHNwRTQwZkY0YnJJNkh5RElWU1c5Wld5T2EtSXMxY0M1YUNNMzNkOGItcmFJSGR4VUp1elVD?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "clave_lugar": "cancun leona vicario",
+  "id": "2026-12-20_carretera-cancun-leona-vicario"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Accidentes viales en Cancún suman 50 en una semana",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWp3WENsU0tPd0NtbFBuZkNvYk9RUkxXS2JuYkJ2UGZKSDNqUU9aN0dNallqTVpNRnd5T01Fb0o0THBFUUF6QXc0YkhCZ2pRZmlrZlIzN3pVOUFRN3ZkN0NqT1FaZnZpdVlZWDFGVkFrUGNUejI1U0o4cGp6a3R0aEdyQmZfZ2J3RmFiekhTLW80dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_cancun"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Choque de moto deja dos muertos en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXQ0RTM1BQOWVEdWJkcEk1Y09vRkowZFVQa2hDek0wN0lUckZNNlZQOTNUYjlERUxjWFV5ZXJscXk3dWF4ZnNRa0t5b3BmdUpPcHcwNkFxczZMbHpJUGxaT19yZ1dVRkpHUGQwRDd3SXlFejF6bnNR0gF_QVVfeXFMUEF5LTZtOFJnZE5iNWtUM2pkeTk1ckNCRHZjd3htME9DTXA5d3VfUUZSdkt0WmRORFR0N2h5Q0VYTFptSmdnbnRrSjZfa2tySENBTS0wUjJabGF2VW01TlJOQ0laZG1abWNEaHFpR0I5SUhUWFZHR2dzODZXZU9rOA?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_cancun-2"
+ },
+ {
   "d": "2026-12-19",
   "h": "",
   "ts": "2026-12-19T12:00:00-06:00",
@@ -264,6 +383,24 @@
   "creado": "2026-12-20T06:04:55Z",
   "metodo": "reglas",
   "id": "2026-12-19_merida-6"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-06:00",
+  "t": "Aparatoso ACCIDENTE deja a mujer volcada con todo y auto en Francisco de Montejo, Mérida (Video)",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTHRpZWQxWXpDY2x4MnozVjE5b1lVVUNaYUpPcnJoRkxNQlJjNVl6Z1VrRjBkVmd6b2E2VFl4Rm5PLVNqTWtsczJBeUxkWWY2eU9ORzVIdzJfVVdUOXRwNlF0c2Z5XzFKeFJreXFzQ0UwYXNnNUFya1pYZEM1ak9obUR0aTVzemlXXzBvaUtNSjRhNzFIb0Nkd2d1LUYyNnM3MzR0RGphakdGczVCZHBQY1JudE84aU1VX25ibUtCZERpcldBX3FBa0JvbzU1cjQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_merida-7"
  },
  {
   "d": "2026-12-19",
@@ -590,6 +727,24 @@
   "metodo": "reglas",
   "clave_lugar": "chetumal bacalar",
   "id": "2026-12-19_carretera-chetumal-bacalar"
+ },
+ {
+  "d": "2026-12-19",
+  "h": "",
+  "ts": "2026-12-19T12:00:00-05:00",
+  "t": "Rescatan a un cocodrilo en la Salina Grande de Isla Mujeres; tenía un anzuelo clavado en la pata",
+  "p": "Isla Mujeres",
+  "estado": "Quintana Roo",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "Howl.link",
+    "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yVjJkbk01U1pndzVEMzAyUzR5MWVHNklVRGc2dGxwYjRlemFINXVKbDVaWFJGMmFJQ3k0?oc=5"
+   }
+  ],
+  "creado": "2026-12-20T17:10:47Z",
+  "metodo": "reglas",
+  "id": "2026-12-19_isla-mujeres"
  },
  {
   "d": "2026-12-18",
@@ -16303,198 +16458,5 @@
   "creado": "2026-11-16T09:26:34Z",
   "metodo": "reglas",
   "id": "2026-11-15_campeche"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Incendio en bodega de grupo musical en Cancún",
-  "p": "Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "La Verdad Noticias",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU2Nhc05kc3h2OWpRV05KbVJ6MXAtSVp0YjZPbWhzNzB2S2JJdTdnQjdnM19vR0FzcUdKTl9JcXQzTVF2OTBmOEVoWHByYUVJVm5Cd2Nhb0VGUkNwd0p4V005TFBTQ3Y2N0pWb3RuSmNRS0FyR1dNeEp2WExDTzdGaNIBiAFBVV95cUxOcVZ3dVpHUFBXdS1jdnpuUTdHYmwydnFCQndlRFhINkhlam5WdnVIWWJ2U1Fsc09mUHRLRF9fN05fa3hiTmlZaXRURGVhQ1JoX1h4MXlRRms4RWJEWnY5SlpMNWp0ZXJrOWZlQ240VDFHdktKX2RVMTlYcDJ0YmhqVExXekpCR0ta?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T16:57:31Z",
-  "metodo": "reglas",
-  "id": "2026-11-15_cancun"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Mujer queda grave tras choque de taxi en carretera Puerto Aventuras-Tulum",
-  "p": "Carretera Puerto Aventuras-Tulum",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0ltb3VyTy0zN1hZa3lkYUJkWl9FWnVSZ1h6aWtER3E4VmJBY3hyb2xDWWVNaEstbEhDMnFoNzZFckltZ1BzZ3JvUE5peU9SeURJLTE2d2tGTERjbHNuUmx0NlJ0d0ROS3NmRmF5WFA5MjBnM1REcUJpUWg0UFI5QzlZdFRqV3Zab2l5M1pfQmVfQlFSbGZpMHhKd2J3NHBHWUZ3WlFuZC16X3EySE9FZ0taZWYwWlhmeUpvSDItTDgybDTSAcgBQVVfeXFMTlQ4WldoUDAyRm5QSlNENXJ4NjBPVnZ2QjdJNnZjUnZxazhsX0JJSE5iM3F6Z2VGV20xemZxZFlVdUhKc0U2Y1UyYS0xU21yLXdVWktUcmlIQm1tUlFHazE5SExjSVZOOG5UZUFxZGptMGZmVWdyUWlyVVhnU0pSSTZMSUlMM3JiZTlnMWF4ZGNEbEdsSTRaRWk2bi11aEtyWVVBQUdIODhjNENuYXhhenlEREZLVm9SWF9HRUEtNk1lX255XzdzREQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T16:57:31Z",
-  "metodo": "reglas",
-  "clave_lugar": "puerto aventuras tulum",
-  "id": "2026-11-15_carretera-puerto-aventuras-tulum"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Aparatosa volcadura en la carretera Loche-Río Lagartos: una familia de Quintana Roo",
-  "p": "Carretera Loche-Río Lagartos",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Diario de Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlhOSzhyWFZpUlFZLXdGMzd2eGdsc0NiQzZaMFlSeU1WSHZJSXYxWXR0XzhJV0RESUoxVUFsZVhKWlQ5d0tjckp4aVotcllESVNsNDJsajVUWUZuT1FQbkNmcFphdldCOUJ4bnpHZkJsV0Fxamp0YnQwbFBIc0Ezb3FFOXFYcThjSUJJR3kyd2lBQWNROS1NS1lBTmJkME5xRzhLN3VoVkd6eEtfMzJhakRxUjNEWHFXdmtUaFAydWhVRnpicVNiSXMxTl9JV2lJU0lRbw?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T16:57:31Z",
-  "metodo": "reglas",
-  "clave_lugar": "loche rio lagartos",
-  "id": "2026-11-15_carretera-loche-rio-lagartos"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Motociclista muere tras ser embestido en la carretera Felipe Carrillo Puerto-Uh May",
-  "p": "Carretera Felipe Carrillo Puerto-Uh May",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3h2V3dBMFVRNUNsVVZnWXNkZlNiaHZuS1Z2djFacGZjYmt6Y1Y3Y3B6UThNNnZrVjBtQl9Xb0xsYm8wdEhabGlJVGx4S21Tc1VoejZGN094ZkdoRi1RcHNUSHBtVWo2R09fYzZWZ0tGbzd6YmlqRm5VclFqZk9udTBncE05dFJ5eFVYMER6YUM0WUozUm16Q3RsaU90bVl3WDJ6Vng0M3c1QlJDQUE1WkNSSkJQSS1Ed1hVWVlIbW9HeFZ1ejE3bVhJUG5Sd9IBzgFBVV95cUxOM3h2V3dBMFVRNUNsVVZnWXNkZlNiaHZuS1Z2djFacGZjYmt6Y1Y3Y3B6UThNNnZrVjBtQl9Xb0xsYm8wdEhabGlJVGx4S21Tc1VoejZGN094ZkdoRi1RcHNUSHBtVWo2R09fYzZWZ0tGbzd6YmlqRm5VclFqZk9udTBncE05dFJ5eFVYMER6YUM0WUozUm16Q3RsaU90bVl3WDJ6Vng0M3c1QlJDQUE1WkNSSkJQSS1Ed1hVWVlIbW9HeFZ1ejE3bVhJUG5Sdw?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T16:57:31Z",
-  "metodo": "reglas",
-  "clave_lugar": "felipe carrillo puerto uh may",
-  "id": "2026-11-15_carretera-felipe-carrillo-puerto-uh-may"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Tragedia en aldea tulum: motociclista pierde la vida tras impactarse contra una palmera",
-  "p": "Tulum",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Inspector Nocturno",
-    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5teE1SLVNRSjNkaFRYTmxXRFdkOHJtRzZuNjd5VGdUZXMzT3V6d0hGT0FxV3l3YzZMdWdpMkxfM3lfby1lek9VZERVcmNPX0RGQjNGZw?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T16:57:31Z",
-  "metodo": "reglas",
-  "id": "2026-11-15_tulum"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Un auto particular quedó al borde de una zanja de la CFE en Chetumal, pero no hubo lesionados tras el percance",
-  "p": "Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "El Congresista",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LZFptZkt5RWVQZGpjUVVoT2w5Y2lOSEVoaUFzYng5SGtRQkFJamdMem5aOUxjWHNJUjViZFZZb1pSd3lySEpnLU9HWDFVVEFKM2ViM2ZkTG01SnpfMGtoTlN6TmR3S1E1RjJ5blowWktnbkdUOVlrbERn?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T21:39:16Z",
-  "metodo": "reglas",
-  "id": "2026-11-15_chetumal"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Accidente fatal: muere motociclista tras chocar contra camioneta en carretera playa del carmen-tulum",
-  "p": "Carretera Playa del Carmen-Tulum",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Caribe Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVG5NeGdTYVhYSElZdkZMTnB0TVJ1dk5hQXhqMXlFa0VJV21vb3N2TFRRZFdRdUFTa0tpSHV3T2RzZS1HeTdxSjE0bTk2d292dUNNY05qS0FiZnYzbWVVWUlleExYSTRCX205QzJteG5zVXZYT09XcDU1M0RTS1Y1Vl9QLWVHZHV4dENfdjQtOURiTE5DYU1jRU43RjJaMXBaM2FhSzVSZmpCYXRraEhMQkVaNVY1bTFpaXpQMmNNTkd6RXJsNDZz?oc=5"
-   },
-   {
-    "n": "Periódico Sol Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWN6ZFF4aVlZTnptc2FrZW9oM3A4ME04bUgxRVFjRUFpb0x6QXY0aEdWR0FITzNqS1ZyaUZvMjM0N0x4M2hmSF80LVdRUGVQVkhxaEhHQ2hDMWc2ZEdhZmc5QnNyUndMRVk4WDBYZGJTekpGMW4xMzB4Zkd4ZlBjWFFkTlV1dVZvd2xsNWE4Q25yYkhRVmVraWNoUG1Nd9IBngFBVV95cUxPYWN6ZFF4aVlZTnptc2FrZW9oM3A4ME04bUgxRVFjRUFpb0x6QXY0aEdWR0FITzNqS1ZyaUZvMjM0N0x4M2hmSF80LVdRUGVQVkhxaEhHQ2hDMWc2ZEdhZmc5QnNyUndMRVk4WDBYZGJTekpGMW4xMzB4Zkd4ZlBjWFFkTlV1dVZvd2xsNWE4Q25yYkhRVmVraWNoUG1Ndw?oc=5"
-   },
-   {
-    "n": "Quinta Fuerza",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2xjeUtFaTNObDF3OVlJNU1nZWh5dFlsWk1mVWhUZXdFYVZGaExid0RXSTFLRVNwTUxFVU9MMWFuZ3UzcDB2djFPa1pvNHdKbnBzaVM1ZkctUFktRkM5elhzSkt1MndEVnRvU2thN0tfeGNvRDQtUThTYzlLR2RGbGc4VFZ2TzVLREoyd09NRDRPZmVnRExpa01ZODFIeW9KN2VpU3Q0X2VRXzU5d1ZLLUJ2dkFEODA?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T21:39:16Z",
-  "metodo": "reglas",
-  "clave_lugar": "playa carmen tulum",
-  "id": "2026-11-15_carretera-playa-del-carmen-tulum"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Muere motorista en la carretera Playa del Carmen-Puerto Aventuras; investigan posible participación de camione",
-  "p": "Carretera Playa del Carmen-Puerto Aventuras",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Noticaribe",
-    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeEhvS2owQjdWMzREY25JNWVNcTZNWGZHUXpkdlFiMm5WOW5OSkdVUTVoRUNUOXkzNWhScWdFWGZKMDFQTWhEOUJEam5pVDRYTHlvdVVTcVZEV3FkU0F4SUdTNmNSU3pFUi14N1FrNzZkRlFaZVFFQkRXR2NNQ2RzRWZQbExQWWloZHVDeGw4V0E3em1SYVhfUjR5ZVlsT2h6OXNMSV9USzN0eGx5T2F0ajZqTU1wd3hwZnduUDRjdFpEc1RMZ25uaUpweHJ1UXY5WDVydHlIYzRLdjIzODlJTFdJSQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T21:39:16Z",
-  "metodo": "reglas",
-  "clave_lugar": "playa carmen puerto aventuras",
-  "id": "2026-11-15_carretera-playa-del-carmen-puerto-aventuras"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Motociclista termina hospitalizado tras choque por alcance en Cancún",
-  "p": "Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSExaNkFmSWVhYzdVQnBYdDBhek9OOEJ5d0RzbmlobENWQzV2b0dRUl9jU2llRVdGYzVqcWlNb3VFNkQ4Y0FrY3F6bURSeU1veEhmbU1HcW5EVDJ4TldfOVlfUGJMZTR1aUxGWHYyVUd4bWotOGI1UGZqb2tjUFpqQ01SMk5iRzhBZFkxdmwzWnZsRE44TldjSXpHT0g1NEpnMUtR?oc=5"
-   }
-  ],
-  "creado": "2026-11-15T21:39:16Z",
-  "metodo": "reglas",
-  "id": "2026-11-15_cancun-2"
- },
- {
-  "d": "2026-11-15",
-  "h": "",
-  "ts": "2026-11-15T12:00:00-05:00",
-  "t": "Exceso de velocidad y falta de precaución provocan un grave accidente vial en Playa del Carmen",
-  "p": "Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPXzF0T1hBVDQ0NjAyX29jU1oxMkxJa1Jvb1FWMVd0UzVaYm5uR3QzVlAxa2pkYnA4YmJSTE5VUGY5bGtwOHlaLUwzaDgwR0hMYWpuWGFqLW9RVURCbmUySi1jZHlWZnVZOG9XNGdYZExnNEF0eXJ1Q09NNWo0RFdQeS1BZ2xfZ2dvcFNDeGFJNHNieXJYREFqYlZsMUF5enVHcnhqR1NWR2FNTzktOXNITVU3bnVCSzJVYl9nODVxcTlKY1BOZkFERnFRN1phRWlnYTQ40gHYAUFVX3lxTE8tZXZjSWpKZElfVnhZbDVWN0ZTWDRwVUd0R0JvWHp5NTVvSWNWWUg4Uk1jMjFSck9tWUdUME9RY3RjZmNESXdpajN4OXNDVTJ3Mk1SU29JaXJyekZCTFZrdEhFVi1qenJNdlhXZW9wLVJpTnRlYmRuOGhCMFA4dzJVTFZKSUljNWNkWklEMHRPcWdLTklHa2JGRnBZSG1WZVUydENJQVFYSFZ4WkktbE80U1ZmOEppWUpfN1c0WmdCUFdmWTNHcDkxN3AtbGxZU0dVVFVqV3VUWQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-16T09:26:34Z",
-  "metodo": "reglas",
-  "id": "2026-11-15_playa-del-carmen"
  }
 ]
