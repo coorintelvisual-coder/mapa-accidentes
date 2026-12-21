@@ -1,5 +1,121 @@
 [
  {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Policía estatal resulta lesionado al derrapar con unidad en Campeche",
+  "p": "Calle Ciriaco Vázquez, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/21/policia-estatal-resulta-lesionado-derrapar-unidad-campeche.html"
+   },
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmlVak1laXBpSHhHaWluRVhpeDVEdXNZc09JSlY2eDFEc0UwS3I5WnlCUWRfeHBURjJhb2NPOEZyMFExa3MtVThvZV9uME1YMlhkTHdNa2hhanBNelR0eXV5OWtrbFdyeTRvQ0VDOGRZYU15ZlVEQ3lXa19Pbk9wN0o0NmhTdkVDQWI3N21icFdoQmtISk9HMFQxSlEwbVFhNmtGdF9Hbm05dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T18:50:16Z",
+  "metodo": "reglas",
+  "clave_lugar": "ciriaco vazquez",
+  "id": "2026-12-21_calle-ciriaco-vazquez-campeche",
+  "lat": 19.846156,
+  "lon": -90.531043,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Explosión por gas LP en una casa moviliza a bomberos en la Supermanzana 207 de Cancún",
+  "p": "Supermanzana 207, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/21/explosion-gas-lp-casa-moviliza-bomberos-supermanzana-cancun.html"
+   },
+   {
+    "n": "Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kTHowTURqNC1OaXRLTjZvN2I5V0p3S2ptb0JKNEJvZVd5TDJzc2tRRjRCUVFLbjhMZmJFZ21nV0lOQU1BNFpNN1cxaXExQU14YU0tTWhsMVFWVnBEa1NOaDlCMGFfb3ctT29SXy1BbGluUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T18:50:16Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 207",
+  "id": "2026-12-21_supermanzana-207-cancun",
+  "lat": 21.10226,
+  "lon": -86.765321,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Motociclista muere en accidente de tránsito en el Boulevard Bahía de Chetumal",
+  "p": "Boulevard Bahía, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/21/motociclista-muere-accidente-transito-boulevard-bahia-chetumal.html"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlhpdjk0bjgxUGxEZmtmMzdEU1VTVzdrYkRYd21WZnBYUVZ3TlhVRnJfVGNENHdhRnZuT052c0JPZHZfbnJLbXVZYnhqRFd6emgwWC0yUEptbWNsQ2t5TXhPMmMzYktCRzFlRUlYMEk1R0FCT2p1Ylo5anFRQ09aNlF0empzT2E2QVpDZ25YbHBuUmZZY2l4N3dmVHBSOHdzdjlheEVMeTBGSURv?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjNnbF8wQnNQb3FsUUpNRDZnYzdoelpsWDJScDhndDdTUS1KbG1KQ3R5YjZ4ZE1IbzFJVTJZMzZkVUxvUEJKd3VCSGNMMUtWWllRWGlIelA2NEVLT1NhUmdxemRJRWJFVTVyb1J5c3AyUlROX1EwZm5WMG1mRFh2OVpKdl94NzdjR29Zd1BPNDhPbE1UNFFZTTBYb0lvYndaWGl6WW80cHDSAYoDQVVfeXFMTlZqMW5GNEN2a19MeGVVLVNDc01rOUtzV3dCNDlUNWhnU0VsOXhhbU9oa0YyZW5uWnRBa3hNd2JMV2V5N25tNnNGTEZHbUhEYUdzdTdQZ3RHNkdRQTBEbl9JZXl4YnV2NGt6bmtXREVVZjFMQWpCOWNlS203VHNEdkhKYUVOWTV2RmlobmRWVzBMU2Y2SVhOZGRVR3MzZzE2VURkaEIwQXRuNjJJRE9SMFUxTlRLb0w1TmlXb2R6Y2FYN2lZLTVneUktSS1vLWx0QzNKVGxOS3dDRDNGM0ZES3JXME5qSndfcFpaU21wTlBheTBtcFlIYmExV2hFa2dZMUE1UzI3cnFxT09XMWpqM3p1S3Y3ZUZvZUstRDJ0Nl9mZ1NFYU1TUi15ekpxMFBDS3dmMVFndlVqaGxUU2NneWhNQ0pZSVpaOWRUVHBRX2lEQlh4OU9yV1BvNXVMZDN3MjIxYjZfTTNDN3hNNDJGRXFLdjFzYjAyZTRIUjNBa1hWVENpUEM5c1RPZw?oc=5"
+   },
+   {
+    "n": "Quadratín Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGEtaEUySUFIeXlqbzcwdUNfZ0lBVUZRRjRLNWtmYTE5OXJPZ2R0dnZpQ01Ia19kMnN2V1FuZkZuei1wbFdFRzVYQ3huQmlJOXF5WUZtalZtN0NuekZwLXZteXZkNlBFT1Zwa3FXZTB5S0lDek5LMFIxVDFmdHEwSVduMFE5Tl95NVVwS2czaExLSFVXWlB4aXJpdjhxaUd3QmFsWnpB?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUlVxTTdhYzFndGkxakNNNmRzNm9jSlBHVGpiTVJSWlRINTZDVGhGU3UtTWdGcDJOMTZaZ0RCZTR5VzFNNGl6Qkd3d1F2dlBrdGVpdHozWUdESy03bm5HQ1VoU045dERTcVA2LVMzYnFsbndrZGVnWE11eFRaWXlSdzJ1bTlTRTNRRlRtQnB1UVhZdUFy?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T18:50:16Z",
+  "metodo": "reglas",
+  "clave_lugar": "boulevard bahia",
+  "id": "2026-12-21_boulevard-bahia-chetumal",
+  "lat": 18.494152,
+  "lon": -88.287252,
+  "pr": "tramo",
+  "sev": "fatal"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Choque por alcance provoca carambola de 3 vehículos en la avenida Colosio de Playa del Carmen",
+  "p": "Avenida Colosio, Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkRsUG0zam9sWTRtOGxSSjJReHRKSWgyNlBTOGFVeE1JeXpQN0ktMzJzWGxxeFcwVmJmeUY2bVlwUEx0SHlQN21xR192UjdHR20wWklUUVFvOWk0NDh2aGZyR2V4ZWNjX0pwdFdqWlJMWEdzTndURHZycWZLb0M5eDZwSk9sZUVINWR2VG53b19HSFhQZDZNNW9JTE50UUdYZldCcTBCTnRUY0tBUkYzRmM0bGRFcFNaV3lmNEpaZFE5bXR1LTV6akdGSQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T18:50:16Z",
+  "metodo": "reglas",
+  "clave_lugar": "colosio",
+  "id": "2026-12-21_avenida-colosio-playa-del-carmen",
+  "lat": 20.638419,
+  "lon": -87.064016,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-20",
   "h": "",
   "ts": "2026-12-20T12:00:00-05:00",
