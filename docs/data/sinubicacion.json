@@ -48,6 +48,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/campeche/sucesos/2026/12/20/motociclista-muere-arrollado-camion-bachoco-champoton-campeche-2.html"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWRBWW1XVlhnaUt0dUlnLUhMMGVBMU83dmszckpUcUpXbHZOcjkzdGMwaHl6YVF2c05Jb2NoaTBSbmEzZ0c3MzVhTnlnZmhUYzQ2WU1iRzhrVEZzMUx5OFU2cTg1RnkycHBWR19CSVI0VDVwaG1HUVk5RlE3YmNlSlFLVE8xMUJEbi10Sjd6dElKMzg3cGVaQldpVUpzTk80Q2gzSFEwVEE5bDFSdDZ3?oc=5"
    }
   ],
   "creado": "2026-12-20T17:10:47Z",
@@ -267,12 +271,70 @@
    {
     "n": "TV Azteca Yucatán",
     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeXRVN0tJNVY5REVCcllfYnJBeE9ER0hPeU1CTW1zZUc5UTNVWWYzOHlhdzJFMEFqdnBBT2VuUjFwVUUwWG1zbE1PU2Rad1laZnBUcVBnd0dWYU9iMHhTR2VQOUZ6dHlVNHV5WUN0eVpfX0wzTTcybWcybFc5MTc2bU43WnlGWDFHanlBOF9ibjFyc1lCV2JFQkl6eDg5QVl2Nldla1hSQTZhRUgtU29GYXhxMU9QaElobURSSWpPWUFhaVVJb2RlaWU3OGxUWFVQRFhBbk90dw?oc=5"
+   },
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUhkV3hfblJodHRTQVM5aGsxdllic0FsYTJWaFBHeWpjODNpemlpZHVzQWZTOHZ6cmVMMUt3NmhoajhLZFNPZER1UUlfRGRNeTZJbHVHT1FGS2ZjSmdObzZXdXJSMWl4alhsWEgzcXNUYjEzQXdSc3JpREJQd0w0OVgwOGR0VWZ4aU1senBxR25zN1BpVWlYeHZDM3JfWU1obXJCSw?oc=5"
    }
   ],
   "creado": "2026-12-21T01:07:36Z",
   "metodo": "reglas",
   "clave_lugar": "akil mani",
   "id": "2026-12-20_carretera-akil-mani"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Equipos de Mérida y Táchira mantienen sofocación de incendio",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario La Nación – Lo dice siempre",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjZDNTdweE81TkRiNEo3Zk9BWlU3aTBCa2JYRVpRZWJvWmRmZ0JVU3MzdnNMUF9pdUtWOUN2cVZjVkJaTDQ4RDFoWEt0Rk1fbHB1OG90SUh1bGgxV2RUX1dTbllSdlBwT2tTYUlWMGN5a0thTmY2NlBvNkg0SUYtM2RSUGJnUHJZX2VicXU0ZlhwUlNWZ3BNWA?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T08:43:43Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_merida-6"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Choque entre dos motocicletas deja a un hombre lesionado en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORXAzek1STzhOSkdack5uVGluVThzekFSMjNvcVNlcXUxWkN3eDQ1cllEeDVpUGVtbGZ6bHFobU92YWJCX2I5UldHc0hRaEgyeVBCMUVUa2oxRUp4bVlzNmtfSkpEQkJ4azM2T3kyd2k1aWFEbHEyb1d0ZXlQMUdMOWhtS2NIdWlPU0p4VUN5aXdOX1pJVWtyUzdVSk1lb0gxRVRSUWl4bnJEb2hEQXQtaEl2aXc4MDFsODB1WGhR?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T08:43:43Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Trasladan en helicóptero a mujer lesionada en accidente de motocicletas en la vía Tizimín-Río Lagartos",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcm1saC1qZVRXSlFwR3otUGpyOVBXQjVRYkNLSjhXWFR1c051cTlVd2w5SGtTeUh4RVJnVGFxTXpmZlQ1cHU3NW1Fc2Vyb2Q1ZW5PSDNjdTFqQVhfQXhYQ0hPd1lGbVpBVWdaaWhIbXBYOE5nWnRQVUJ6ZGNKSER1S185YmZfZjhvWVY3ZWNhMkRfYzlDNUhrbnFBaHk0azJ2Y2puc2NObk9vU3RoblY2YlR0QUF2T0J0eHdmSG5naUQxQ0E0ZlZpbUlOMmVFc0k?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T08:43:43Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_tizimin-2"
  },
  {
   "d": "2026-12-20",
@@ -302,6 +364,10 @@
    {
     "n": "DePeso",
     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRElPMzV4MGZkbmRuZTJpZU5VclNhTnZwVjVxMVdWOUFIVi1PREh4djBCNVVsMUZ4X2xTS2FSVGl0bl9PekhFRV96aThsQTRRREEyenBreVAtUXRWUmJjZkRCSld4VkFSalc0cTV3NGc4eEZIQk15UWJSNVBETVBaR0oxRFpzNTlWMnVNU1lXeDFLU09lWV9pZ20zTDNpdl9ubVFLb2lWaGdnMFd5?oc=5"
+   },
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://quintanaroohoy.com/quintanaroo/puertomorelos/vuelca-autobus-de-pasajeros-en-carretera-cancun-leona-vicario/"
    }
   ],
   "creado": "2026-12-20T17:10:47Z",
@@ -398,6 +464,43 @@
   "creado": "2026-12-21T01:07:36Z",
   "metodo": "reglas",
   "id": "2026-12-20_nichupte"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Choque entre taxis deja daños materiales",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWW9iVWhtX1FlajdYckl6LUdvd2VaOHJVdDUwcjk3SmcxeDNWSVBjSnQyUy1ncm5vZTliU3E0cTZjYjZrRk53c2VJdjg3emFPWDBhTXQ0SXVsQ0E2bHdLRC1xMnRwSFZBdGduZXR1XzRPMGF6eEHSAX5BVV95cUxNTGVnYm9OMjVsaHFMb1YxNnhhRm40LTAyRndRQlRaRkdibTA1VXRSQlJwdGNZVzFuMm5QYnE5TDNTNG9Ed0xKTmRfWE92RW56cnZTbGROdkJ3SlhEM0oySHpnX0VqdVp6c1d3OUxVUVdNcEU5VzNldzZad1BmOVE?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T08:43:43Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_choque-entre-taxis-deja-danos-materiales"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Conductor abandona Porsche tras chocar en el bulevar Colosio de Cancún",
+  "p": "Bulevar Colosio, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXpNVHhfLVdkc1Q5ejBtUXItdlVtY1ZlT1IxVTJYcTFmUTV1a0g0VVZ0bFpVMmU4M3Vwa2RvZEZ1VVg1VGl0YTZnbGZ5RkRORmdhUk9BQ21pSnVSM1pLRzFTUmhma1JjWWdmcFd4QnlCd3dYbjByQUtDX25DVDU0OW9qMW50WWJ1R0tidW5Eb0ljaDBzODNITWt0b2NPVElkZHVmYdIBqgFBVV95cUxPMTNJdjhKMFRTRi13dl8wRXAtSVlGdFg2bWMyR25oNGw5ejVYRUZsQU5jNFNfcXpBUDc5aUdQQXQ2TWgzamRFTUtaT2p2bkJKUGZUTk9QbFl5dkNRWGdoYWFoZ215VFNzNWhvSWVneHAwYWtkYnFJc1p3NFdyZGtER2d2Q29iWklHdFloUU9zX1BSVUcwczhSNHZ0VXc5UERHTlEwNXo4TzBHdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T08:43:43Z",
+  "metodo": "reglas",
+  "clave_lugar": "bulevar colosio",
+  "id": "2026-12-20_bulevar-colosio-cancun"
  },
  {
   "d": "2026-12-19",
