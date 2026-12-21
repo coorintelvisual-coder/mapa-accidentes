@@ -97,6 +97,10 @@
    {
     "n": "PostaMx",
     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRE5lc1RrZzk4Z2tkWnlJdmZ3bTNCaWZpcGg0U0M3MkxqS1h0TmNfQnVHNElZLXlacjdNcnJTTVkxQk1JX2NXbEJsa2FBcDFHS1B5OS02VTVRSmZ6UXp0OERYaVozSWhnUkRJY24yS195VzVNblByMEttZ0Z1cEJvNnpVa18yMG03Q1B4akRTUlk3dGRWcjd5SHQyZzlWWUJKQk0tVGdVekMzcmpXelVUbFpPWmg2ZGfSAbwBQVVfeXFMTlJFNzNoaUpDM05XTlVPcEFkckFXd2RkbThGQjBUbi0wOXppTXdtamlzdDVLcFlPQkZDcHljTnpNOF82QUpKcHE3Y2tmNlNXbm8yanBJUjZoVnc4aG56Vm5zYjZpTG9QR2RWMFpiVzhpaXVDa3RPUFRvNnhTZW5JVjNvUllzamRkRnJPSjF0TzFxNUZidDBOYWktcmZxWFo0ZjhJWXRKcHNVRy01MWdITVdKeVJ6aHZYLS1YZHU?oc=5"
+   },
+   {
+    "n": "La Jornada Maya",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVFydGdUVWpDb1FvRjJwalRSdk9xQjBzMXZTZVNaTHJ2MFlvazVDNEMtdk94NjRrcS1yRTBIYkF5V3Z4dXBhV040SDA4b3c4YmpwZi1ZY2NUSFFoenhaaEtkSGFEcjlvUFJibTlpVkxWSXY3eFFoVmxrS21TV3FlMjU2QzlFTUgxNXZ5dXZUb25uRWxVZkk4U3NuVzM0Vnl3ZGVwdFRCQmQwR0FlZERoWEdvMmF0N1d6TW80M3kwcFg?oc=5"
    }
   ],
   "creado": "2026-12-20T21:26:07Z",
@@ -133,6 +137,10 @@
    {
     "n": "Diario de Yucatán",
     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdVI4aHhsbkxDSXRwZ0p6QjFHVGQ5WExBemNsa0k3dmNVdjNDM0xrWnJWYU9jM09BRUNEanlDNDNHZW1BS1o2b1VXb0R2TG1iWW5mVXpCX0g4dUl6T2tTcGlMbHFhcWppMllsZXZqREVSYmdIUWE4TktIX19WOHpaRUFETUFTYWl0MlBHNlpLLWY4TTd6M09XTjQzQVBoYjFFblZfVTFJbHJ1NDVsYVJRdDhKNFA3U0taTDAtZG1rTXpvQ2hrRkE?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWllCbEdDMWtlMm1Ccml6TElsZXRQczhVSUVnUDl2UFZhOG1FWmwzZUo3eE16b1dia0JWQ2cyMUQ0ZzB0Nmhidk0ycTEwTUlfdXZQN3FsY1E3am9QWEdCSlVlbVZ3d3pERzhRSThGazlNUVRNSEJEYmZQc0dFeF9heElPRUlGenJBOXNYOVlIc2dsd05GRVg1MVpZOUtJc1p3b3hETFNBVjVDQmxDNVZhY21MVTR5SW1wdkhUVlZSVFU?oc=5"
    }
   ],
   "creado": "2026-12-20T21:26:07Z",
@@ -192,6 +200,79 @@
   "creado": "2026-12-20T21:26:07Z",
   "metodo": "reglas",
   "id": "2026-12-20_campeche"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Aparatoso Accidente en Carretera Deja Tres Lesionados; Una Joven es Evacuada por Aire a Mérida",
+  "p": "Carretera, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkZ6c2RZTUdrV3hMNmFjRW4tU0E3Y1F4bmZVei1zMnQyYXdLZGx1UmxPdHpOTU1FT25CcjRBdDJ1UkJ0N2xpXy14UjdaVWRRRmJ5YkF0cEhrenNrWjJTdE5qaHNnSWFLakxmTHlvanYtUTlpVFdUOTliMW96Sy1ndVBCdEpSdk5RMHoxdl9ubUs5eXJ5QjNVSGgyUEpUQjdlWHNSeXZaclVEcnQwOVRtYmh3VzJFM0xHMHprcQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T01:07:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_carretera-merida"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Choque entre camioneta y automóvil deja un muerto y cinco heridos en Yucatán",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Universal",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZXlYbHoxZ2VkMllvVmRCckJXMHFseHo4MHVlVlFrZkViM1VqMHU0U1ZnNjZ5QXlKRUhXZ0JWV0ZJM3pTT0d2NVozNUpOd1UwMHlzbFVyWTQ1T0FHTmNDblRqNlhxQ2lhVVFtNUxxcUlWbEtHY1QxdFJ5QTI1R19seEpLWm9pbExaeVZIaEJXOEFOQUN4djIwTU50NnBYMGE5cnVOWnQyN1JQdzRGNElFZ2lhcDNpNE53NjhuYkswNU5ha1VFall4YU90WjRiVklMTk1nbjB4SE40UEs3eWpReDM1dlU0Z9IB-gFBVV95cUxNMm95RnFTaXZTbFJyT2NyNTdlUkhaU3ZqUndxc1QxVFZLd0RaVW1jNENBRGxRVUdYd3ZIdHR3R3JPTFI4ZV93Q20yUE05aFdSRV9hcnlPc0VVT1dCUTVPaWVlbEcxcGdfMk9MYld0eHFNbUhqNW1JanBPeEtaclZDaExWbDVvS2FZeHg1Y05ITVlEVjkxV3hFb2JmYmpDZmljdTl5VzdvYzE4b1U4UTRRUHU2WjNHejZkRHcyS1EzMXVBWEtwNlh0UzdXek1EaEhYdC1zc1VlX3J1UHotTXlISUpXWG05RWxMUjR0MThtVFhWY3g5cTlZbTRn?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T01:07:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_choque-entre-camioneta-y-automovil-deja-un-muert"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Con 201 Miligramos de Alcohol en la Sangre, Motociclista Pierde el Control y Acaba Lesionado en Tizimín",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2lHWFIzMEdna1FnNXhVN2VpVG1LcGxQdVg4dWllX2NnbnNUOXhFMmNIWWlub3ZTYTJfV0p6U3JFSE80OEZNWGRBZTJtOFppUU5vTnItMXBYZXpmMGRZMGdXWHlXdU03WmJLdHBtUUtPMXZuSndXeHF5N1hRQ3VPT1FZZjFTdDJGTk1XV2c5UDhLejVLOXhUVjAzbVl3RTlFbTN3dWFfaHNxYVBIUVVvV1kxUk1FME9lU05HLV9HWjhsWWsyYkNvXw?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T01:07:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_tizimin"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-06:00",
+  "t": "Choque en carretera Akil - Maní, hay heridos",
+  "p": "Carretera Akil - Maní",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeXRVN0tJNVY5REVCcllfYnJBeE9ER0hPeU1CTW1zZUc5UTNVWWYzOHlhdzJFMEFqdnBBT2VuUjFwVUUwWG1zbE1PU2Rad1laZnBUcVBnd0dWYU9iMHhTR2VQOUZ6dHlVNHV5WUN0eVpfX0wzTTcybWcybFc5MTc2bU43WnlGWDFHanlBOF9ibjFyc1lCV2JFQkl6eDg5QVl2Nldla1hSQTZhRUgtU29GYXhxMU9QaElobURSSWpPWUFhaVVJb2RlaWU3OGxUWFVQRFhBbk90dw?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T01:07:36Z",
+  "metodo": "reglas",
+  "clave_lugar": "akil mani",
+  "id": "2026-12-20_carretera-akil-mani"
  },
  {
   "d": "2026-12-20",
@@ -283,6 +364,42 @@
   "id": "2026-12-20_cancun-3"
  },
  {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Conductor ignora alto, choca contra camioneta e intenta escapar en Villas Tulum",
+  "p": "Tulum",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/20/conductor-ignora-alto-choca-camioneta-e-intenta-escapar-villas-tulum.html"
+   }
+  ],
+  "creado": "2026-12-21T01:07:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_tulum"
+ },
+ {
+  "d": "2026-12-20",
+  "h": "",
+  "ts": "2026-12-20T12:00:00-05:00",
+  "t": "Rescatan a mujer que cayó con su camioneta a la laguna Nichupté en Cancún",
+  "p": "Nichupté",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGJrQ280UE90WDdJSkU1RVAwUDM4VjBxMkh4MmJSd3k1TjZfOWU2WmQ4aVpwRnhFd1JrLXZScElSN1VaN0pxWU5xZUxGREVFMlBoUjNBN2llS2xzdEk5MWdMLXk3dFFTTjRBbmE2ME9fNVNYVURmWUZDbi1kZEVZbGtMbWZDNEJnSkhYODVzNXZpcDFZSmMxTDFZSlJtNGJIOGFxMkhWR0NkN2l1SXo0dVpLRzRzdnJw?oc=5"
+   }
+  ],
+  "creado": "2026-12-21T01:07:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-20_nichupte"
+ },
+ {
   "d": "2026-12-19",
   "h": "",
   "ts": "2026-12-19T12:00:00-06:00",
@@ -318,6 +435,10 @@
    {
     "n": "Tenemos Noticias",
     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZllWaEhUTzNrVks1ZFdlWUpnRXIxLVBDNnVhWVc2VVZ5QUVCRWU2cW9NYTZwRGV3T0pDTEZBMFRuTWNzSVhaX0FFdEgyc0dqWWpPd1p4SXJYamdVN2tqemJEZVN3SEpNWjlrZmprNFFJNndINmZLQVdERUpKWmEyeE9xRDRjdFEzVWdHN1hfUHJfWmFDSzVJMFRGRUZuQmgyRnc4T2JqUWkyekYwdk5tX2pub2NyVDUxVHlJa01qUDZPZjgyejd6anNRQ0N0STZudEo2dVF3?oc=5"
+   },
+   {
+    "n": "Radio Fe y Alegría Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVjdKOXM4ckJaOHpGSHk3dXVqQlBiX29PbHlwdVpuQWota3VicEQtOVBBNUpiSEcyaWZlUWJQYzRhZVRvcU84Vm1KdGt1ajB2dktnbUpTbTlpeDE0Zm1nRlh4bEtEbGpUMWhNbk53WEViWTlwNFdPc1ZEUUhLSEZzVkNOS2x5WExMOUJfYW8zcDYzRXRUQkROd1lvcU5ud3Y0WktfamxCTFdnb1nSAasBQVVfeXFMTVY3SjlzOHJCWjh6Rkh5N3V1akJQYl9vT2x5cHVabkFqLWt1YnBELTlQQTVKYkhHMmlmZVFiUGM0YWVUb3FPOFZtSnRrdWowdnZLZ21KU205aXgxNGZtZ0ZYeGxLRGxqVDFoTW5Od1hFYlk5cDRXT3NWRFFIS0hGc1ZDTktseVhMTDlCX2FvM3A2M0V0VEJETndZb3FObnd2NFpLX2psQkxXZ29Z?oc=5"
    }
   ],
   "creado": "2026-12-19T14:00:02Z",
@@ -381,6 +502,10 @@
    {
     "n": "Confirmado",
     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2ZyOE9ZWTRSUFdvb01MWFJHVU4wWHFIUTJqbHhlN1BRRk51RUdPZ3Jab1pHdWJWZkJyRW1ONFFkSUpQS1prTEk4V194X2U1VUNQT0twVFJQVEF1bXdjNy1GZVZ2eEkzMDRMd2h0Skhxam9vNWlFcWw4c0tvZmlXcmx1SDVCbE9waVlsYnV6UkZuYmZQeTNzR2tJN2UxUklHMlBwYzZ5XzRMUWxZNmlMTXM2OE9fZ3ZTcXR0dWlxaGdPU2JIblh1WnNESDlGcmRfd2NCQkNsZmREMzFscElz?oc=5"
+   },
+   {
+    "n": "La iguana TV",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84anQzOUxsbGFqYVQ4ZVhvMDE0bHdjdzRaTllKWGpuTzFqZEdJMWpOaWhyWWJCYmpZWVFhZWp5UnlsVmVEeEpsN2J1YU9QTXdUUWJqcjhKSEhkLXN6TWI3MFdtTDZueTVHTUp1ODVwcWRNZUFpRWZ4OExQTQ?oc=5"
    }
   ],
   "creado": "2026-12-19T18:14:43Z",
