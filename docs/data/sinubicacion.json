@@ -1,5 +1,218 @@
 [
  {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-06:00",
+  "t": "Detienen a motociclista con presunta droga en la colonia Pablo García de Campeche",
+  "p": "Colonia Pablo García, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/22/detienen-motociclista-presunta-droga-colonia-pablo-garcia-campeche-2.html"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "pablo garcia",
+  "id": "2026-12-22_colonia-pablo-garcia-campeche"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-06:00",
+  "t": "Muere mariachi tras brutal accidente en el Periférico Oriente de Mérida",
+  "p": "Periférico Oriente, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/22/muere-mariachi-brutal-accidente-periferico-oriente-merida.html"
+   },
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNWhiQjJ5Ri1rZV9UczN5a2ZoZmVaWHd1QlZKZUFuRkhuSGJMUUc2ZHRlbWk0WjZ6amxzQU1Qa2FXbktQd3BjUFprYmE0Wl94cVdHRXQxN0JSU21xSHlWcjdKQWRKN21lVzl3ZG1DSkpwWVFnbmplaldzY0h0MjFkTm5UR3RmSjRhOGVLSS1LLUxKbXdSNTB1NW8xWXpob1cxWTFrOGROaGhURkVKZzlJZDVBcHp5YkVJclpQZlA0Z0k1ZFNyNkFoQnh6V2FvRHlJQXQyaG54aFF2UExQQmJyd1FqSy0?oc=5"
+   },
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFI1WmoxVTMwNG16WDRaajhScUZSQmx6TDMxV2ZrU1FIQkZON1JvNm1MRF84c0gydFhZTW9ia3VjclNFaTF2MDhsbDgyQlJVcHdhLUJwVzMxaGgtM3J0Mmk3Y3p3WUxRdTZtTllrSW9fbkNnYWJ5SEdFVWNLRXhUaXdQMGc5aEhwQk9TQ3BYVWt3MURRd2ZYNmNkdHhEU1B5NFpuaC1YcTRDSnh4MVpvMWs5NEg0VldRUHJHRg?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferico oriente",
+  "id": "2026-12-22_periferico-oriente-merida"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-06:00",
+  "t": "Incendio entre mérida y táchira cumple más de 9 días y avanza hacia los páramos la negra y mariño",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Promar TV",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX0RJMXFLQ19LSlRlRjM0RENzUF91Y0Jka1VBcEt2UW5XMG1xQTZMY0Z0Q1FzRVZMNTMzeXVGMTBkSTRscUJ1d1BpQl8wVlVJeEkyQklwQzNwWG1kclE3dzBMd2pGNW00bUV1TkNra040bHpic3dkbmQ5WVZaaHh6V3ZUU182cU5RRURTSHR5NXNjR2VmdXlpVFdTaS13QU4yaFNJSGQtVlJTLXoxRm90YTBmNkNBaEJNZUZjNTV1TXhVLWI1U0FKOFRXUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_merida"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-06:00",
+  "t": "Autoridades de Táchira informan que incendio forestal iniciado en Mérida está controlado en un 80",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Noticias Venevisión",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMTRjbVUydXdxbHBQRjFhT1dLeVlDc2thWVg3MlM0Ui1wY2FCN1dRXzNYbFlBYzZfYVkzRmltYWg1aHlaeHMtVklremZoYzhYNFpMNlByNVhLRWxYZnVQMWxKWHA2cHE0YTdneW1oWlJTZGthdXpNc1FoVWFhRDIxRUUwS1lHVTZLcF8zMlFZdnA2TllYLWFPVUlabXFHVVVGVlZKTi1vOTJYVEpDVUYyLV9GdHFnWFdya1c0M0pDSGExc1pQX1NwN3ozZERKZWhYS0V0eW1BNjZ0alBkaUg4?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_merida-2"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-06:00",
+  "t": "Un coche choca contra la barrera de seguridad de la A-5 y complica el tráfico cerca de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Periódico Extremadura",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2NnRVM2SGtJRW9rV0JPWFFuRzZiUlBod0JfMTYxTVg3dEYwRHZqd1lnUnBkaGROSmo5NnFvNWJLM0pGNWQ0OVhobUlvRmd0aWtpUTNYb3RsUGRobC1EaXVaeU1wZjRrWTNfcjluR09aVGtmVzlZQVpJNW5vMTRLbzc0Xy05NjFWTnlMWFQtcDI2d2xQOGNkRk4xajBlZ3FmVFB4OHZ30gGrAUFVX3lxTE9oUW03cmxkYUYyZklsb1YyR2tuVVVyODJTRmxrTzFDSV96Qmt0S2NwQ0Y4YksycC1lM0hHcExJNVJHOGVpTWlGVVRBQXFUZHJDWGxCV2Z4ME1Xa3U0QThjdGl1cDgyWGcyc3BkYXZtRzZwVWFIc3JnN3JNak1PclZoM2lLSEpDZ1k4S2FJYzl0VzJxUDkyazNUUnR4LTNzcFZwVV9kMkZTQXl3MA?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_merida-3"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Volcadura de un automóvil provocó tráfico en el bulevar Kukulcán de la Zona Hotelera de Cancún",
+  "p": "Bulevar Kukulcán de la Zona Hotelera, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/22/volcadura-automovil-provoco-trafico-bulevar-kukulcan-zona-hotelera-cancun.html"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ka1dsZU1abHdiNkdmMkRwdXJEOGpXN193djRNaXVBRlZvdGJ1NGFfYmNhV0hONk92blJEM3VmZXRUbm9aQTlMNVM2UExGbjhlVGRjcThHcDJRQmZua3JXVGt5NU5Tb2lwUjBZT1BEWlVYVE1HSVl6TEcydVM5d9IBhgFBVV95cUxPd04tZjRwYXRGNV81TFNOU1hFNnppRjU1dWh4akwwQjBtLTE5Ym56Vm9KcjVKdmt6NDl0YUtVaHQ4UWFHeFc5cEVETXY3OFZOYmd3NUo0cEtyMUdGY1h0T3U3RklwWGYzeXRiUURUaGZSMF83Y1FEd1V3SDhqSThYU2FRekpwdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "clave_lugar": "bulevar kukulcan zona hotelera",
+  "id": "2026-12-22_bulevar-kukulcan-de-la-zona-hotelera-cancun"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Persecución policial acaba en choque con un mototaxi en Alfredo V. Bonfil de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzJ1WG02NER0Nnk2VDBLMWxGYXNIUDRFSkt2Y1VOc3pMamlkS3d1SWdEQTB0RlQzOE9NYnRWamo1VUp1dGJxazI3MlNYZFhCMHhJeDhpTXZjWkt4VHNsWXlFU3cxbFdFYVpnQkRfS01veVF0M1V4TXNJbGZ0WTZ6NDg4LXlZOUVLXzFXSkZFbzlQVXU3RXR0ODMwdGZ4U2VUTy1ZNUk2NDhpZ2ROMWhUdmx0c2xkOF94YUhz0gHAAUFVX3lxTE40bjEwZlk1RHFzSFpvZFZrVGpyZFd6MnRjOFF2SjBGQXpRVVUxUmQ0N0FVOWszUGhqeHFfdzA3OXIzUWVfREdIbGFjejN0VW8tYTNEMGFRVDNBMXFlTDB4eElVMGhiZGREaFBBX0RWVEszSU5ZQ1BMbFRsNGdZWUFRMTB5ZlhBRlJBaTF5anQ3dWxVamd4UGVNMjFrUjlGTmMtaVRTdlF6WWUyNEphU0xiLWJMdFhYWDNNeXM0VU42Zg?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_cancun"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Incendios en Playa del Carmen y Cancún movilizan a las autoridades: hay un detenido",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "PostaMx",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZldrckN4QkxKZkZCT0JnX2xYeThsS1dreDhQZDRFZjhLTEt6RFQxLUpvY2dIaTFCZEFjeHRVX0JMM3JqWnFSYXZFLWJoc29CbDBjNkw2by1LZGtvNzlzZENqRFRtbXdQZnNPY1E3TXRRVk9rVzc1S3QzdDh4UWF6dmtDS0dxTWIwdDEzVzN3LUVVX29sdm5NZTNpWEx4anV5VFZrOC1aaVFCUERGbG54NzNCZnNic0JpRlRWcUJ0dzVFU3PSAcgBQVVfeXFMUDVFUm0zRDlxX0NseUlsa1ZjTFpQb3EydVpTTFF5RV9ZQXo3SUQ0N2s3ZUxlLTVKUG5wWklGVTBpQ1NabHlEUkFVUDg5bnU1V2xWbDR4WFpFYVBpMGQ0eW1KWFgtNlRZVzNjZDluRHNIeDRhZUxuX2x2UFluVFN2c1M3a0ozZTdmU25KRmM4Z3I1MUZaZ09xcmNCdW41TlVBYmZ0b2czVnFEV1VtYjhBb3RjenFFZXdiMnNKOUkxZmd6ODJpSXRIUm8?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Falla mecánica provoca volcadura de automóvil en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNk5RdHV4Mm1YbUhtcFFUTU16VWlVTmFBSlZDWk5DdDZCUDJRcFJQblhYQVpBZUtrZGM1ZG9ncllGejllemNsN2gwWU43YnZYR0dnUy1NSG9jNnpqWHZiM1dqVUgwZlZxcEtVRUU3ME85ZFd1ZkdyLXBady1WLWF1Und4U0VBbUJvMUd6dzU4TEFONnIxU2pIaTRZWQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_cancun-2"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Madrugada de incendios en Playa del Carmen: reportan conato en una lavandería y un edificio",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Howl.link",
+    "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HamhhSU5VaHpoVW80UGlpa0lzZXNvbi1RbkJpTlVQYlppN3NxaGtIUWlFcURBd3U3YzdF?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_playa-del-carmen-2"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Explosión de gas LP provoca incendio en vivienda de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Galu Comunicación",
+    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LQlJVY19nUlJsLWJ0YVk1eFczYjhsRHJzNXNROG5GRm5JUGlfQS1OTk5SZE85MS1JaTlsUmp0eFBHUEg5MHowbTJlM29xbWZDT2tLZUVPeHoxdjJjVi0td1BMVTVWcEZLdXRyVHpEZ29mZ3c?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T16:37:58Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_cancun-3"
+ },
+ {
   "d": "2026-12-21",
   "h": "",
   "ts": "2026-12-21T12:00:00-06:00",
@@ -34,6 +247,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/yucatan/sucesos/2026/12/21/incendio-consume-palapa-hacienda-texan-palomeque-hunucma.html"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnlnNFZBNy1Gb0g4eDJOdEU2Qk5TWHQzSEpJSWZDeUtneWlxUGVSTHN5Z1FuV3plSXk3emEycGtOR3JLWW5TUTl2Z25UM0pMQXRDakZIdzhqNDVwcGVZZGFucWRaelUxMVNneHpBU1U4VmZ3SzdHcm9BR1B6dC1XbzFXVGtIRE9Qd29fckZUVFNQZHBVMnkwQjZwbmowMGxQbmpzWUFSamk2OGlQN0xOejZn?oc=5"
    }
   ],
   "creado": "2026-12-21T18:50:16Z",
@@ -52,6 +269,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/yucatan/sucesos/2026/12/21/buscan-conductor-responsable-chocar-cuatro-autos-estacionados-merida.html"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkJORVFObzBEWTYzbmkzSW9XTl93dFpzSVB5czYtdlZlcno0a19wY1hERldadUVHek9HNVpjVmN6WDRzMkZyS3pRSHZOX25CVi02bnF1aXI1RFZJdnJQSzRCY2ZSN21JeXJJZHZUUC0ySWM2UnRDVlYzSlUwZC13UmpTWnNUWGU1S3ZuUC1fVW5TWEl0cGo5U0J6VjBhekdObGFRTTd4YUxEU1Flb2xhOFN0ZTJDZ2E4dGN3RkF0Zw?oc=5"
    }
   ],
   "creado": "2026-12-21T18:50:16Z",
@@ -217,6 +438,10 @@
    {
     "n": "Diario CAMBIO22",
     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0ZsOG43aDVkZnh5VnNLLWhTTXg0clJqTEVFQ0YwTzVMVmlNbGJPQ251MEdSS1dFcENXVmtkbXl1bmFMS3V4bnozSHQzRWNTSm8xOXBMY1Q5cmRrWi1QLU12c0ZmM294NlJsOENJNE52T0daTnJpYWQ2QXY0ZDYyMlZnNWZSNWY5dFJCWms5c1E1eDhjaVBkQWl5cG1qMlIwY2tMR0RZdXZjNUNLY0s3bGplODI?oc=5"
+   },
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOelhYcHlBN2tYbWtNWnpITHR2MHl0VGowalV4aFAzSEhqLW83Y1JuNExFZTRraWlOdUppMnk1NDJVV1hIbjBfeEs3S3JlTnA0WHA0bFVXdTVPX1RzaXhOdTRST25iU3c3QVpaNDBHVW5ZcGpUbGFMUmp3?oc=5"
    }
   ],
   "creado": "2026-12-22T01:17:50Z",
