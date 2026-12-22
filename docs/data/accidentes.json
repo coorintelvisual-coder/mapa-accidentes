@@ -81,6 +81,18 @@
    {
     "n": "DRV Noticias",
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUlVxTTdhYzFndGkxakNNNmRzNm9jSlBHVGpiTVJSWlRINTZDVGhGU3UtTWdGcDJOMTZaZ0RCZTR5VzFNNGl6Qkd3d1F2dlBrdGVpdHozWUdESy03bm5HQ1VoU045dERTcVA2LVMzYnFsbndrZGVnWE11eFRaWXlSdzJ1bTlTRTNRRlRtQnB1UVhZdUFy?oc=5"
+   },
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclYxWWR3MWRXSmFWN3RpOTVjU2RaaUx5bGtoTWl5SDZaOHpWOWJOeDRRbzZsNG56b3NaOVE2UGY1V2hzbGlPZkktcmM1SVQ2NklxN0ZyMk43Rmk5bzNyVGNaMEJLNkJHOXloNEpkX3pjU1dsQXFEQ1NnbDlKS0daY2RCZjlfaUp0OTZ0SjZHdnFuc0E4aUkyZG43NFp1Vnp6LUZhVDVMZjc?oc=5"
+   },
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GT0thOVJWOURCaW1DbjZMNXZRT2lHY3VZUXNDSTJVRFFNYjFMQWJLckJHb213R0JFODRjaWtzNE1zUDJXcS00c2NuX3pLcVM1T0xwZDNfVU9CeXVDODlqZTNESmhRaGdnVU90RDJyTzZERGhwcnNhYlE1RWM?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtVXplQzc5Sm9HZXVLZmFnU044Z0ptaGdaY2hUbXVNY1BFOVhLbjdoZW4tbE1xU2hQYkJyYjVLRG1YbW93S3JxNTRQdlBudmc5X2JWVHMzbjc1RHhOenBMTm1yRzVqLW_SAW9BVV95cUxPUzZ2YWNTU0w1THB3cVJZMTAydU11dXdQMEY3a2NRUkhsVDh1cHhfWVZvZ1pUTWZoU0VuaUNiSzRKa25Md205X3NIX2hia2RVMTNfWGctUXU4bUx0dElVQy1ZM19ZekxrV25SMDNPVDA?oc=5"
    }
   ],
   "creado": "2026-12-21T18:50:16Z",
@@ -114,6 +126,29 @@
   "lon": -87.064016,
   "pr": "tramo",
   "sev": "sd"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Hombre resulta con quemaduras luego de ingresar a una vivienda en llamas",
+  "p": "Calle 59, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/21/hombre-resulta-quemaduras-luego-ingresar-vivienda-llamas.html"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "clave_lugar": "59",
+  "id": "2026-12-21_calle-59-cancun",
+  "lat": 21.187304,
+  "lon": -86.830035,
+  "pr": "tramo",
+  "sev": "les"
  },
  {
   "d": "2026-12-20",

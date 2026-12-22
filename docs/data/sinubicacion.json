@@ -11,6 +11,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/campeche/sucesos/2026/12/21/fallece-campeche-hombre-prensado-accidente-carretero-pomuch-2.html"
+   },
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjFlQ1czRk4zVFFfdVA3T0dPenZKaGQ5NV9LMkl1Ul92akt3dFlQRmtnYnNJQ19DUFAyZDNrV3hrNzVXSnFTMEZHcTU0dlpvbnJrTXNMUlRjYThxRzROUkh4NnU5VzdjVk9id1RhZ1dHSHF1Sjk1WUJxOFZLbFVCYjNpYkxlbmE3ekdYVFRMMWp3M2h6NGc?oc=5"
    }
   ],
   "creado": "2026-12-21T18:50:16Z",
@@ -107,6 +111,14 @@
    {
     "n": "PostaMx",
     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa3h0T2tpenVrOE5ma0F5aDVVV2N1c1k4bnNNcGhyWkRMQ2FsdndnRkRpWGtiQlpacTFpNk93N2MwZ2x0bXNQTVB3RTJrSGxyOFVSX1VuZmdjV2NCLXlWNm1VZUJfa1BPcklJOXJBU05pdEdqVThNYTkxV3JpS2NMcGxzYkh3bmZMaXQ1ZWgyS3hFd3QybnNoNlVBWTFVaVdaZVBkRlNBUXRFNUZoOC0tSFRBZlNUTkxxT29udURPYnhNSWVt0gHKAUFVX3lxTE9nZk90b3JrMlFsdUhLUnVjM2VGYzFEWXdwdjNRdjFVbzBia290eVFPQ3g2UkgwQ09MVzZSTWhuenM0bHpuOE9GVEJGanpFTmZhbGtYOFhGRTJ6S2dyRTNPdDg4Z2NoVEJzdThvcEg4VF9YM0E0WjZ6QmtKNktjVHpMc2NxeVV4MW51M1lhY1FNQzJMdHd2Q0oySTlyUEg1YTc4OHdPUjN1UjVkZmx0cS0xREtGbENoeVZCV29SU2VmY0ZnTzhIZmpLWGc?oc=5"
+   },
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN0w4TjNSVUEtT1I3d3h5a0dRYWxHblFEVXBXNFowVS1DZjhPY2YwbGFkYk12TnVqZ0NUTE10aERKVHRCYnlnUnAzQVVqTzNoZ25xb1hyaEJMdjdSY3FvM21xa3JDcDA3WHlZYVFqLTdjYnhWS3BlLVhnYnBKVDNZMUFYOGtQSENsN2VGWnZPbkY2bWZIZ29FWmxuLTl6LWNZWEowbWVR?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSmlzVXVoN0liZl9aTmpHU3RWSjc3cFprY1JVTVRzWWdTMXFKNk5xS19tQXktLTZMUDRpcC15RHRmNXRCMm5NM0RHUWxJcmdfZlVrTWE2TzNFRmllMGZjcDBMMnNwLXdJMERMd1JMbDU5djJudldfcWhIb2tpelpONXFCcUNZaXBBWHlJZWV2MGEwdVNCTmE0RERReklKVG9oUHZXYUJLUzYxVTBh?oc=5"
    }
   ],
   "creado": "2026-12-21T18:50:16Z",
@@ -170,6 +182,151 @@
  {
   "d": "2026-12-21",
   "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Presunto cortocircuito provoca incendio que consume dos comercios en Tizimín",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/21/presunto-cortocircuito-provoca-incendio-consume-dos-comercios-tizimin.html"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_tizimin-2"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Fuerte Choque Entre Tres Autos en el Arco Vial Norte Deja Daños en Gran Santa Fe, Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0ZsOG43aDVkZnh5VnNLLWhTTXg0clJqTEVFQ0YwTzVMVmlNbGJPQ251MEdSS1dFcENXVmtkbXl1bmFMS3V4bnozSHQzRWNTSm8xOXBMY1Q5cmRrWi1QLU12c0ZmM294NlJsOENJNE52T0daTnJpYWQ2QXY0ZDYyMlZnNWZSNWY5dFJCWms5c1E1eDhjaVBkQWl5cG1qMlIwY2tMR0RZdXZjNUNLY0s3bGplODI?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_merida-5"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Pareja resulta lesionada tras chocar contra un predio en presidentes de méxico",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEI2WnJHdS1XMENiR1dTTmtvNDBQeWhIbVFFRzN1OEx5Wi1oS3FVdXZEejRqU3EwS1JQYVpWYkJtR1J4ZG92cmNjZU9hS2JmRE42bmR0Q3hKUjF1eXpDZXhCTjNwQk5kdDdHZHAtOUZtZjVEM3NpLWlGOVJMLTR6VGVJR05ZUWpYSUJnTkViN09iTy0wMHJMRlJYajFRTDVXV2NnSk1hUFg3YTBha0NRaU5aQUtkTTk0?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_campeche"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Pierde la vida futbolista en choque en carretera federal",
+  "p": "Carretera federal",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMDBEZTRnaTN0NnE2NGhUYWNmQlRTM1MteGlpOFRnUzJSUmZGZnRhLWgxU0FtYWxKVlozWWNxT0NGQl9jRXBGdmlnbWVxRm9vM3JMLWxlTUdndFFGc3RyaXAweC1HSk5Fbml2cEczVEdycWZvNWhGUjVWdkpDeHVjRmN0NUJ2TVphaGVoWExpSjFwWldkazl1dDAxSkVWWTNtQzVwWWloWHZCM3hURzNwTVEwdHJFNl9kRFZTWTZpZnIwUnhqS3IwaXU1UllKRk55dG5JRkpIaTdaWnViYnow?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal",
+  "id": "2026-12-21_carretera-federal"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Incendio consume ferretería y tienda en entronque Colonia YucatánLa Sierra",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Quadratín Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVAxa3I0YVRCSDh0ZkZuT1FJbnBYbTFkOThFRlMydi1DZDlRTVVkNFdfVEhHZ2kzQ0ZHRGk5MEVJcndXZ09zNm9MbDZ6MURDTkdNVHd6c2szMEwwMG1NWHVTd2NzcXBCUkpLMDNWV1lVZWJldjhNT0wyQWw5QVZFaWE1SGc1NG55NzRibDdOSUxINk1Tc3pZUDBoVDJRQkl4ZFc4YXJGa2Ffb25YLVh4VV9IWDB3UnRt?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_incendio-consume-ferreteria-y-tienda-en-entronqu"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Incendio en hotel del centro de Mérida hoy lunes 21 de diciembre del 2026",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1dnc2RfSE9iSHM5cExYWjdaZmxnYWxPeWdiWGgwZDJvMHd0RHpBZTJTQVBiQmFoYU9iVjFHa2Z5bDJhV1JRYW1zX2FKT0xhS3lZcWVUNW5OVUFza0NBQ2lhR1NNeXJtNGFxOURFQnFtam1ldEp3TDk4ckZHOHFqc1pCbWNNcUJMSi1Oa09IOXd0WXlQLVV3WGpabW9oZGd1NkN3Nm1KeG1ySDg1Z1RnbE5xRVQybEoxZG5lQ0hOSWo?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_merida-6"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Aparatoso accidente en el centro de mérida; auto terminó en sentido contrario",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaEV2RVEzX2RpdmtTMzhDeHNBemRsbmZmanEwaWozMjlwY1lqUUlsMGZNVEx4eVdfanZHVXoxd21PZU5JZHFxSmQxeFRiVHNiZC1aRlZVdWRicFFhMXB4TFVjaU5GQVBLUHJaNGhJMDNGZXl2LXdnRkhPNGhqVmVRV3dfNVFOdFFFbXowWXJQUElOanhvQm93Q01CZ2pmWTZCdnJxSnhKdjFsbTkwSzdOTjE1anBSakk?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_merida-7"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-06:00",
+  "t": "Despliegan 194 funcionarios contra incendio en Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Periodiquito",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzJ3XzdmV1pIYmZuSzFzc2F2NmwteG1rOURkQm5TTUNFZF9xYmF3QTR5c2hhQnZucjV6YjVpY2VOdzhLaDJESzg0NjNVVHFLYS12MkYzTnpHS0JOcS1qdnRwdm1WOHhNVlhGbVZKRVFXaVA5ZEhsdEtXTFFuX0xjanRycVM4MGNXT0FmbW82V1pVNmNiY1JMbUlTbG44b0U?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_merida-8"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
   "ts": "2026-12-21T12:00:00-05:00",
   "t": "Pues ya no llegó a navidad: motociclista pierde la vida en chetumal",
   "p": "Chetumal",
@@ -220,6 +377,161 @@
   "creado": "2026-12-21T18:50:16Z",
   "metodo": "reglas",
   "id": "2026-12-21_cancun"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Dos hombres resultan lesionados por derrapar en la carretera Chetumal-Escárcega",
+  "p": "Carretera Chetumal-Escárcega",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/21/dos-hombres-resultan-lesionados-derrapar-carretera-chetumal-escarcega.html"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "clave_lugar": "chetumal escarcega",
+  "id": "2026-12-21_carretera-chetumal-escarcega"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Se incendia auto en pleno trayecto sobre el Puente Nichupté en Cancún",
+  "p": "Puente Nichupté",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVhfQzJnZlVEb2JybnFtbHJKakRVa2t6bjhyZzJFV0pxdzdGc3lpTFVhT2FSN0hicXRtVWo5YW83dVd6cnVtRFV1NTU0QjR1MXQ5UC0wb1F3SXBSaEQzMjQtU3pHYnpIOThxVUNGZk9UMnktdDc3bmN6Ym9pcl9QcUxiLUVDaGZZdjItQjdWU09nTDZ5QUxmdFFNdF9pN3JqeW9PMnhMd1I5REstT3FEcEVySlnSAboBQVVfeXFMTTgzandlX0NjYjJYQnZoemtKeFV2MTNic3NaRGhuSXVJYkFXYWZaUmtwSlRwQ3B4SXVQRHVOTEVxZW1vQzBkNjc1UG9JZUpqNzA3Zlg4Zkc4R0dsZEZ4S1F1SGxRWTN4STdNUXh3YXBxNVA3NWYzQUhUbkRsSlQ2TjB6akJ5SzEzRkZ5cGk4VVd5TVl4dHIxcUZ1WXRpNncxZHRZeTc0eWg2cjdpcEV2OWxRSUFpcVF0Wjdn?oc=5"
+   },
+   {
+    "n": "El Piñero, Periodismo y Debate.",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHpVU3Y0WmNRNVNnSENyYzhwb1VPU1VfYkM2bWxsSFBOaHZsNlY4SG56OW5VeVJoQTNKMkRYNWFlVmFsb1JQcmo1TnoxNU5idFRhTHlFS1lXdHRERXVTLTVJT2tBM2ZqTmpJY013dEtBYmtSMWNtNldwMFlYeW5ZYWZqMHdXRmhkLXlEV2R0QXhSdG1ERTEzaw?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjJsTkRqbGxOc1RySUVMeTVNZ0phcWVSYkpfbU1GaTdsZlk0bnZiS1lPWi1BbmRfQXVha0tYM0hMSDVKVDlaRUJlUHgweWhZWW9YZmt4NXFjeHdaVm1sbXVSdExUeHlNTEl4ZDBEdmhfVmd6SnhjYTllZDVIRW9sWlhJbHZIc2paYThIQnVjbGQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "clave_lugar": "puente nichupte",
+  "id": "2026-12-21_puente-nichupte"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Se Registra Incendio en el Puente Nichupté - Diario CAMBIO 22 - Península Libre",
+  "p": "Puente Nichupté - Diario CAMBIO 22 - Península Libre",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmWVRWTXVCTVZKN1FmX1RIQ0FnNV92RktsRnhFdFdkRGZNV01VdHVFbWJyLU5ycktCOEhYM2dFQVZRSGtTd2U0cXRmSzlybGFUV2xyQzdSNWlVQ0NqVnFvUHg2a0xlOWNZb2FCSjZnLWpJa0ZQWFNoaw?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "clave_lugar": "puente nichupte diario cambio 22 peninsula libre",
+  "id": "2026-12-21_puente-nichupte-diario-cambio-22-peninsula-libre"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Motociclista choca contra automóvil en acceso a Las Américas",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDZsMTVCbWUxQndvUGc4WExVS3N2SElod0xsS2RnREQzc3ROZi1zenJ5VWcyeTNPcmlmUG1KWXJTWE04VWRSZGk5N0xxR2ptcnQzYVQzQ2Y0Y05BeFA2M3pFZWlYYzBLdWljQ2xNNE9CNDhxTm1JOXlMeEtFS2V1dVNsS3pYS3RicUgwTDRQc2fSAZgBQVVfeXFMUFNndy1wUWc5dEdicG9wR3llbXkxeGVDVzdfR0x0SXhLMWhlOXh6aUZTQ3VMcEdxU1RsNFlKSXlBNFhyX25FcTNNa3NUQ3BCVWJSRVRzZkZ1RzhTVDIwbDREZ0Zja2ljdlp6MXBkeHNfU29jVTZqd2FLMHIwTVdnTmxZeVhLMWdieU1aM2duazJlOFJPSWtSTWo?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_motociclista-choca-contra-automovil-en-acceso-a"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Implementa gobierno de Benito Juárez programa Navidad Segura para prevenir accidentes en Cancún",
+  "p": "Benito Juárez",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Hoja de Ruta Digital",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUFqV1M2N3c3TEMyUVA4VGlCUXBPcjdGSHFxcGFjMFRiTWdxNXRZNGN6dEdOWnN2MDI1Mllncmlob3F5YzdhSG5BNVhoMEpfXzlYRlFRTVBJa3JGOG9pamtnelM4bGFzNUtVbUIxaDZqQ0FBMjVia3VHNWFhcDVfcGJ6YkpGcEstSXhocjIydm5jcm5vazBVMzBIMW92X0ZSMmhaMXJadFU5Zmtkb1dmXy1wbUJkR1B3NUROZFdtQzNqZU0?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_benito-juarez"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Condcutor pierde el control y se impacta contra vehículo estacionado en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0VsY1VxaFZIbTVmdzZ5WmdvWmVzalJzQkstWUxHMDIxby1IM2RMcmN4NFhkcENtNkJjYXcyRnpqcUlySF91MnkxVnBrLWdEeGtmOXR5Y1NaZFR3SlB2anE5RDlWQ0FFVk1ZbnlrZVNwZUJvRUUwMlRVU0d5NVo5ZzlNclBxNVpWVkFKaV9pczNWdHI1dEtOTzFkaEVYODBNS2dpeTdCbEF2VWQxdmc?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_chetumal-3"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Mujer embarazada termina lesionada tras accidente sobre la Cafetal-Mahahual",
+  "p": "Mahahual",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHRlRGFMRGtnd2RFZ0Nuc012RWlGY3gyMmtEYklqYUpLWDJDZVE0bHF3NklXam1CaDB3UGdwX3Q1UWd4bGxXclhQbWthcWhpeEpaYktmTEdDUXlQM1NMVGFpaWdKRllKM05wZkxmUjliTHV2X0JoeTlWby1rQ2Z5RFd2Uy01QXNuV0h3azUtOWpaeE5NMlBSUnhDNUV6NU5BcUdKMDI1RQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_mahahual"
+ },
+ {
+  "d": "2026-12-21",
+  "h": "",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "t": "Extranjera fanática de Trump explota contra mexicanos y les dice que se regresen a su país... estando en Cancú",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Heraldo de México",
+    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcVZtUWRKSTFxUDIyV3JvX19ub1JROTZHVm1Ya29DTUZMYmg3ZUFBNUl1cnZiVFJoRWNhYlVXNGM2cXNhTUZFaUFHcEFjT2Zjc0RGenphY0NMcUJJWXpyVnpyRE9ncDdwWlBqX0lEdzhyNlpVc1FGVmpCRWZGOTV2d29NWTJrclRZSU1USkdMTVNSSnMyaUNyN1RvTEd1VXh1V3QwVXZXbmZxMVc4ZjZsZUw3TDdCRmlNNUticlh3TUhyR1M0OEM3emx5TVhzUFQ5SnpUUnZqMldRNjljN0JqNUlYQzFfUU5Xa3Nha3dkUkYxQnRPbVFpUTZqZjZUWVRIQk1hU3dMc2x1NjZk?oc=5"
+   }
+  ],
+  "creado": "2026-12-22T01:17:50Z",
+  "metodo": "reglas",
+  "id": "2026-12-21_cancun-2"
  },
  {
   "d": "2026-12-20",
