@@ -1,5 +1,24 @@
 [
  {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Colisión Entre Motociclistas Deja Personas Lesionadas en la Colonia Jardines de Chetumal",
+  "p": "Colonia Jardines, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkc5alZ4REc0eDVZaEFrblFyMGN2U09ZRlFmT3I4bkxOaHI1WjhJSXIxc2N2MlZ3UmRLUl9qYVV4cEYxQkxjTWR1OTh2VEwzc2lBdzJlOTI0Zk9pRVFTRFpRdHNyR0ROdjMxRzJFN1ZyMFdtWU5zZklzdE9WSUIxS28zRzNjYlBpMjFUQ1lDVkRrWEl0aTFNNFUxMUViUlh3VjRfVFRSekdTaUdzcE10OHhjR3VQZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T08:42:17Z",
+  "metodo": "reglas",
+  "clave_lugar": "jardines",
+  "id": "2026-12-23_colonia-jardines-chetumal"
+ },
+ {
   "d": "2026-12-22",
   "h": "",
   "ts": "2026-12-22T12:00:00-06:00",
@@ -85,6 +104,10 @@
    {
     "n": "Soy Nueva Prensa Digital",
     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlhDZGc3R3YtV0hteUZ6UVlHdjdBVnJORzFZQ3FJV0RlSHJXRjZXVTlvNFpnUzVQSmhDbUYxZE12MEgtcXJ4N2FEVkc5NFhaaHlDb20tNWRmRU5Xbmh3TTF1TkVGMUtrYnJRcy13MXRNMHp3S1BZTzlVODk5VTFuMmNXal9BWXBDQi1WMEM5OHpMSGVrN2hhUFdDd3BOSDZmZkwzR1lfV3k?oc=5"
+   },
+   {
+    "n": "Correo del Caroní",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2FVRU1KTTZuSEM4cXk1RHRtZ3oyYmJnVlJMR1RQOHNHRE8yejRkWG5EN2pCUk1pZG9lVG1uQ01scXFQWUNoRVhqMkVCcndPTlpFYmpFQ0wzdDdRX3lGOEt1Y1FWei1wU2FxMHc1dDF4WkVVendHcE9QYnpYbThKYVVVQ2FkclE2NjRqbFpkUTVpdFJqeEozMWVyeWl5WW8xelpGRE1zWXI?oc=5"
    }
   ],
   "creado": "2026-12-22T16:37:58Z",
@@ -348,6 +371,25 @@
  {
   "d": "2026-12-22",
   "h": "",
+  "ts": "2026-12-22T12:00:00-06:00",
+  "t": "Vuelca camión de recolección de basura en el Periférico de Mérida: reportan caos vial tras accidente",
+  "p": "Periférico, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcnZtMEozZlZ1czQyS3FXYXJ5WVZxb3ZaWXdBVnp3cVJ4d05iZUZMSFNRdUVHNmZOZ2diaWstckpFcnRHZnJKYTc2aGsyQ052d0dFalZaQk4zRlhfUVItZWdCQ3FiWHZ4NGE0S2VZQ1NXUUpxdlVhQmxhZ2UtaktnaFZWdExSZnU0bEZvVEVsNGRtazk5OXdUZEg0T3N1OEJsa0NwYWw5ZS1NUEFMYy1Ca1NwWmNNdUFMZVFxS09HRWI2UUd6dUdpMzAyV2ZVX29hekQwNWF3QWxDY0NDRXIyMG1sWQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T08:42:17Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferico",
+  "id": "2026-12-22_periferico-merida"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
   "ts": "2026-12-22T12:00:00-05:00",
   "t": "Volcadura de un automóvil provocó tráfico en el bulevar Kukulcán de la Zona Hotelera de Cancún",
   "p": "Bulevar Kukulcán de la Zona Hotelera, Cancún",
@@ -496,6 +538,10 @@
    {
     "n": "Periódico Sol Quintana Roo",
     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOS1DTkhhU2R5TTRvYTBKWHJYYktjQ0xuT2t6WHA5NWFTejQybWVSNXQ5clFBTGtsOGJTR1BYQ2NMUGJVTVExVS1aR1U3TVFOV2tUSzd2ZmZ4WWNVeUVBMGRmdEpVLUdLV3dwVGV6R1V1RDBLbk1Ib0RkaXVQOEp3eDFwRU5NZzJqNHJIMXE3a2pvUdIBmgFBVV95cUxQeDFIaDV3VkdMUTVQbjJ1c01BVmktVzFmOVo5RVU2NXlrUlVNZ19jQjBtOEw3LUt0TmVOaElIdnF3cXFrdjc0cFZDcVR5NEI3TUxsX29MRmNzNUluUFpFcnYxaTdTMk5HN1VtSjhrTm9TZ1RfbjBLbjlnVXV4emtzLXpuWjM5Ny0zZHhfZTZya1JOVUgzLXI2b1ZB?oc=5"
+   },
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGFjWEFDdl9TZ2M4VEdwMGI0T3dibGhlcFVQM3BldUNNQVY2WXJSMXVMSmVod1pZcl9COTA1NTktTV9pUUJsMDgzWXlYaXRoZFdYVmRlUjNXeGhqMTA1RmVkbU1CWU5rWEhLRnNwQVpzVGFLcENiVldZeW1SZFVoZzR3QkFIQTVtamFqRkhXNko5dDRoRzdiQTc2S3RWUjFPVGc?oc=5"
    }
   ],
   "creado": "2026-12-22T21:51:58Z",
@@ -591,11 +637,69 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZmJ5aWxQU0QyV2tqa0MzM0ZUN3FOUE5rWVpHRURGbjlmbHJkVjVwZld5OENGQmFySjFWalBMZHc3Vm1ZdVNaa1ozVThTQlQwWlhINXp1TUFwNmJ5NVBIdzVYQklxVzdvZU5jOFZfR0pKbWVkQm5oUml4ellOX2pqOEE1WDJOczFvZDBQV0dFZDlTYXpwanhGZ0VLMHA1S0R3c0dxdGl1Q3ByYUE1SXV0R0tEWlhPcThHeW1NYkxIcFdKMzFmNDFzdFFvTFBrVVRtLTB5WVJ2MmhCQU9sTEN3VjlQU3ZneU9PWVU2WUJR0gHzAUFVX3lxTE9scVZEMWE2ZXNFaXNJV2ZZeHUyTVlVYlJmQkR3dmpCY250NEdhNVEyMlZEUzdyU0RCRTljSWtKNGRMZTRhSEtaU2dNQThObDVuMG1LWGFGUVZiRGRaNlZOb1dmRFFwR1dxUks1OWJ3a3BDZHg2THU4SUxGUGVHUG1sREtWS0R5Ujg1WDZ6UkhUbmp1Q2NNRllDeUk0cjBRaU1NZnloSUpfY2FyckoySmJfTU1OYlNqcFpOWGUyR0IxZF9uWmxERTA0N3ZzNm13NnR2eThsaEdxQjNZbF8weER6ZU5FdDFSYjZPbUNuelB1RFFERQ?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmR6QkpZbUxEM0RyTHpNTHZaUFlXT01yR19Ja0ppbW1vUkl0aGlnRjcwTHdIMUFfTUxuWVUyS29Id1RiVTdlVW1xQmRLb3VZQTcyWTZqaXlMdndhV2ZZbDNUb1k2ZGxERDRKanBLaE51U0J3Ykx5RGJ4TWtGeXM4Wko2aGRudHRoUnR6b1Y3TDhwMllqNFN6LUVJVGxMRTlXSGFLZmhFMEM2d2VOTlpYVFNIUjdQOENFeVozeW9BV3RHTzBUd0cw0gGoA0FVX3lxTFBxUDQwWk0xSndhWnVIYjhfOW56cXZsZjJtczYyRmpKUHRfN0JxMVBUTy0zSUpad1p3Um1Bcl95MTR1ZTVkcENNZURwS3Awb3hEUjhlYUZQMlFfcXQzbUNIUXVLQ3pNeG9yZ2I2X0xhVTU3UEU2OFdzTms2NHAwelJ3S3l0d0NYbW5SbDZsc1NoNWk0RkJQU1dzSlltNlRRb05ENlc1U3dFNDlRcDlzUGl2SWs5Y1JPMWw4U2xubGJhTEcwTzAxaDdyUWd4ZTJiS3hEeFctVDRhalZkdjBSbEZSWElnRHVpX3hCOUl3VUtqN3QtRXhuenBDT0xXSGRZN3A5eTNoSi1wa3JEc0NDNTJNQTlCd0hKZllCMlMyR0tWWWhaOFFLeFhmcUZPSHZOMmFwb1JLU1kwMTZoeDliMFpjTkIzcW9nRlFhQzZLRU96QTJoVTZ1dzItRGZ4ZW00OEVaQ3dCdjduYWNtZGhFd2h2UFN3ZGVyVnBxMFI0UlcxYnlMOWpnY3ZKZHhmWk4zYTJVU21JZlRrYkJHeTdiUVc2Uk5EZGZYbFk?oc=5"
    }
   ],
   "creado": "2026-12-23T02:06:48Z",
   "metodo": "reglas",
   "id": "2026-12-22_felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Cozumel registra 10 muertes por accidentes automovilísticos en 2026",
+  "p": "Cozumel",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcnVjN1FObzZBYU9aTGI1MnU4SDQ2LUEyUU9sOHROaXR5LXI3YUphdklick5aOE0wNWZhZWd1NDVMelBYWVhUT2JyNVVMV05BbVduaE5XQUk3RVF1bTFQb3U5Vk90VENEVXJWXzNnY25hV1R6eUxfWW9hdC13eGJ0YVl6TzcycGZ5S2VvUVIzSFFEdDdQd29OV1Jn0gGiAUFVX3lxTFBsa19tVm9NWE5uMkpiUE1mckhKX1ZfUkNpRGtKVWdBcU0tSmM0d1N3c3dEUzZXdndLNGpxZWtmQ19oQTZrWXdGZ2Q4dFBZRllOMkxRejQycnlnRFdoQTloTm96YVZCQkRzQlpKNFhnWlpUbFk5dU9IdDRyQzhkOWU5QnNTQXh1MWptVlJRNmh6ZHVPVjc0NEM2aWpBOUZNUVV3UQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T08:42:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_cozumel"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "Muere la luchadora Centella a los 25 años tras accidente automovilístico",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEhxOE1MZ3NaSnBxYTJiNThaUGlTNFNTblFKbE5WX1dRamw4eTFnZTNDYWEzdGk0UjlNdVBKd3JzUzkwMVdGeE1hc2stWFFHN1Q4dGIyQU40c2Zxbmpid19zSjQtM05ndmg0OFpjRHFHd0RPSTl6bUpndXJhWVM5NUJ3VmtxOG1iRWpsc2R3ajZGU3lmYjZoM3ZVRkZXV21Z0gGoAUFVX3lxTE9zZm85WWplb0RsNnBiU1lPRHoweTJLQ29BSldqRzc3MTFRNlV6azhfaUhGMWpmUWdoT0FLaEhybDJHTmhFUUpaNGJibFFKaHN2OE5JYV9tSGp5T19ZeWlSdE5mVnVYenA5ZlhWUVRNRl9WakQxOEJTZ2xCVl82M1J3cTV5NHdUNVo5czhlWjhNVlUzdFNLWmlCSXpwcE9LUmhSdFhIeDdvVw?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T08:42:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_muere-la-luchadora-centella-a-los-25-anos-tras-a"
+ },
+ {
+  "d": "2026-12-22",
+  "h": "",
+  "ts": "2026-12-22T12:00:00-05:00",
+  "t": "CHETUMAL: Motociclista persigue a taxista tras choque y termina en volcadura",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3dyUDlTWEZ3SThzNV9YX3EzY0wyWVFMc2xadGVoVkZUcFRlUC1XYlJqYXZtM1Z4OGYweE1DRTRsVnJ6MDVPcjlZVzFISFNPME9qcTBMX25Ydk1ZcTc3UlJ5aVpmbzFUNERmQkVRWjhpRUVyUDZrUXRCSGRLTlZ5c1hObWhxRDBZWkRXd25rbEJPNGx1ZXJnTjJtdmlhdWxJZzREX0cwdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T08:42:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-22_chetumal-3"
  },
  {
   "d": "2026-12-21",
@@ -791,6 +895,10 @@
    {
     "n": "Globovisión",
     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWkl6VGh0Nzg4WmYtMVJ6QjBoT3h6cWxSQklmX0JzM29lSzFRdWpHVGEtQS1GalJYWmRFWXJva3dIX1M4eUk5X2czTlFzc0gzVnhJeTFsaDBMYXktLWRJbUVQak9DSXBQTm1jZVBweVZXWGk4OFRfdXZqTFJzMDJVUDlHdzFPa3IyM0JNcVNQMnYwa0NjS2Y2dlZaR1hZYjZHY3FySnpGb2g4U2cyRG9jako0RERfVU5PbUtUbmFaUkJQNkZmeHVMZXVB?oc=5"
+   },
+   {
+    "n": "2001 Online",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbnFNVHlFNl9IeXFPMmEzalFXZnhYbldVYWV1LXpUdTQ3ckJhOFI5alhaVVNUQ1dLRW5NWDRaZXlsV3JlaDZHb2NfaE9jcUlUTUJFa09sTE1QUWxHM20zOU5ueWxVdmEyVEpQZjZMYmN3Z19veHlqQUFXOG1vR29rcjBSOV9MRWE4SmZiR3dGZGllV0puYk1tMkRlelJpa1R0WFFsS3ljcnZDRmR4SnpaMGZTYUNYeElsWWVlTXBWVzRwS2NfRXJfbFBCOG4xRTB1b3ZfNXF3VnJkSEJiQXVNX1Z1MXU4a1BM?oc=5"
    }
   ],
   "creado": "2026-12-21T18:50:16Z",
