@@ -2,6 +2,60 @@
  {
   "d": "2026-12-23",
   "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Fotomultas comienzan a dar resultados en Mérida: reportan baja del 54% en accidentes en el Periférico",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/23/fotomultas-comienzan-dar-resultados-merida-reportan-baja-accidentes-periferico.html"
+   }
+  ],
+  "creado": "2026-12-23T16:29:03Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_merida"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Parcialmente controlado: Esto informó el gobernador de Mérida sobre incendio forestal en páramos andinos",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "La iguana TV",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEVuRG02SU1aMnU2ZTZsTTBUdHpCNmFBb2tlanB0dF8wWG5XY2pIVFE5akNSdkVCQ1hJS2E0ZEl6Z1hlaWZsbUt1N2h2VGFiV2ZTeUt6T2liUnhvNFZvUzRBM3NHY1JMbkZNQkVfZVpEYmdTSGRBUUY4YTJSb3o5Qw?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T16:29:03Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_merida-2"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Autoridades de Mérida y Táchira mantienen despliegue para controlar incendio foretal",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Yvke Mundial",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1hIQUdBcFJpZTI5VUNyN0JhbEkyZWxxb0JIN2I1SU1oZHJEek8xNEZkeVJBeTFOT2JqVnN1TXA5MEc5amZNZDlNVzhlT0ozQTFiMGN1RDZWWkJWbTIwRndLaUtfNGpIWE90eFlBaTR0dngwaWZYSUZBR0FHZ3psa1VMZzhSSGlteWMxZFRsWGlUcTJheEwyOGIwNER5dVl5UXJYVGg1VWk3X05FbXlZYi0wdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T16:29:03Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_merida-3"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
   "ts": "2026-12-23T12:00:00-05:00",
   "t": "Colisión Entre Motociclistas Deja Personas Lesionadas en la Colonia Jardines de Chetumal",
   "p": "Colonia Jardines, Chetumal",
@@ -17,6 +71,24 @@
   "metodo": "reglas",
   "clave_lugar": "jardines",
   "id": "2026-12-23_colonia-jardines-chetumal"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Chocan combi y camioneta en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54MC1UWWdHMjU3eG1OWDMxYTN4YmZPbmZqbm44VWViX2h5QTU5eXpGM0dTYS1rWjl4Q3lyWFNfNm1RSHNmZWxMSnVNc0FhWDdreVgtSnExVklEZzdERUFoaEdBZGZGcDFvMmFLOUQ4Zl_SAXhBVV95cUxPWFBHcGp1WldNakU2bkVzMEhPSW9kQVlpTTBpUVhtdkRsY0tseWhnZ0pGbzNuUHhTbjYzS3hhOFNwZzJoNXRMT1h3RE1sN1ZVUS0yVmxYZUx5UktCLTBVdTc3VFE4aHVaMnRjNWExejRQMnI2QkJRbHo?oc=5"
+   }
+  ],
+  "creado": "2026-12-23T16:29:03Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_chetumal"
  },
  {
   "d": "2026-12-22",
@@ -108,6 +180,10 @@
    {
     "n": "Correo del Caroní",
     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2FVRU1KTTZuSEM4cXk1RHRtZ3oyYmJnVlJMR1RQOHNHRE8yejRkWG5EN2pCUk1pZG9lVG1uQ01scXFQWUNoRVhqMkVCcndPTlpFYmpFQ0wzdDdRX3lGOEt1Y1FWei1wU2FxMHc1dDF4WkVVendHcE9QYnpYbThKYVVVQ2FkclE2NjRqbFpkUTVpdFJqeEozMWVyeWl5WW8xelpGRE1zWXI?oc=5"
+   },
+   {
+    "n": "Diario Primicia",
+    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IY3VSaG5iQXhjNXBidV8wQUUtZlJVbWJlMHdnSWQtNFA4Nk1wcmlUTG9jZmZ1MENaRGxfWGt6VGFBX2RTUG9PeVZXMDFUd3pEY1dkZ0ZITlRXQ0FrS0NZZHpWQXJ4X1JMdll0X2NQTmh6SGs?oc=5"
    }
   ],
   "creado": "2026-12-22T16:37:58Z",
@@ -134,6 +210,18 @@
    {
     "n": "El Pitazo",
     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODVzVmhaeDc3NU5LVU85cm83MUZIWS1KalJOMWtYdkRxM1BjX2ZOak5pUzJSZlRFTHprTFFSb1M1S1E5dWY5TXpLRVlTdlZSZWxBVFFJZmVCdGFFSHN5TEJDZEhHc09KYVExbTZtNHVQQ25NbUlQVXJhbjdibFREWmNEejdVQmtXVm4tMFVQQXBUWU1vUXNDUmNwR1FXLTlySkNxR2dR?oc=5"
+   },
+   {
+    "n": "El Informador Venezuela",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkR3ZXlqcm9xV1lnZi14TDY1elJoOHBvZTBMaFBybjVLSGJKRlZCNnpsbF85dU5yTjJZVk1qY25DN2dQZ2d3Tmp5NmY5ai1vQ3pEX1g3aVBkc1NoZnc2NXEtZG1TRFY5Umg4MV9xQjhVYlg4WU04RHZZUGlObFVtdnl4OThaa2p1YlZmSFR2OE8tSkZFQVpCMnhhN1pGWFpoblI2TzlmdnF5YmZsWGx4SkNSbllmN1E4a1E?oc=5"
+   },
+   {
+    "n": "Howl.link",
+    "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SVVVIR2lFcjVSQjdyUGhVSFFDb0V0LUZFRG1oWllfR3g0QWU5WmRuU2xQM1MwYXNtZi1Z?oc=5"
+   },
+   {
+    "n": "Monitoreamos",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSlJ3YUJpUnV2YmxUTTVwQi1XSGFTM2hqdE1XamlyZlZKOHdJYkQ0cnRPMllOYVdkekVlWnJXVVRXWHlvSkxPS2k3Q016X09NREpGRk9WalNfZE5FTmR6dnYtNzVtX1pSU2g1RGdTcTFnQUhPUDk3TF9pbmJPSm5KVHlxVl94TFFSREVBRV82ckZNTWJmd1U1czJsaW5XeTdJOFRrWWxtQjFjRG9BQWd0VTBXeGRLcjhLdkxNZlQ5dTE1QQ?oc=5"
    }
   ],
   "creado": "2026-12-22T16:37:58Z",
@@ -322,6 +410,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMVRHMzFXVlZmUEFkZlNnNnFleGRHY21DZXRNVTZ1ZDhBazluRHkxeF9zeDVhLWNMTWpFNUNHemM3WjEtZW1aM0NET3kzdVFWbXYwVXNQY1FNRVp1UDR2cnM2S0haekp2a0VBc1BEOTY2YUJ6Ym83b3QtMlhmQWxjR3lpaWlkZkEtZEFaLU5FQTZ6cHRDVm5lSlpRSF9oaWN0VEY3WWY2amh3R3lSVEhhWDVRT0p5b3dQbTVLVjdaZlpPMU0tZng3TEdiNHdheGfSAdQBQVVfeXFMUGp5RE43dW8tX0drbV9FdktVbnFNSGg3UEF5THFfa0U0X0JhSFp1VDJON1Z1TVZRdi0tbnlzcVN6RXlXQmVfZnNJemFnYzZYZWRQSDU4T0FaamtUZVdjLTJsU0pMUFNyNjlDNjBEYXNSNnpOYkNsYnFyMjZhQzBNeU5DV19FYUR5YlZ4cnlvZXNyLUFxb3hIWE5CbFZVVm9udXRnZzB5XzhMU0t5NkJoNW5aWjZwQVRnVzNQbWtPRk5FeGIwUXhId2ZyVHZtdnZXRHBUdGs?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSThURDJ2TXhCR1h6Y1hBaFdpTkpIMGR0NXBZVTZHYUJKc3p6cDdPblRVOFAyNm1MRnZUMWdDX0Y4MjRVbUxCX1JSRXJFLTJhUEJLRVdvM1Y5am9KdnJuOUlhZldkWG5KTThOVEdKMFFfQWU2NEM2cHJuTEVfVW1BanVDaW03T0dmcmg2cVdWczd2Q2FRUFU5YTN6WHJmX0QxemVuX0pSQnR6NnNkeUE?oc=5"
    }
   ],
   "creado": "2026-12-22T21:51:58Z",
