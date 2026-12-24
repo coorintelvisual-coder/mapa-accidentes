@@ -2042,32 +2042,5 @@
   "lon": -86.816714,
   "pr": "colonia",
   "sev": "les"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-05:00",
-  "t": "Fuga de gas en tanque estacionario moviliza a bomberos en la Supermanzana 96 de Cancún",
-  "p": "Supermanzana 96, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1NCRnVmcEszd0ZBeU0wVXY4bVQ5TUVNU0tDanFMRVEySjR5VVN3NE1xa1JENWVHMW5adjBFdnpnTlFBSzBKWXhoa2J2UUthaHhSdVNCb3hySGNrZVdQT0hwbFFvbXAzUUxFb25acUJlN2gtNEpkMWRRVWs1b3ZzRk9TTU90ZlJoUmwzZEVIRGxUbVNGWXZLUkZ2R1NlU1lqWm1yTlJPWlVKZlhkRmpnaXJ2WEEtOVZla21VVlBDdzlBM1I5c3c?oc=5"
-   },
-   {
-    "n": "Turquesa News",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0RIRUlTMW93MkFaaUtBNHpqR1h3a0FWTGNpaEJDZ2lDTkIzNExSV1k4dzRzVTRGQ3JKY1BvSVk2VVUtMVd1V3BXYTAyMnRjSjFPbzh1c0dPZGwteHVlN2FVOXFfZENBQkhnNVA4NVpKV2NFdXZzSTZIbW1PZnRzb1dfM3ZBeWlldldGZldpMzhoSEJ4MU1NTXN4b3BzWkVVR3BZaWFxclJ2d1gzT1dSVXB1NjBNd3BTR0dBb9IBwgFBVV95cUxOZ0RXY3pkakhHTGtTLVBVZG1uZWpkSENFWm5Da1JmdTZqMzdFRG04Wk0tbzF0S1NDSGNnVDIxSUVFRWhDRXp6bmpzSlFnbnRvZnh4RkJhQnhUMzFiUjNvSVFjOTdGZEdOUjJrNVRxS2tjM1pCcVNTWXpDSUZWeFR6WGNQZzRET3NnelR2OF8wdjFUS0JfSlNpbTJoS25EU3VSbFljT2FjdjlQNktBdnpaVGgzNjZtcjE3YTAxSFR5eV9sQQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "clave_lugar": "supermanzana 96",
-  "id": "2026-11-19_supermanzana-96-cancun",
-  "lat": 21.10226,
-  "lon": -86.765321,
-  "pr": "colonia",
-  "sev": "sd"
  }
 ]
