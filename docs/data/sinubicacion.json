@@ -51,6 +51,10 @@
    {
     "n": "Yvke Mundial",
     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1hIQUdBcFJpZTI5VUNyN0JhbEkyZWxxb0JIN2I1SU1oZHJEek8xNEZkeVJBeTFOT2JqVnN1TXA5MEc5amZNZDlNVzhlT0ozQTFiMGN1RDZWWkJWbTIwRndLaUtfNGpIWE90eFlBaTR0dngwaWZYSUZBR0FHZ3psa1VMZzhSSGlteWMxZFRsWGlUcTJheEwyOGIwNER5dVl5UXJYVGg1VWk3X05FbXlZYi0wdw?oc=5"
+   },
+   {
+    "n": "Diario La Calle",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWdrdF9PU3ViZHo0UXNWazMxbGcxWVM2TnhJS2NCZTdraVV0cjh5Zy1mbWN0eVpTUkEycXpBbzRNbFEzdU9TN2Fpb1hlNVlRb1lvV0pjeE9sbUszeF9zM0hWallqQ1FLclctcWFhbUt1LU81ZmhQbGhLcEtGeVRaX0poZ21JU3FWbXN6N1ZFYVdfd05fa2xaeU1HOVNVbEk2M0xNVGMydzVlcUNKckt3UkNPQQ?oc=5"
    }
   ],
   "creado": "2026-12-23T16:29:03Z",
@@ -168,6 +172,60 @@
  {
   "d": "2026-12-23",
   "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Bomberos enfrentan una difícil batalla contra incendio forestal en Mérida que se extendió a Táchira (VIDEO)",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "LaPatilla.com",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa05uMEtWVUN3QVFYLWVrcHpjcmFxdU14Y3FMbnBXZFlFMmRONkFVUXNPU3lLX09xQkJuSlZhUjdCU3lsNjZUVzU2MTQ0Tm5seEtNNGF2Ni0tbEZXalM2Q0ZEbmVEWXhoLW9mdDA5SGNlTG55YUNYdWtaTHQ0YTQ2bVN1ZUdzSHVObzVYNDZSTk1nQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_merida-5"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Fuerte choque termina en volcadura en el centro de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGRsSU1oZXhMVi1QZWpRMkdEdXJCZWJ2UHBQS0RCYlprcnc2UEJpSXRMREE3Qk40dVhoS0lpR1VId2lreFZjcnNDY0NhQ2x1YXRnWllDWXlfTGFYdXpVZC1sMDViSDBsQUJqX09WQTh0TXdtTHJGbWFhNldiMW1TemtXaVVLMms?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_merida-6"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Octagón choque carretera Zitácuaro Tuzantla",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Momento Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEI2blJWUkJfX3dDUGYzcmtaM3dHcmJDZ2NvOTNBNHpBTW85YUMweDVvb1liY2w1bVZWdk1ZREdDM19Bc21mMlJzR0pzWURRc2lqczhNU09kWjE2Zzk1X3k5bmxRbWM3eGJORDZpT2hOc21DOEtFaWk2QkQ5dm1DMXR3?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_octagon-choque-carretera-zitacuaro-tuzantla"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
   "ts": "2026-12-23T12:00:00-05:00",
   "t": "Colisión Entre Motociclistas Deja Personas Lesionadas en la Colonia Jardines de Chetumal",
   "p": "Colonia Jardines, Chetumal",
@@ -236,6 +294,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/23/vehiculo-policia-municipal-vuelca-carretera-federal-playa-carmen.html"
+   },
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaWMwNDhhVzdYaDZZNjhCVWVPNEh1cXBZZ1YwWWNnR29wNjQwN3BDc0Zwc2RuRnhZUU9BMTByeVBjTDRfRnpwVE94VFVTMFF4WC14UGtYXzZEc1JnYndmLUhEbVd3cF95YndIVTczQ2x5aVVycXVEdl9NUDJ5am9uMWFZbVo?oc=5"
    }
   ],
   "creado": "2026-12-23T21:53:20Z",
@@ -297,6 +359,114 @@
   "metodo": "reglas",
   "clave_lugar": "bulevar playa carmen",
   "id": "2026-12-23_bulevar-playa-del-carmen"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Investigan traslado de turista ahogado frente al hotel Riu Palace",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUDY4SzVRYVF5aWZuS042dE5xdE9GOWYtMlV4Zk9BNGUzSjBiVmRTQWZqS1F1ZXNDeUhmb1dYMmw2em4taFQxU1ctTWxsVmNHeWVfd0d6WDVmVkRQVVViTWVsZ1BueDZ2bnllVkFpc3lsYzBTdXdFWEkzTUR0OTVKQ01heXNOVnBHTXR5bXlZU2o0VG56ZHJsNlVab2g2bEZadnZQaTRR?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_investigan-traslado-de-turista-ahogado-frente-al"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Automovilista provoca derrape de motocicleta y se da a la fuga en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHJfNlNwTF9vOEFlY0M2Q2xFUE56eWVnU3c2bTJhcUFOQlBXZ0FRdUQ5VHF6NnNCZ2JHZHNGSUpsSmZIc2xFcXhtTThJRG8wU1ctdDhnb2tpcTFUY0t3SXNQd3hOUDFhZXViNmxrVEVhTmlfeWFhR1pkTWtEOGtEWmJYNG94N1NQNDRzTkdWd0g0VGE0V0NPbUFJTWtwUTA1R2VjR3ZB?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_chetumal-2"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Conductor ignora señal de alto y embiste a motociclista en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekVkMHhxYjZob2pGekc3VFZXaElma0o5ZF9ucDR1ZE0tdUd0WWxIRGhNNnAxVXllNFU3ZEFucGFJRnVLSlF4WmtrbGxKY21hOW0zdDV0bVZKNXRkdklwdXNUYmVVUnlTLXBsc0xsZUhzbGZLVk1KZk9VcHdNSnY0VUhtVWUycVE2UnE2ZzZBem1OWDlPYzdwcTFvVFU?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_chetumal-3"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Sofocan incendio en predio deshabitado en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1lwLTB5cnZzLTRUNVM2UEJ5Y2tDV3Nfa2x1d0FRblZ5SkpydHQxNUE5VXFYVDBKZlo3dEdpYUV2Qm1KUG43M2FBNF9kck92dFV5V0dVUzdIeVBqcUVIaDFFQW5ZLWdMdTZJaUMxQ3FaY0FmUFNRd0VZTEwxUTVqY2Y0cUxzUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_chetumal-4"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "accidente luchadores Expo Feria Huetamo 2026",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Momento Quintana Roo |",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvcjhkRThZWXVUanpUTGZmWjFpTWQ0R1JDV2xQM1RBRnJUWTNraC1Rck8zNTNtcVhzaS0xS0JwX1hSNW5tN1JZdnJNOFhXWE94N09Sb1lycGtDaW5XWU9uWlVGUXpPdmlnSGtMWnNocmlhMk1xMmpJbVNuZU5PUFk?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_accidente-luchadores-expo-feria-huetamo-2026"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Chocan dos aviones en el aeropuerto JFK de Nueva York; hay tres h3r1d0s",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHREeUNndWNDRDVnZk42NjQxRDdZUzFYZVZPanBaRVdwYkRMaGdrTWpBUnZaOTBGS0JjamRnRkRJMVpvc2ppSjdOY2szblkwZE5Qc3lfQ3c0azFkemlORmQtT1NaZDhEM2ZIM0hYWlVWUGRHRXhVa2Jlam5aSlpSbldHcGozaEVEN1ZSMHAwLWdSdUo5dDIwNTlCVFhVdDFUay1Gc2cwS2RGQXB5Y1JZX09KbDE?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T02:24:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_chocan-dos-aviones-en-el-aeropuerto-jfk-de-nueva"
  },
  {
   "d": "2026-12-22",
