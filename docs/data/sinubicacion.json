@@ -30,6 +30,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/campeche/sucesos/2026/12/24/hombre-muere-atropellado-periferico-campeche-responsable-se-dio-fuga.html"
+   },
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHBrVXBHdU1Cd0tNRjlSQ1BTWEcwWktrUjR6SkJiZzhqWE1CdXVTX195TjVQWFhKa2lpTE5FTTh6bGVIYTVjRlRaTXE0Vk5fLTBzVTAtb1owRzR2VXBNLVVMbm4zb3RsMzVubUxGNFZ6RUVWd1NVMDBhWEg5c18tQXJ5VQ?oc=5"
    }
   ],
   "creado": "2026-12-24T17:12:34Z",
@@ -113,6 +117,156 @@
  {
   "d": "2026-12-24",
   "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Vuelca camioneta en carretera a División del Norte; cinco personas viajaban a bordo",
+  "p": "Carretera a División del Norte",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/24/vuelca-camioneta-carretera-division-norte-cinco-personas-viajaban-bordo.html"
+   },
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdzVnMjVTZjN0VWtmR2piS1M4SWZQVEw0WTZZTG9EeWtEcUtLb1FSVUE3Znp3OGdfRzRoQk1oUFM3SDJ4bDlmTmVTQ0dNZHMyZ2FPQUhJNHBGdWNIeER5ZmRzMndkMXNpWmtFVTBCU3lYZVN2UGZQYlVKRk9lTG1QMEU0T1dkaUVFT3AwUmFkQnQxMGN6NHZGOXZVTGhhZTFPc1JiUEpqR242LWZ5cjYwaW53?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "clave_lugar": "a division norte",
+  "id": "2026-12-24_carretera-a-division-del-norte"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Trabajador muere electrocutado mientras instalaba domo en comisaría de Ucú",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "laboral",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/24/trabajador-muere-electrocutado-mientras-instalaba-domo-comisaria-ucu.html"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_trabajador-muere-electrocutado-mientras-instalab"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Presunto responsable del accidente mortal en la Mérida-Progreso tendría prisión domiciliaria",
+  "p": "Carretera Mérida-Progreso",
+  "estado": "Yucatán",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/24/presunto-responsable-accidente-mortal-merida-progreso-tendria-prision-domiciliaria.html"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "clave_lugar": "merida progreso",
+  "id": "2026-12-24_carretera-merida-progreso"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Pierde el control de su automóvil y termina incrustado en un cerco de alambre de púas",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYUZzZHVyeko2WmxhSmFZSVJOZkFVMWVkYnpLYjc0UGZtZFNkU3lkTjNfeU5yZnotYWNhMUdnUTNaeHk2R015clpWX09zd2VMXzZrREpqUUNFSllwU1gxeEtGREpjWGQxY2VKWFZiRENGOUUteXJ2SFNGLUhoM3pFbWRQNlhDcnlUMm5oT2pNYlNjSV9uTHVrZE9iZjNPTlp3T1o4eTd0RnV4SXllOVktTGY3ZGt3YzZQc0h5VEJpY0FKdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_campeche"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Vuelca tractocamión en la Mérida-Cancún",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpVHFxMEVwb0VzWDZ1MVctRm50U0FNUVhMN2NvU01DZGpvSGZSUUIxelE2eVkwNmlTVlBidlJLcDR5RHkyV1paa1B1QmhHcF9Vd2pSQmIzc3dyeU1iNGpJSUdsekhySlFhdFNmSWhNNA?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_merida-4"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Niña atropellada junto a su familia en Campeche sigue hospitalizada; responsable sigue sin ser localizado",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2Q3a0VCY3VnNjRGN1NiWFZ1RGNqOHk5MEx0YlFIa2VfRk1lUmcySGFUQ1hPR1JXYmc4MGRhOURmZHNxbXE0OG9yRFlMX2NaQmZtRkx2OGpBMTczYVUwcmlKSlBtNHJld01SaDEyWVNsUG4wSmh5eHpVNzl1a3RtaHQwSnBhN090T293VXEyNnZnMXNKdE5JZmd0NE8wbzY2Tm4ycjdVRkhEVlBfcENjRVdaaVVtc25yc3JSNWx4SWs5c0ZRS3ZvWjNTZ2pOYTVwTDBLcHRMd1NvX2x4SXcxeEt3Y9IB6AFBVV95cUxOeF9iWVVPY1BFVktZenU1bEtWY0VWU2tRaDVOdkV5T0pkNFFuQ3F6RTEyT3VrWnk5U05tYkYtdDhxUTI5akpQX09SM1ZQSFU2NUtobndiWVdxVFNZRXhlZ2FQSDl1MFpGX3hwd2tNU2p6MTJiTG5JTVhybTAtU2VncE84OEpqQlI3SlUtM3N2U3A1YVlHSHBnNmlJUS1ScEVNR3pKZkJ2VnhDemxjOU14YUlSdjFyZTlJZTVmVDNzWmpFaHFzRTdKQUVaRVNFZ19CZ21vNllKRDU1T0dvZkU0WEl5ZFlZclhG?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_campeche-2"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Destroza su auto al CHOCAR contra un tráiler en Progreso; ¿hay heridos?",
+  "p": "Progreso",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3JpcFF1ZGx3U2pWLXZCN1lQcWY4aU1uVUpRdXBjYVA3WTVTTEdUQ3RnVlFPbFlzX09pQ0ZnSEJOcFdZZ29tVnZiMmlGeEVnemNXRmtBLXN6aWJHeUw4SkFhaFh6QjkyaWlSTUZuMWU2cGlMVWF6c0w4OW5DUUVsRTR5SjVQUHk3ZjZEOUtYNnRNYzZ4Y0pQaEJ4OTVwSjRFWWlERkdVSFVZc1QySUE?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_progreso"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Niño de 2 años lucha por su vida; lo atropellan y el responsable huyó",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHl3bFhlNEd6T2Z0ZDZZYi1MMGNlRXFaWHhyUjg0MUlJWnBoRHc4TkVZdTZWU21JOWRReFRoNzUyYU8tZ203WEVvNzhkLXF2Y2dUTW5wNzEzeU5kNmtkMXJFUHhfVUhaRmhVQXZIN0JEZGJLSDJydVRaMDFXbFRtbV9uM1NnTDhjZ3BiZC1KSDl0bnRBX0ZfZ1dUN1M3YzYweG84NkJwNGlSaUk?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_campeche-3"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
   "ts": "2026-12-24T12:00:00-05:00",
   "t": "Un hombre muere ahogado en Playa Caracol, frente al hotel Riu Palace en Cancún",
   "p": "Cancún",
@@ -131,6 +285,94 @@
   "creado": "2026-12-24T10:05:36Z",
   "metodo": "reglas",
   "id": "2026-12-24_cancun"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Mujer muere en choque de van turística a la salida del Aeropuerto de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/24/mujer-muere-choque-van-turistica-salida-aeropuerto-cancun.html"
+   },
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM1lJZXU5bHNrNE9oMnlnZEdLQWRuZEtiUm5vSkQteV9CemJRUHUwaE4tQjdyMG56ZzJhZkJDcTZnVWlBVTdMcF9MQjFwUXJNYm9KTC05WGgxOUd3LUc1alEtTjEtRXU2VGwzbldSVkd4ZXFNMHNWY2hBOGVMQUdDUDYtczd5eVhFeHp0cmxrOGVkZGZDV0ctTFJzUy1ObFN2RVpDYjQ3ZE9aVkdMNmRleWIwWQ?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZvWFJLaWh0T0c4MjFzUS1OcXpRNlJ5Sk50Tlg1UkRGYUdNZFpMNUhUbm5qdGlLTkRmanMzbXg2bWRBMUZGbmt3bmJGalZ2bkY2RmZHbjJpTklEaWo3X2t6M2prMGJOM1lSaGpiSjdMd0JpSFAzV2dFaDVKVWhLa2tnb05VMFdhcHNLMnRrNm5TXzY4ZENqcmpsRDVBallfVURiVk0xQlNtQ3ZPWk1FYm9vdG1qQ3JnZ2RScE9wMkZHUQ?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa2Z3X0dSRHBsSDhBVmY1UWl1QlBxbnUzRWNxMDBoUFJ6UzJSMGdTVE1rS3Y1S2dIWjZnRmZGRGdkc28yRnBOTEJWeFgxY04wbmsxVGdPZTRMZ2l2X2hGZ2JrZ1JJSTlaNm5uWmNKMzYyN2R0SVhDcFpmQWtrdmVsUlZpWHA0VWJYdWZaYnBYREVHUDlnSmJuRWtlTk4zYUhKMVV1alBEdGJNYURIb0RFb1pYODRkMU5HWUpUZXIwQmk?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWlmTUxQWWRoTUlPak9VdWZ0Y0prNURlQ0JMbE5SUWJpUmRDYjB1enNYZ2pXRjVRZFpCRmlsOWhvT3FfQldic0g4WndiMEJZZDNyRXg0V3dpRHNLTXZYdERYUXlxeU9BeFdWaEd3NUc1QUw0TlhrM3NTb0lCd2hLVVdlNURQeEZkX3RfN2llMkhFeThNNW1mNTFIRHZHN3JBSnhXcUM2Q3hkX3FSQnJWMU5yY2FxQW1INTJNd3Ffd3RJUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_cancun-2"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Accidente en Cancún habría dejado una turista sin vida",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjNnSm5YeUx5UHY0ZXhDV1gxalZrVGdvVWE3ekhXSzd1emZKTVAxZlktVUtwWEhWQlNoQU55czZTVkZoZ2NHdXRDb0RRaldabEpGcVJTNTNreElqdHpPTGtrM1U4cVhoOHBQdFdSaDhGZFp6V3VxS1dyVmZnQ2dNaG1R?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_cancun-3"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Alertan por accidentes de motociclistas relacionados con consumo de alcohol en Quintana Roo",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "NewsDay Caribe",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaC14MkE4ODdtbExkMENkcXdkeDZVOU13Q19MRVZKS3RoRjlIS2hiNnVabjFfNHRKNlBpOVEydDNYeU5jR3YtTGhGN2s0VkwyUloweXdmbGRnRzVleVlZMnNnbFJVaG1laEx1UHk3SFNGZ2Y2TlZZN3hpbk1oVUlVSzRLc3d1Y2RHUjJZbFZNRk1pT0ViLUJuX1VYS2VhRnRyNmR2TGZRY3c1dWNVYUhRN3M4SkYxc3dyWkE?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_alertan-por-accidentes-de-motociclistas-relacion"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Se incendia camioneta en Plaza Las Américas",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmWGllSGxtVHNOejlwYmJWU3AxSGl1R21yekIzemFEbEsxN3V3TjNURFgyZ0tsSXNPZHlMenQzTHNncDBJeUE5ZV80NkhDQjFaRVVybDBZRE5URFRGX3RIWnRIQzBENldldnZwVVB1cmhTTTlqSDhR0gF_QVVfeXFMUE8wZjNqMmRYeklpb1ZDX2lJT0VldkNXSmZiMTBNZ3BSRVZuS1JzaWhWY3g5WjRJVkV2OGwzazdZLTM4eWQtN3Nyc2NCWEtJSVNSNGRCOUJYNi1MYWZmVEViNXFDcjB0NWhJMFQ0ZjZVcktFdzlCTk1wLUVMSHRHZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T22:44:20Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_se-incendia-camioneta-en-plaza-las-americas"
  },
  {
   "d": "2026-12-23",
@@ -16565,438 +16807,5 @@
   "creado": "2026-11-21T17:20:31Z",
   "metodo": "reglas",
   "id": "2026-11-20_playa-del-carmen-2"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Motociclista resulta lesionado tras ser impactado por automovilista en Ah Kim Pech, Campeche",
-  "p": "Campeche",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/19/motociclista-resulta-lesionado-impactado-automovilista-ah-kim-pech-campeche.html"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_campeche"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Joven resulta intoxicada por fuga de gas en una vivienda de Ciudad del Carmen",
-  "p": "Colonia Centro, Ciudad del Carmen",
-  "estado": "Campeche",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/campeche/sucesos/2026/11/19/joven-resulta-intoxicada-fuga-gas-vivienda-ciudad-carmen.html"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "clave_lugar": "centro",
-  "id": "2026-11-19_colonia-centro-ciudad-del-carmen"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Vuelca camión cargado con una tonelada de huevos en la carretera Cansahcab-Dzidzantún",
-  "p": "Carretera Cansahcab-Dzidzantún",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/yucatan/sucesos/2026/11/19/vuelca-camion-cargado-tonelada-huevos-carretera-cansahcab-dzidzantun-2.html"
-   },
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON2VDYUVaWU1CTnd1aUZTbVpWWmtkZXNRWWRid3Fnc2VmSGFOSTh4eHF5S3hUb19fRnFVdVZVV2NqZjY3VlhqSkNkQi1ZcTZxRnpKNjc1MFNDYXJpc3NKRVZ6SjFJT1UwUlA0ZDV0aXo2NXRKek9Gc3VDaTA0Y3pJMGViNzBfY3dDcko0NGZ5UU96R3VucUMwbTVUajFLay1kREtrNnU3UjZaSGRlNmh0WVhGZXpudnN4SEp4SUUxS0VMalFVSUxKcWwwN0RINE1adUE?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "clave_lugar": "cansahcab dzidzantun",
-  "id": "2026-11-19_carretera-cansahcab-dzidzantun"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Reportan 10 MUERTOS tras choque de autobús contra pipa de gas; video circula en redes",
-  "p": "",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdTdlRGtzcFo5Vm4tX0FDWVEzRzJ2Y3NHWGFOd19wLUdpNnBkYjFSLUJZZnN4eUhnaUR5WVEtMFBiaFJXSjdaaUFFdHJYRy1kX29zbWxrRHJnVjBSZ3ExNGxpaE9faFhhQ3o3M0dNNDNGZk1ERmVLWDBHQWpJTFNuem5NNm9OV3VfODB2UnBobE4xZUFkUUdZTEpkakJIWnhSV00zQjZ0ckhqUGljUDlWTVgwQmxWMmVDYU5NcmVxcjdzZTByT29oQ0dxc2F4dXM?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_reportan-10-muertos-tras-choque-de-autobus-contr"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Muere una persona en accidente múltiple en la Mérida-Progreso",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Quadratín Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlA5UXFzTHBNNXhUd3lXSy1nOUZDM3VraTZTNmF4eFFNakNoU3I3dzB4S2xmSVhDX2ZDZDRVb28xbDI0TUhidVlFa040c20taUExbjlTUlNhMFdUYkd1RFJndlg5SDljSnIwRjlOdXFiZUxhcGZGY3M1NDlIMjM5cUczSDZiOFdxMjViT052Wi1wenJ2VFNEQXU2MlpkcnNzZ2tCLXZn?oc=5"
-   },
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHZRQVMwampiTGMtUXRSVTdiclJzZGxkakJONE9NRnptc3I3dDZ0OWtycWpwNmhhcm5LV1BJSk9wdnBUaFZFWWh0NEhGRWNXRDNhZk9TYy02MWR2dnNKMlpOeDJ3ZkI2S3FTd0p1aEtRZzVobFBZUklVYThIMVRhT3dTdXhUbGxpYjh0dW50enJ1MEhQT0ktRENvcUdjVHc0MmFzZDFoQ0MyaWdWZDBfMDlPdkl1cEtpMm9HQzNJb2JsLXcyVVJ6R0laV2NubWhTRlE?oc=5"
-   },
-   {
-    "n": "Diario de Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdW82TlZJVDJwdjVxTnlRakF5UXcxMzg4SkFsUHlHZ3RIU2paQlE2dUh4VEs2OGY0SGtxNHlfQzJkQzRtSFFNaVZCX3JKT0RpVE1nSFV5NTBUMlBXYi1wWnBJOHFUVmNHWU1vT1A4ZVNpSUVKcDVFakQ0YzZlSl83LUpObTZQWW43X0J3bWkxdFZlV3poQ1dINDE0TXYtRFoyM3ZiYnZOYk53SFhybkpNTWFDZDllejhsQTBhWExpbG92M2FRazRlMkdGeDJJNmQzb1JSRkF5aTdnY1k?oc=5"
-   },
-   {
-    "n": "La i Noticias",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRTlXU1M2SFo4eTBXaHZhaHdQVFpOVWItbTZVc191OVFVMUVzWmo4Wkh5eTNMaDJiQk1pVkJ3NUxKWm5KVGFtMmsxdkNFckloVHBwLVNkYUsyQUJBZTJ0S2F2LWhUejNrekIzMFEtdG9MTXRGcUstV2ExUVBobmRHSldQbG50V2ZoV0lWeXVwNUR5M0QtWUlMSlJXNTlEUThqaGVYaExnbVVvZzc5S3VUYWpDVDV2MnhlTVZ3bWNQUnlmQVVNMVdfbW80Si1pM0RI?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLVZoVHhRdWJLOUtaRFM3b0VseXNhWGtqdjZ2dU94LXBkcmg5Y2xkcEZzekpnWG1OVHFtY0YwQ0FBZjNqa3FXa21xbTlFLXNqQlhZMHdrc0NQbWdaNmt1cGg5OVY0ZFg1VV96QWNnZ3I4S1BNdUZJbEtDVHRMSy1kXzdDZmhqSDV2Q0hpeDZRQkZ3OGRpZmZWd0p4Vl82ODB4dEVoMkFzM0x3S3QwQTZ1VDBUSXNlVXp0VG9RRXJwbEZpdw?oc=5"
-   },
-   {
-    "n": "El Congresista",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVJLS2pseFVJNjRaYU1QWUNLYWFja0NESmlzY3J0Nm9XYU9EYldvMm9rczdGN2JnWGZnU3h4SmxkM1RFVmwyanplX2VBY0VOY18tUC13aXZGVHF2UDkwV3VpbDJQQVFONExhUDNDY3U3eUx0X3lkNGZPWEhZN1lvMVJ3?oc=5"
-   },
-   {
-    "n": "TV Azteca Baja California",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWcwYU9zTnMtMzBFWUN1cHVVMjNuQ29Xdk9kYUVkZVJycVhQU2dJaVc1QlJ6TENCaXo2YUNOanVMVV9qN0pQZ1UtMUEwU3dDdWFjQXdfUDd6bUpsVVJKOHBsTUk4UWViVmNGTk9GLUVxWXZwRjE0cHpJTC1XNzBxeHVTTzk5WFR4TkJUYk1DeWs1anFRMWgzenFTSVE3OHk1MVUzak53MW5nM1FpQm4teGx3cHRwUDRNYU5aTnQ3aUl4MWVpTFNpUzZzSDdxNXdZY0FscVJFTDBCNF9KOVZEYmRCbWwtRmF6REl5b2tn?oc=5"
-   },
-   {
-    "n": "Infobae",
-    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbUNSYzRoV19RWVNrM0wxMVdFcjY4T0tDZ0dRMHFlMXdEbVBJQzRfdDVNekJRTFphMVZGaEgtWXdudV90dENweUFoV055RFoyNjZNWVBPN0RMTzUwUHIxdktySWY4NU1VdHdmb0NsT1EtaDJXOTBRM1VNdHNUMTBPWmlnUWU3WlQ2dDdBY2twLThEamt3MzRtMDBoZy10eVZPWDNHMlVOZktDSWJrZXpTWmhsOTNJVkl0R3gxSXZxZVRLYWViQ1VCcjljLXVuMWVwcGV0S0ZWSmEySjA?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Flamazo en kanasín deja a hombre con quemaduras de primer grado; así ocurrió el accidente",
-  "p": "Kanasin",
-  "estado": "Yucatán",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3ZZUHREZ2ZDdWhZb09GVDhlbWQ2OHZXTWFtaER0bUEtekFvUmc5WlpaLTh6cmgzNDhFQ0FtYnR1TzZONVFVSzhRVXBWT3puckt4aVZwS18xOWtIRDJiS3lpczA3dDZaR205M1dUY0tBV3ZFU3JuVlk1UFI5ZjFvRGgzYm5MMjhmRjlCU0kzN1FrTjBpYm9ZejNZYkx1dTBnSzFkZXJFc2Q4SVhJQkItWGpya2JYdVhJMHU2X2NET2JoczV3M1U4?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_kanasin"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Explosión de una batería movilizó a bomberos en gasolinera de Ciudad del Carmen",
-  "p": "Ciudad del Carmen",
-  "estado": "Campeche",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMEN6VS1vZEdaTGMxN3hMaVNXYkEzQXg4alhmWTdTaUVLVzFQUTh2cW9aOUMyWkRhNnBQcWhTOHJXQmNwSEhqSjV2YWEtNi1ycnA0Q2JHbGNfeXh4QmxTcFYxeW1BV2U2MFhUU2FpV2QxcnFtREtHdlBhVlpKRElZWFU1MkJidVhNLTc5WWFlaUtER1A1aERYWkxuTmJ2RE5oemFVNlk1M2M2bmd2aFdZUmp6cVdBODhYLTZBU1Zn0gG-AUFVX3lxTE0wQ3pVLW9kR1pMYzE3eExpU1diQTNBeDhqWGZZN1NpRUtXMVBROHZxb1o5QzJaRGE2cFBxaFM4cldCY3BISGpKNXZhYS02LXJycDRDYkdsY195eHhCbFNwVjF5bUFXZTYwWFRTYWlXZDFycW1ES0d2UGFWWkpESVlYVTUyQmJ1WE0tNzlZYWVpS0RHUDVoRFhaTG5OYnZETmh6YVU2WTUzYzZuZ3ZoV1lSanpxV0E4OFgtNkFTVmc?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnN1TzdVMUJBSHQxZkFSSS14dFU3ZmVJYzRKVkFIQW1MVUtPVHdNRVRURVQwWDEzUkRGTk1UaUxzTTdKWEZTS3ZzWmVyWnRMLTFQWk1FWkZpVzdOREMxZmpvWWI4ZDJHeEtNYmxRbmxXQW84aTVzOG1UUXpVTjdvMkNEeXVEQktwa25xUGlsdGRCWHNaNFJSUTl2Z1RVT05iSzVmRVNZUmszV1MzbXU0UFhmUW9IUTlZX1BJSQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_ciudad-del-carmen"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Choque por alcance en el puente de Mulchechén deja daños materiales en Mérida",
-  "p": "Puente de Mulchechén, Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3NoVjgwb1AyNHpDVDlnd0dWLW82LVNQbFZsejB4YXVfQTltWTRmVGdQSjF0MjNCV0lydXlnTFJOS2xMS1paUWtRRWhwOWcwcWNRbjVReVZ1MWFfRmV5QVo1NFc4X0lWcDQ1UXlJTmxuM3pMLUpLd1hZQXpxdjJ4TVYxRWlVVmVZNWxaMTdIU1dBNHpPck1NQXJFT2JpN3VNcmREaVpXaTlHNTg5YWNETtIBtgFBVV95cUxPZ3hfZXVXUnpZajdNZzVrb215Y1MweWRfakxCSWlCc1EwRVQzSFdKdUVtTC12bkpJQTNXVEp0OURwbFc1OVVSVE9vQ1VpcnZLYVRHTnhZcTZwaWVTRXJ5UjF4dXdCS29QeEE1ZGdPWDN2TjI1Q2M1MHZDUXlENFdadS1vRDVYY1lQUUdzWE5PS3JyeEV5dXhxM2VLMGpKcGR0NWRzY2FyTmlKUDMxdVVVbDNYeDZrdw?oc=5"
-   },
-   {
-    "n": "Sol Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1Uyc0NoSDAxTWJoRHJlazhSVFZhcEk5Zlh1bkFzS19uMTJKT2p4b0ZuNTZfbkFKOW9EcWFiQjZIMV9KYUtDeXRRVDVUQkZGcGhXSlpYQUd3ZlhFQlVvazlrVXJzRjEyNExRVmxicENLclMyTXo5S1pnOTZqMmVOamI2RVRBU1lkVnBpQkc3QlpzMUcxeXpyYXNDZ2VqOWlzUHZMYWRuMHA4cURNTGRURzY1OEJ4cWNkcklnWVpkM0VNdw?oc=5"
-   },
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlJScWY4SS1qSEJjcHYtdmMyamdOQ0k2bXBMNThtZlZ4bzkxOFlSNF8xaGcweGhXd2NWU0Q0UnRDczkyREd0eUpjUC1feVJkSWVsVWJ2cTJpd19GLWlkUU5NbTNPREV5aVNkUGY2MmxzZzNPOFU2elpmRWdPc0ZfRFhyRzJubzJwQ2pVdlNYTzRSY3ZKdi1TZVNCSXB4R3RIS2Q0ck5HcHFuUjQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "clave_lugar": "puente mulchechen",
-  "id": "2026-11-19_puente-de-mulchechen-merida"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Vecinos de Barrio El Limón en Campeche se quedan sin luz y agua potable tras incendio de poste eléctrico",
-  "p": "Campeche",
-  "estado": "Campeche",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGNGekVneG5MSlJ5R2lZUDI2UGxNTklvcVk5TW5GRk5sSDljVGYyWDB1UzkwTjNFN1ZWa2h4RVcyTWpzN3BnZURtYVBBY0t5QXdndGl1OENDXy15LUJyTmU2LXA2WGY3QVJfejljQ0lfXzJQR29MRUdaYVM4N3drdHpjT1dWRFR1QXVUanI0NGNnUEpUZzRZWkpxTnFIRGtsOFN0YzZHNmlOMm1hRTFQUFVZZ2xWWnZaWXVEOHQwMDY5elgtOXfSAcsBQVVfeXFMTzktRU5DdjlsWjcyUkhjSVVyTG1HaTVRaWNnOWhXVWJaMGg0VkFwY25nY3k2bGVFYzlQUTQxWmhpbEczZUltUmZXQU41c2VFSGlUSGlHZWp4bF9hWU5GZ1N3RVlXN0NpX1N4eUpzV29rTFZ0YzVLV3QxV2drbm9mRDlMRllRUDI3cHlBV3RlY3RkSEJjaDJIaFpFWUdldHFzTkgzRnhFd3BZcU03c3NqaXVEMVNnTXlGUzFKamQ0cy1nTEE0VjZ6VDl5Qkk?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_campeche-2"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "¡Arde Rayo McQueen! Tractocamión se incendia en la Mérida-Progreso",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "PostaMx",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmpNLWNBb2JORkM4NUFzSUpsUlFVZEZMMVRoNlBSWnRaaFpuQTZkQ2tNOXZyZzdlcEk2THNQcFBvUHNVZXJONVRtNVROcUxrMjBuNVZZRE1vMWVuTVcwVGNIcVBJQ0cyaGQtWGJDR2Z4UmNuRlkweEJ2Yks1bC1BNFlNOExqUzljcWVhYm9OZWlCRlJDWGluX1VYM2Vkb1NHNlB4ZEhGN2ZQdkXSAbABQVVfeXFMTXlqQ1VJUGNCN0tuX0pJcTFxbTlQMFlHbkF1ZjMzX1pNNmxhX0UzaHlGRk84YUF1bmFTM1VrWFdaNnV5STdhdl91NVl2NUZ0N0c3RFoyZlBaT1U0V3VVYS1XeXlCQ0dEUWNHQ1lXaWI4WDhSNlhtWTdtYUlMNkR4LUxWY3B0dnJuajNzbEd2ejFUcXpMRHR6OG5sY0tocVhoYWREY292a3pwb1dWWWRqUEM?oc=5"
-   }
-  ],
-  "creado": "2026-11-19T21:22:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-2"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Jóvenes yucatecos viajan a Campeche para comprar una moto deportiva y chocan al regresar",
-  "p": "Campeche",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVFY0MEJ6VXJNdExSY1R3Ni1NOE9OQjhFb2Vqam1IY0JVUkZVeFhtTF9aZzFmN0w5bTBSWkhyMy1EYUdRNU5VLXhpMVJHRTBmeFhZWGl6cXRCMktIbWRzZXd0d0VUSTFTeVI5bHJsRy1ZMEdFOERlZ2Z3c25qLXhvWTAtaHZqNmlWdGVjcGpVZzRLU1V0MGwzWnZxQlRnclhhQ1hnM3FMb0xJM2FVb3drVmpHYVk5d1V1MWlVbzEzaXJaandzREFTd9IBzgFBVV95cUxNT0hrU3FVcDJCdUFDQ3JjZ0FJbWs2RHVOS25CaGp5dFc4ZzlsV0JPV1RuTjRmQUNsd0NpSy03TjhGc3oya0F1VlBkdV9JU2VWeGp2ZHVkcUlsSXVralBldDBVQ19raFRXaG0zNTJ6bUp3cFhneGVGOU44bkItUkdvV0xOZDB1T0ZDdE5uTjhQdGtYTjhkZkdFdXZEbi1IUHFnVG12ZHc4NE1SZ3FoNFFrWlM4bGV1MGs5UEpfY2hBaENlb2k1b2txZkJ0ODdQQQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_campeche-3"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Choque en la Mérida - Progreso hoy jueves 19 de noviembre del 2026",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdXBWckZrdDRxOXoxM1lROW52MGhNNE81dHdITmVfdjBZdFd1c2J3eExTZWdOWTVTYlJxZEJEUUhwY2k1bGhnb3puY0M1LVJRZnBpRGthdkg4b1RudzBQWXNyUUV0Mjc2U0FPQjg3SkxfOGY3dmptSEo5Y0QxT1Q4V3RId3JWQ0NZdzhNZ1QwWk9lSVNIVDIwWEhoMGRWcHRPc1ZVNlNYamtrRGpLUjd3MkJ3U2lMYjlJMTNseUstVW5Ld0ZGZUtN?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-3"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Imprudencia de un tercero, revelan motivo por el que joven estudiante perdió la vida hoy en m0rtal accidente s",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM0o3WFgtWGMtbmZ2eERQWUZMb1VOZlVSR19oRzA1S3N6ajBHdjg5OWlEZ0NmZDRkVHpfNEowekRFRkU5Mkh0NVdiWkNrNkJKZzdNaU4teC01NVdrenlNNldJd1ZsR3VEa2o0Y3NRVW91ZDljbkcydTRTRGJSNGhRU3pQSXVXNEZrM1NWZmhBd3FPTlYwN0RucFNMOGpqU2ZXYVgwUzNJeXZaLTdtam9qbXVITThOY2xvNGxTRGdFcmlrWW5nOVBaQ0xNQWx5d2pYeGFxSkpNM18zMG54aklpR2F4MVBwdTJ5MkdYWkpsV3JkRWdnN21WQ2xUUUtCd3J1WG1r?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-4"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Era estudiante: esto sabe de la joven que murió en trágico accidente hoy en la mérida-progreso",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTlUZ05VOE9XemQzY0tybXh5Z0F2a1ozd0FabXgtLWE5OUFyM0ptSTFSOXlObGRqLTFpZUpzcGF5dXctQWJTdGk4M1N0SnV5SW53R0RYTmd2RkZVNS1qVUVXaENvZEhEV3hWUHFtM21HWWY0VVZjeE94UUJzOFFDT1l0QjEtd0FuS2N6WGR3MnJvYkRpTm8tQng4d1NjM2wxMHg1ck1SQWt3Z0p2amxNYTJkZVkzVU1oT2xQYzVLWVB1RmJTSWZVOGxfcFhjZw?oc=5"
-   },
-   {
-    "n": "Yucatán a la mano",
-    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc2lzMldpUlczVFE4YTRDdmw4cnBfa0x3RmhIdXRWTkxUQmFMTS1DcHBFT25QUmZlYWFRUTRpMnBzRXpsWEZyTmZvZVowcGRYa05UeDRGeFpGSllnQnNuUDhBNERHUUpsQUIyT0RVOVZlVUJIQ2ZCOENQS1B5Vi1ycHhXbTFFNENwaVlGdEVXRkxPSXFidFI2c0YtbmpIRjNpRFlyY2RVZjlTUEwtLUdSS2xEdVVpVFFoNElveVR2U0pkSm5LWkE1RFNGMHdWRHMwejBfZ1lNVmwwdFBa?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-5"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Así quedó la zona donde ocurrió el m0rtal accidente hoy sobre la mérida - progreso",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGVhTlFYOGhTNGJycnRBazBZekR6azZ6aEtqVlJ3QWMyNFVYQWtIX0VUSVlSclpsZzVDblU1NzFndFphZE9DdGNNRGlOWXJ0dTZQMW02d3pHN2ZWbW1EQVpCQzFDYTJqb0g4Y0hJcjh6MmcxTl9ONHcwVlQ3LUZNTTlhU1hxSVlpZHkzS1lKQ1hSQW1La2NMdVctTTFHVU51c3hwWW93S1B5R1duTS1Yamk1a0oxS2lLaWlN?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-6"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Carambola en la Mérida-Progreso deja cinco vehículos involucrados, una mujer fallecida y varios lesionados",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "El Momento Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeV9yY1FNeTlBUlVHTS1EcC15eGJBczljWGtOWl9KWWRQdWNDU1BfbnZTYzl6Z3gzWktkUzlmZU1ycUNyZUVhQXZ1ajdSX2dZUi1RalhueWRLVmtnZG4tU0o4MEFxdWluY29LSnl6NlVVX2FWQzU2NGJiVTVZLVdLYVQtZUppb0FFN1ZTRnA5dzNCeWViNHRlVEQ1TmdMVnlrbl9wemJPc0QyM1ZtcXF3S2RhZ2FIRjd5eVZUUnFMejluai0weTVESE1kZ0QxSW8?oc=5"
-   },
-   {
-    "n": "La Chispa",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjlsRU5sREM0LTkzUW1lS1dYRXBOUmU4aVZMUExYWXFpZi16am9fY3dtTGhkMHlma29hcGtWbFBFSWFqTjZBUkdFVnJlT0dWZGdWbkJJanV5U3prTUV5SXNWSVRTTHVSZ3RsRmtoSm90LTM1TGstNm5YQldGN1dpcDFGam5TYnZsdU81NTlTb3Q2WnV0bzdNYXdyVDZOYWRtOFQySQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-7"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Hay restos de cabello en todo el auto: filtran fotos sensibles de joven mu3rta en fatal accidente hoy sobre la",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZGtqY1B0Z0hlT0d2WkNQb1NCenl2bS1kbUh5V1FYY3ZNZ2JESEtpNXBKbU1yYnVPVW83WmJtbExoZWhHYzM4OEEwb2lHRVdqT05EMmxMZkJMcHp4WGdnakNiVjd4bXhab2dwVFludE42VG50c1AzRzhRU1BDamxYRUZwRGIwbUItUGNBNGhwOUExTHh2R192QmFqU2NiZTNNWlpvOHlMOE5NTllUbm40Qml6d09femJCQzl5MHlLbDhudVpEWFNGSDktNTVkMl9zZlNBcmVuck5lQlBHQ3FXVEhQejVQRFlMSjlsN1lZRmRtelAwUFE3N2Z1NGZyUjBUdmdzR0lUaDlUTTFPeXc?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-8"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Estudiantes del cobacam terminan lesionados tras chocar sus motocicletas",
-  "p": "Campeche",
-  "estado": "Campeche",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Tribuna Campeche",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODBPVHZDbllNN19fRkItLUhZRlZWa1BXSzg5c2hMeEFrR1N4VHNyRVN3cFJMc2I4Y0pkc0h5WHRvcW1yOGMtMTlmakNRdno1QkIxNFUxRU9TazM4YVpkX3U0Tm00RHUtWm1vZzJjSkpVY1dpcW1yTXBDZTViZTBsSHkzN2hCTWtuSlp1WmtPTGFDSkpNVTZIV1ItQ0xRcVBSbzRaQTNoX1c0WDNNbFV6Yw?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_campeche-4"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "ÚltimaHora Un fuerte hecho de tránsito a la altura del puente de Temozón y Xcanatún dejó una persona fall3cida",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Instagram",
-    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUXItSzJxbm1YN21HUFlGNnBvNEx4dmlXdXh0ajBxNWFUYmtVbFlfbm1xeEJuMy1ERzhXOEtuNzd1aThLRTRDRktISk85V29UQk01Nkln?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-9"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Motociclista choca contra un portón y agrede a vecinos en el centro de Mérida",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMndLanJjbWM5Tkhienp6V2ZzYk0tWFBvcDZTRk93OEY4VlN6SXJYeGx3YkZDeHZTU1VrZXJIam85NVlBQ25SQkJ5VzR2c1BQYkVGdXQyaWw5Qmt4SVVidm9Gbm5TOUVRNEM5LUpnSzdKMk44NG5uZGktSVA1QTB0S00teVJDRjRGX09UOHhaRlhGRDNJUTJGeDBSSDRtQXEwbXJXUFQyVl9JUDZ2UUFWdVd1R2ZldWdBYlhSeDhn?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T02:59:07Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-10"
- },
- {
-  "d": "2026-11-19",
-  "h": "",
-  "ts": "2026-11-19T12:00:00-06:00",
-  "t": "Nunca llegará a ser psicóloga: Revelan nuevos detalles de la joven estudiante que falleció en M0RTAL accidente",
-  "p": "Mérida",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Yucatán",
-    "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZE40ak83ZmJqcUZpMk9JYXNWT2R4SmF1blNKenUtamd3bHhmR0o0c3JRQ0x0TzB2dEhQd2pQeHRCZERuOFZEMU1mNXhmUlJCaF9mdG9fTHVLRzk4RmwxNU5QSTJBLXVFbjJXMGh6cXBZUUMyZFZjaTNsU3Q4TlFqVFRTVDdRZkY4UllRcW01NE5IU0FfOF9COHZ5RkhfVU5jZ0FCN2NkTGpqWXMydUpBUmVZRmJ4Mk1hR3UwNnFqeHlQLVlZSmhEZDFVeGlEWEc3Um9yNkJEUlcxdmR5NWZ2c25Pb1dZdkNldjNick8xd2VpUk84dTN6cmVrMjVaa2lCaFM4cVN5bXZZSXJyOXVmc1dOMA?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T11:19:56Z",
-  "metodo": "reglas",
-  "id": "2026-11-19_merida-11"
  }
 ]
