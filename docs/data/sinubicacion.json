@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Un hombre muere ahogado en Playa Caracol, frente al hotel Riu Palace en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkE5TmJLZzhvd25ndllJNFRucWk1bkZuZEIzQnRRc3EwcUhXMWJzVEtQXzY3dndyeWpha1Z0blBLZDZCMnc1R1hxQ2tZcmhXNnBaUXIzWnVXNnRrMU4yQS1ic0ZzNGNGRXpzYWllYndyMTVlSnBwV1VvYk1aSUItNlc3WWQtR2RUY0x6RlA2eHYtUjhfMXlrdDhUVVV2SVIxeTZFLXl5OFh2a1czX25paXkyNW9zcXl2TThDV3VB?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T10:05:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_cancun"
+ },
+ {
   "d": "2026-12-23",
   "h": "",
   "ts": "2026-12-23T12:00:00-06:00",
@@ -199,6 +217,10 @@
    {
     "n": "Sol Yucatán",
     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGRsSU1oZXhMVi1QZWpRMkdEdXJCZWJ2UHBQS0RCYlprcnc2UEJpSXRMREE3Qk40dVhoS0lpR1VId2lreFZjcnNDY0NhQ2x1YXRnWllDWXlfTGFYdXpVZC1sMDViSDBsQUJqX09WQTh0TXdtTHJGbWFhNldiMW1TemtXaVVLMms?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWJDX0IxMkhQVVc2aWZwUk5VdVFtY0NwaHVOWmlkaF9LTEtCWEs1bmhRY0dnZXNsS19KOTh1NEJEZ1o4RHhUdndIbVliX1pkd2dyX1ZpTXRLcURFd2RyRTl4TXpRR2k2dDdoN2E1OGNKNFAyeDQtRnRkNWtEcE1SOUFmbi1qS3F3XzBRZ3JmRDl2dWtHSnppQUZJZ2FNZDQ1VlhGRmk0X3dfb1hKX3dpMm5FOThKQTQzalNneGNFdzBmM1lsZk82eEdzbzRmM3hqRkE?oc=5"
    }
   ],
   "creado": "2026-12-24T02:24:00Z",
@@ -222,6 +244,24 @@
   "creado": "2026-12-24T02:24:00Z",
   "metodo": "reglas",
   "id": "2026-12-23_octagon-choque-carretera-zitacuaro-tuzantla"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-06:00",
+  "t": "Policía Ecológica de Kanasín controla incendio y rescata a una perrita en Alameda",
+  "p": "Kanasin",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Momento Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUJRZXdqV004Zmh6ckdvOHN6NzVYaTJlU08xRV9fZ0FMOU41SGhUZ2NDNUJTSWVwa2RBYmtzakhoYm13Qm14VEozTHVLZmFyVkNsRl9xekdiMlNyV1UxLVQxWFFJajNZRm9RN2wxd0FBZ1htYU1RendSR040LXlUV3J1VV9USmpXekxiaURFajdHUzhwN2hQd3ZhSV9lejRVQTBWR1FoU0J3Vi1EV1cw?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T10:05:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_kanasin"
  },
  {
   "d": "2026-12-23",
@@ -467,6 +507,43 @@
   "creado": "2026-12-24T02:24:00Z",
   "metodo": "reglas",
   "id": "2026-12-23_chocan-dos-aviones-en-el-aeropuerto-jfk-de-nueva"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Vuelca Tráiler de Doble Remolque en la Carretera 307, Cerca de Andrés Quintana Roo",
+  "p": "Carretera 307",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHZFLWhKZHAzUWxNelpBYjk2VFoxc3RiSmZpdWNxWWZRYlhnNXJIbHZWa2xPbVYxTmE1SS10Sm90aElyU21OOHlWang2eGcwR3ItYzVpRlgwNGpZejNscXk2NVh2ZmVLRWUyN2hPWWpkOFBZcVhCaGd1d3JyNXF5OHBvdTJIRTRoWjVyMFRIaG9nVE54c1J4NkZYdE9JMFh6VWZBZ1lQY0cwOWIw?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T10:05:36Z",
+  "metodo": "reglas",
+  "clave_lugar": "307",
+  "id": "2026-12-23_carretera-307"
+ },
+ {
+  "d": "2026-12-23",
+  "h": "",
+  "ts": "2026-12-23T12:00:00-05:00",
+  "t": "Se incendia camioneta en Plaza Las Américas de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzdtbnJqbUM4VjZoNlNoT0MtYS1TamtvWldGWE9ZZlJERXFXVE5hOXF6dGN0QWE1ZkYzNGppU2NNY3NaV2VvUF9yQ0xCd1M5TXlNRUZiRGpBcmRoTjJ4b2dQWExsYW94OE5ZeWROY2dDSDRZQU1TOThBakQxVUpIZFJ1emc?oc=5"
+   }
+  ],
+  "creado": "2026-12-24T10:05:36Z",
+  "metodo": "reglas",
+  "id": "2026-12-23_cancun-2"
  },
  {
   "d": "2026-12-22",
@@ -866,6 +943,10 @@
    {
     "n": "Diario de Yucatán",
     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcnZtMEozZlZ1czQyS3FXYXJ5WVZxb3ZaWXdBVnp3cVJ4d05iZUZMSFNRdUVHNmZOZ2diaWstckpFcnRHZnJKYTc2aGsyQ052d0dFalZaQk4zRlhfUVItZWdCQ3FiWHZ4NGE0S2VZQ1NXUUpxdlVhQmxhZ2UtaktnaFZWdExSZnU0bEZvVEVsNGRtazk5OXdUZEg0T3N1OEJsa0NwYWw5ZS1NUEFMYy1Ca1NwWmNNdUFMZVFxS09HRWI2UUd6dUdpMzAyV2ZVX29hekQwNWF3QWxDY0NDRXIyMG1sWQ?oc=5"
+   },
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRC1mWk1VdVlTSlBaNlpsVWpjSTBaZlZPUTJ2SDJzRm9rVDJVYkJPWHRkek1iZFBZenBkcWNadnE4Tjlqa3ZLNHNGUjVyMVh3bFpjNFhtZFBNQjdJaDMzbGh4aGFOajkxelZhaXA0RXJaNUQ2amhaQUJmRnplY2lfSmZmb0VCS0U5amtZYkI5dl9jZFJfTVNScmlFaXE4YUV0QVRTUm1Jd01OWmVDRjcyaHU3U05oUl8tWGpvaHZmQ1BPQlhZNGc?oc=5"
    }
   ],
   "creado": "2026-12-23T08:42:17Z",
