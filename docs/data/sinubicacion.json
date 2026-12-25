@@ -53,6 +53,10 @@
    {
     "n": "El Sol de México",
     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjhkTEI4SWJhdDBiZk1YVHFBbGt2UV9RX2pJLVZJRThJOFBXaHZGejBvMElEYzJrVWdERzlBUmJ3Y1BybGtMMVlyZ2I3c01oX3BvMjdyeEloRjE2RS1jVFB6Tkh5YXRVQWdqZU91M0t6cUE0ZVNvbEJvMHUxUmIzaWVBbnJ5XzRfVkRZVlJkeEVibUZ4UkNHVEEyMm5jWG0yTnVuLVdfV0xxZ1ZlUTZfclprMFlVR0dOZ3huS1ZQNVBBNnQ2emgycjFNVjNzQ0NVWGVMaTROVURUVjJIc0pv?oc=5"
+   },
+   {
+    "n": "Meganoticias.mx",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2VlWGFZTC1yNjVWNFlOMnNUUS1Wc3VuaTNUc1BHTmlHSUVyclpORU5ScDl2SXFfeHFSamN0OGJydnlzZTAtUXp6ZWIxQmZETkdSUDFKeV84c1FNeVd2dUZJbXlVT2FWcnhnUVFtME5HYlE5b2ZLYndXNFZtTWk4ZS0wamNwUDZJOG85cWFhdUR0TV8xcmFRclRZNEN1Z2JXTjI1RC1BejJKZXdHVkE?oc=5"
    }
   ],
   "creado": "2026-12-24T17:12:34Z",
@@ -149,6 +153,14 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/yucatan/sucesos/2026/12/24/trabajador-muere-electrocutado-mientras-instalaba-domo-comisaria-ucu.html"
+   },
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sTUFKWm96Q2ZaRTNleWlxLUU2NDFaMHVvR3FfaTVRMExnbkVNbVdBVm44N3BwZVQyVUlHSDRqRHBUbXNnaEl4ekpmQ1pLNS16ZG15ZmNXUDNSSTVPM0FuMTBxOTFMd1YtNHdYYTZyVDFLUVVUV0JIa1BYaWZRdw?oc=5"
+   },
+   {
+    "n": "El Universal",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0tDMlUxNkdkUnB4TkZieEo5ZzlTY2Zad1lWd3oyS2tWN25Rb3lhTjBZMndpV1ZjWUc1clV2VGF1X3NfN1FEd3oxUjVVN0VPSlJtaXBBQllQSE5MSXk2LU4yR29nY185SDM2WnFpQ21YRVB1azdYYnd1bDh1RkdLdmE1SHFYZTlWUHVWOS11T1FzUjl4M2YyeDNsc0ozbXFNYV9MdC1MSVJKT2hZeU90T3BtLTZjLWpWNVkwZUI5bjRHZU5HZ0lLVzJR?oc=5"
    }
   ],
   "creado": "2026-12-24T22:44:20Z",
@@ -267,6 +279,60 @@
  {
   "d": "2026-12-24",
   "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Noche Amarga: Trabajador muere tras recibir descarga eléctrica durante obra en Yucatán",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "laboral",
+  "src": [
+   {
+    "n": "Debate",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ1JlQkJib1VOc2M4Zm5hVGJrTDNqeVVDN3UzV3V1Tk8tOGRwQ0N5T0ZpWUhmMnBQWms2RmpwZ3BhcHMxSFI3cndfZzJRWEZhaUR6WUMzcFcwRk1NZ1E3Q0Z6NjdBZ1hrNU4tXzdNLW8xVEdTWUpUbENNU2hDMkQ2eDU4dTJhNXFhVzdkWk1LbmJVdDF6RHpMSkxCZ1A0dEQ4bGZsR1dDcC15WWVZcmpDSDNjUUNHamI2QnFmTjhIUXpybmFWZFlWZ2dadTBWWUxDSmkyT1dIWlg?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_noche-amarga-trabajador-muere-tras-recibir-desca"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Conato de incendio en comercio prende las alarmas en el oriente de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "De Peso Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFJBQVVfaDlxYlZ5QWJHMG9jTllhQmRWQ1ctdGIwcW1pbnRJb1JMVEFuT2xOUjRaWTVVcmRfMDk0QWgwaGpvWGJjVkNVbDNNVGJhck9PYWZEd3R5NnZDMUh5WjZiM2FGUWpJT1R4RHMxU3VqV2hrMEVhUkpNWXR5R0lrU3B5TFRYVzY4LU1zTEcydXdPQ2lTZ3dPcDJLVU52YXZYZnpodnQtVTFM?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_merida-5"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-06:00",
+  "t": "Comienzan los CHOQUES este 24 de diciembre de 2026 previo a la fiesta de Nochebuena; ocurrió en Yucalpetén, Mé",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX2h1SFRsXzVCNlFEaXg5LUZwTF9aVmJtbEVBOVgtMm00VFI5VUJrb2ZKUUZUdmE4TXVkRnJsZmxIX3Zhd1YyV1VwMmJHUzlOa25SZEh4V3lyWUlZa2dkRHpKSEplMURDSzExeG1oRldORXJjODJ5TWRYbGRONGlqREgwU1lHeTMwRDdQSDZWcDJ1YnhBMFlOeGhqcHB4eGZ2bjFiR2Q4Y216YU9lVWxOTXctS2NoVXh3QW5LSU53VWpNSVJMemh2MGhIQkhNTzVpWGFQbENMOTBzMUVJWmxwYXhWX0ZTYUhB?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_merida-6"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
   "ts": "2026-12-24T12:00:00-05:00",
   "t": "Un hombre muere ahogado en Playa Caracol, frente al hotel Riu Palace en Cancún",
   "p": "Cancún",
@@ -280,6 +346,10 @@
    {
     "n": "Digital News QR",
     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0JTS1ZUNnlmRF82bWdmSWd1RFBMY0REMDRaQkJXbHZ0VU9yTktEa3ZaRXMyNS1PUl80UTVlaWpkS0JCV25Zc2MxcGs2MFVtaWM0S01xRkpfZlNGd1p0MmdaVlFoX21TN0VRZVNUS2xxR3NiclA3R0RsZGdLQU9SR21CcFI?oc=5"
+   },
+   {
+    "n": "Desde el Balcon",
+    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zVEtyd1dsamZfN1J4SklqYXJhSUxiYlBxaklhMDdINHNCMnV3Tkl4c3h4NE5rVTVINU1hWXB6SVlZdDU0ZjBfQTNEV3A2WFhmanNMeWlVZTI0NGZCamZtQnQ1b0kxRlF0YUdWRUtiLTRVNnc?oc=5"
    }
   ],
   "creado": "2026-12-24T10:05:36Z",
@@ -314,6 +384,14 @@
    {
     "n": "DePeso",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWlmTUxQWWRoTUlPak9VdWZ0Y0prNURlQ0JMbE5SUWJpUmRDYjB1enNYZ2pXRjVRZFpCRmlsOWhvT3FfQldic0g4WndiMEJZZDNyRXg0V3dpRHNLTXZYdERYUXlxeU9BeFdWaEd3NUc1QUw0TlhrM3NTb0lCd2hLVVdlNURQeEZkX3RfN2llMkhFeThNNW1mNTFIRHZHN3JBSnhXcUM2Q3hkX3FSQnJWMU5yY2FxQW1INTJNd3Ffd3RJUQ?oc=5"
+   },
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGgtRlFacFF3OWhueWZ6Zk12eVFROVRqVmNSSEk2cTdfTzVHWDB5S202aDlRUnhKSFZrTXhZcFFkVlhwWTJQS2x4emhtYkZqVEZzQzVBRlhhUjRQNlB6bmJWNVJ3M0pzQ2JfeTBxQTlFc2pOMFNGQUtqTU04VkdVRHBXR1lmMHlzb3ZLeS1kX0FYN2QwVUUyT09RRjJOT1dUajQ2dFNHbjA?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHpDWU9qZElqc1NPWFM1U3RXZEJFTmxoNXU3LUM1VHhfS1B5S2U0WnNwUHZjMWp6dEtudGo1dGl5RmE1SWI3RWxFSVI3R3NEUXpYYWFzeVdDOEZUSi1tb3dfNG9ieE9kZjJvblFFZm91cmt2WUdoZjA0Tjd3MmRwY214NEFOTDF0SXlDQkZwalBxamJYVzFfM0h5WU5iS0VSZTVIUEdaWGE0NXh5YU530gG0AUFVX3lxTFBVamQybFVTbjhOX1oybDluTTlSRUdHNGhJaU9acG9XWWxtZHZqYWJueFUyNnRjekRBSzI0OUhHdXhXWXVhMV9fUU9jemZIWWJDOFhrdWo4NERsSUpxZU01R2tOc0J1NXVHTXpSS0VKb1dyQ3k2U0Q5WTlwemFnaXJGVU4zOHJjWGRvenZ6NENweDg0RmtSNFhIamxSNmhjWTJhN1Uycld5TkpNZ3VjU0NieW9uZA?oc=5"
    }
   ],
   "creado": "2026-12-24T22:44:20Z",
@@ -373,6 +451,78 @@
   "creado": "2026-12-24T22:44:20Z",
   "metodo": "reglas",
   "id": "2026-12-24_se-incendia-camioneta-en-plaza-las-americas"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Motociclista alcoholizado impacta con un auto estacionado y sufre lesiones graves en Felipe Carrillo Puerto",
+  "p": "Felipe Carrillo Puerto",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGFRWWptMDM4MmhWNkVZM1NkeURVa1p4NjJjRmhDOW5BRkhaTTNnMlFUUUh0eU1DZ093ZTRYSkp1R0pzYVdQU2lwaTFXVWR3ODJrYjJPc1hUNHQ1dnc1bXBWbnF0YmxHWU90THI4OUIwTjV1LVM0UjlLMDhRU3RyUVlHVFhTY1JrQkNPMms2RGRTbDZKZElvMWhJYm9Mdl8zalZ5RjFJUmxLY0FJSzdFYkdBZTZ3R2d4cTRweXVvX2VvX1B0TnJ4Y0xob0NTblZZTVhFMWtyQXFPek9oZ0FYWWNn0gHnAUFVX3lxTFBBbVVXQkFwOXp6b0xyZjVEMmY2U18xTVRyUUxNZkt2end0MktvbUdudGNETE5OVGstVzVqdXU0cG1OaE9FM0lpU2xtdENGemdLYklRQWFyTGtiVkJUSHVVUlZyR0xxMkhjdmtWRFZxZXBlX0Y1ZVBNVGpHdUJGeEJzUUNYWXI1WVk3MkFWem1QR2tubFJvVlUyVlp5VHR2ckdOZDhFUHZkY3lURjBjSGlwcFBnek1DNWhPZ1VmSDN0QlZlbEw2TktNVFRVWTE0NWplN1c2eDBsRGFsZ2gxWTRTOEF6dUZrbw?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Fatal accidente en acceso al aeropuerto",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMkFmVl9VVDZtZ1hjRkEzQkM5Ty1fSEluRjhXeUNKNGNSblRQcG5wV1lOcmhab2dsR2xLU3Ffejk5NElfaFRyOFlJeERRdTVFR29qYVNHV0tYajNYTjIwbUVVUnhlVXgzaDNDazFoSzB4NTUw0gF8QVVfeXFMTU9rRlZtQmlWMER5b09UTWw4UFh2TExra0FENDl1R1JPUEtQUDZSaW5uOVgxcnFFZGdvT09OMVVlWk5BMTNqUlpUTXRnTnRqdHY4blZXM0J6QmdxME02dXRNTGNnUTdmWW50dGtPSDdUWEd0YkZEei1FQVF1Rg?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_fatal-accidente-en-acceso-al-aeropuerto"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Reportan muerte de una mujer tras fuerte choque en Benito Juárez",
+  "p": "Benito Juárez",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckhTREsteUlJZGVIWVkybEdyekR3TVVhM21fZFNmaDR2WHAtODBkY2hqdVM3NjZURXVvVFNBV1FGbzZWRVlYWUZ4ZlY1TGtxOU5SNlRYbl91dVlFdi1VdXY4NWZDT3BLNGFhN1JUZzR6QVY5LWM2cWVTczhOY0JaWXpmcjJLSzg0QUdRS3BrUGVMMmRQaEdzbjBaSE5WcVczZ2p2Qlk0MXY?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_benito-juarez"
+ },
+ {
+  "d": "2026-12-24",
+  "h": "",
+  "ts": "2026-12-24T12:00:00-05:00",
+  "t": "Accidentes decembrinos: prevenir para no terminar las fiestas en urgencias",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Momento Quintana Roo |",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeloyakdlSFJKT2o1b1NsQTB2UTVndzh2ZzhmREhXTEZZbjEyM1AzM0hIUnhyS0tfZU1tS0FzM05xbGJ4Tkp1YXZWamdZOWpTSG9sYjU0NjU0aG5CZXgyTUJna3lnR1ZmVDhtY1kza1dvcDdCcGVoNHp3aFZ6c2xwUGxER05pNk5fUUZhc0RFN0puNWhyZXhpUTJqSW4taWhP?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T02:58:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-24_accidentes-decembrinos-prevenir-para-no-terminar"
  },
  {
   "d": "2026-12-23",
