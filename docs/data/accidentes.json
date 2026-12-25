@@ -1,5 +1,82 @@
 [
  {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Conductor de camioneta pierde el control y embiste puestos del tianguis de la calle Mérida en Xalapa; Ejecutan",
+  "p": "Calle Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Gobernantes.com",
+    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rVTNOYlBQTDNweW93NVExa0IycWFZWjZSMUpqdExDWVdONGxWaTFZZ3hyblRKNnNfa2ZZdVp6b1lIdW1VSC14RUZKSk15ZDY4QndtdmRRcFBFOEw1dnc?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T17:37:14Z",
+  "metodo": "reglas",
+  "clave_lugar": "merida",
+  "id": "2026-12-25_calle-merida",
+  "lat": 20.959817,
+  "lon": -89.663424,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-05:00",
+  "t": "Pirotecnia habría provocado incendio que dejó a una familia sin hogar en plena Navidad en Cancún",
+  "p": "Supermanzana 73, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/25/pirotecnia-habria-provocado-incendio-dejo-familia-hogar-plena-navidad-cancun.html"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaEhiNnpyWWhRZzh0UG1zcHpKR1JMZld3a0ozLWpLQzdoUmI4Qm1VS2VuMmhEUl95LUNBUG4xTFYyYTJZUW55X0dZbWdfSGJWeER3ZWFnNU9WMmJBR05keGZ1Ym5KZnUxd3lacXJHUTJqMXhhSW5DUnNKOU5uMWxPZ0Q3c9IBiwFBVV95cUxPYWRhQ3RzNkl4YVhuYmlkUXgzX0J3dWRHcXo1dEdoNDVlcjlLQ2NtVzlMWkd6TVRNN0dxNHY2cl8xMHhJYzBsOHRCa19IWDYzREFDU2R2VjItLXV6dzZSWVlIc1NULXpXSjNzaHc0ZWJBX1R3V2hzWGcwT2VVbU1GZkQzZkxZeWFCMjFn?oc=5"
+   },
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbC1tT284aGhPV043MENpaHVRMDZqMGc5WVZEalMtMVhDbU9QR3VLZ3o2cGtlTnZjZUw3WnAwY3FPYmRuUjJpZVo5M3U2UzNpUm4yTW9SUW1DczZPNmttUDZ5TUtRRXhGUUx2UjJaRlF0aXVKanZNc2Y1X0dPaThBdjVRcFNDcDZ2dFlzTU0yT3lZVG9sTVZ5N1RkZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T17:37:14Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 73",
+  "id": "2026-12-25_supermanzana-73-cancun",
+  "lat": 21.174907,
+  "lon": -86.841302,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-05:00",
+  "t": "Se registra aparatoso incendio en una vivienda de la Región 91 en Cancún la madrugada del 25 de diciembre",
+  "p": "Región 91, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPX2hzSmVHaFVZVGJSRl8wSTI3NHVSSUZQS0dvbFJtTkE1RjctTmVzN1QtQll0c3BwSjVGMGtXbVhTb3M3YUVhb2dydkd4OVh4Ql95QXlJMlF4MmpjWFBKZFlaS2RBUUZySUdwMDF5c1BzaVJkT0tZSHFCQnFkb0swazZteFREdGVGa3hzOG00eDQtZFdoYlVFbm9ZZ0tUVHk3Qk1lTnlQMExNSUFDRmFicnRaRURDS1gxV3ZGcmp1R1hMQVZLcVYyZDJ5amd6VWU1TnhyNkxLdjJPZDRNdlNiMk5PYVJLd2pncmw5bWc2dlVwNHViSnRWeVRHTWpHTkU5bjB4TENvYURPRC1J?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T17:37:14Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 91",
+  "id": "2026-12-25_region-91-cancun",
+  "lat": 21.149141,
+  "lon": -86.881346,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-22",
   "h": "",
   "ts": "2026-12-22T12:00:00-06:00",
@@ -1986,60 +2063,6 @@
   "id": "2026-11-21_supermanzana-223-cancun",
   "lat": 21.181822,
   "lon": -86.870663,
-  "pr": "colonia",
-  "sev": "les"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Brut4l acc1d3nt3 termina con la V0LC4DUR4 de un vehículo en Cancún: Esto pasó en la Supermanzana 63",
-  "p": "Supermanzana 63, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "TV Azteca Quintana Roo",
-    "u": "https://www.aztecaquintanaroo.com/trafico/brutal-accidente-termina-en-la-volcadura-de-un-vehiculo-en-cancun-esto-paso-en-la-supermanzana-63/"
-   },
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQi1KN2ZHNWl4NkR1dC1VRFRxc2R1YVNVYS1CZkhVOHg2MGlDdlBuc0loMzhJZVdqekhlTnp0YzFsQll5c0ZpX2huTFVnanAzaE1LSDV2NmlOajhoYWdnYWs5OVVONlBob0dYbWZWYnFIb1BmQzVoTHREZWdpZXFvcXpWRTViOFVFV2VpQ3ln?oc=5"
-   },
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWU5Rc0xxWDNLSENSY1pTSkhMdXdGM3JBdjBBbjk0THZMYUk4R0JZcHlEZmpWTWxubFVua09XYmkzcVd6cXdfT1h0ZGZHMWxlcUt6Y29xdkVpSkJHZHJIUGZtNnJCYnVyWDdHZ1Zmd1pMcS1oOTM5d2FxdFN0NGNibzVEWExsaHc3ZzRIRnB2UG5rN29CQzdqWTJ0eEk3TGFQejFINldfUnUtWWpXTFItclNYWFdycXAwNGfSAboBQVVfeXFMT1lOUXNMcVgzS0hDUmNaU0pITHV3RjNyQXYwQW45NEx2TGFJOEdCWXB5RGZqVk1sbmxVbmtPV2JpM3FXenF3X09YdGRmRzFsZXFLemNvcXZFaUpCR2RySFBmbTZyQmJ1clg3R2dWZndaTHEtaDkzOXdhcXRTdDRjYm81RFhMbGh3N2c0SEZwdlBuazdvQkM3alkydHhJN0xhUHoxSDZXX1J1LVlqV0xSLXJTWFhXcnFwMDRn?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T19:58:20Z",
-  "metodo": "reglas",
-  "clave_lugar": "supermanzana 63",
-  "id": "2026-11-20_supermanzana-63-cancun",
-  "lat": 21.171124,
-  "lon": -86.82958,
-  "pr": "colonia",
-  "sev": "les"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Camioneta turística impacta contra base de concreto en la Supermanzana 74 de Cancún; no hay pasajeros lesionad",
-  "p": "Supermanzana 74, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDR1b1FqblQ5clVZS2VDLURFcVNDd1hhZlJHc1lxQUl3Tnk4anJZR2NLdlczaVd6RFloTXBsanZ6a1JOWUtoSUN0dmVtUUU3ZEh6OWpGYzFGeUZLTGVoWmxVb1VSOEdYUEVMWmpNbld6MjI1amhXcUZvcXd5Z2lrMHVlUjNGaC10alpCYkdzTUhHc0hhRk5hdVl0WWVEUnNhQ0M3WEZwQTd4UHI2dm1TMzZEMmNPZ05hc3lsRkFWNmEzelA2b0V6bUg0cGxaZ2thVVB3UHlrSUxNS2VFdTRR0gHfAUFVX3lxTE10NHVvUWpuVDlyVVlLZUMtREVxU0N3WGFmUkdzWXFBSXdOeThqcllHY0t2VzNpV3pEWWhNcGxqdnprUk5ZS2hJQ3R2ZW1RRTdkSHo5akZjMUZ5RktMZWhabFVvVVI4R1hQRUxaak1uV3oyMjVqaFdxRm9xd3lnaWswdWVSM0ZoLXRqWkJiR3NNSEdzSGFGTmF1WXRZZURSc2FDQzdYRnBBN3hQcjZ2bVMzNkQyY09nTmFzeWxGQVY2YTN6UDZvRXptSDRwbFpna2FVUHdQeWtJTE1LZUV1NFE?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T09:36:22Z",
-  "metodo": "reglas",
-  "clave_lugar": "supermanzana 74",
-  "id": "2026-11-20_supermanzana-74-cancun",
-  "lat": 21.181674,
-  "lon": -86.816714,
   "pr": "colonia",
   "sev": "les"
  }

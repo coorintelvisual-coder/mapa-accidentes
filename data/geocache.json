@@ -611,5 +611,18 @@
  ],
  "n|colonia jardines, chetumal|quintana roo": null,
  "n|colonia morelos, ciudad del carmen|campeche": null,
- "n|colonia progreso macuiltépetl, progreso|yucatán": null
+ "n|colonia progreso macuiltépetl, progreso|yucatán": null,
+ "n|supermanzana 73, cancún|quintana roo": [
+  21.174907,
+  -86.841302
+ ],
+ "n|calle mérida, mérida|yucatán": [
+  20.959817,
+  -89.663424
+ ],
+ "n|supermanzana 73 de cancún durante la navidad, cancún|quintana roo": null,
+ "n|región 91, cancún|quintana roo": [
+  21.149141,
+  -86.881346
+ ]
 }

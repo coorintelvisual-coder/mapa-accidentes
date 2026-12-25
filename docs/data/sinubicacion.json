@@ -1,5 +1,61 @@
 [
  {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Tráiler de doble remolque derriba señalamientos viales en el Periférico Norte de Mérida",
+  "p": "Periférico Norte, Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/25/trailer-doble-remolque-derriba-senalamientos-viales-periferico-norte-merida.html"
+   }
+  ],
+  "creado": "2026-12-25T17:37:14Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferico norte",
+  "id": "2026-12-25_periferico-norte-merida"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Incendio forestal arrasa con 2.000 hectáreas entre Táchira y Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "La Prensa de Lara",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96cWtYUXRuTzhmNTNtVGtOX1dUSlpSQ1QxN21BcHRxLWR4OC1iUzlLZ2otSEM2ek43ZG9EdHBRdE1RMmtDdjczMGRrU1dfTmFJM2lFblJRTnU5NDJPVWZfblJmamppWERFT19uWDFaQXhscGNKRHJoNWh4V2RtTHc?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T17:37:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_merida"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-05:00",
+  "t": "Incendio consume vivienda en la Supermanzana 73 de Cancún durante la Navidad",
+  "p": "Supermanzana 73 de Cancún durante la Navidad",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXR1MTB1OVlyTDl3QUg4MWw1M3UzazQ5bzI0QUV4bVNuMDFEN0ozOGthWlNZNVlmWGxZaHVHeW43MWZtNlFjYmQ0Mmp6aE8tM0JaZURQR0FWdzA2V1lNMjhFa1RDODFHTlRjSC13V1FLajZwUWxod21rUUlRdzZoXzhfS2RPaFhrM1NvY3VJLTdEcXg0UVF3c1hsOU81bWJ5OWROUWhQUmxEYWJS0gGOA0FVX3lxTE1ud1VCamxlUkNuam02NXV0MlJCSUhRRkVhTExFbGVlb2RjY052T0RMSk5IS2hDNTlyYTJreU4tazBnbUZBMmRjVUZrNUJVV1p3bjRfT05GUmhUSUczQXliV0RGUlRCTEhpbC1EbmNWY3BRQml1OXZHT2JPNGtRSVBIazRIZ1N4SjNxQWUwZE5ONjI4b3RUV1FpNFU1R2hFWXRKdkJuMktJanRxdEN3aU9TOV9zRmVma1FFZ2tZRnZ3ZzUwOTNGVm10M0RYczhsQ2JZREl5MHFJMEZyckhBOVpsLUFLUHg4U2lsX0IzY3R5SVNuYml3Sll2M1pLbUMwNDRTWUhWd0tYaHdrM3dFRHN1ajNGejV5QVhLYW12b3JoZVNxZjFJNlhwOUVaRkNrTHZNWmdVQzl0NV9uMXo3VjJBMk96eUxNNlI3MUJiWUJzcVVKaWVQaVZWV2VvQW1NbzhEV3N3VG8zdEpaWUZRZ2RrUHVBV0thaW02Uk1lR1ZsTjhmQ3pBV1o4alI5UnFB?oc=5"
+   }
+  ],
+  "creado": "2026-12-25T17:37:14Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 73 cancun durante navidad",
+  "id": "2026-12-25_supermanzana-73-de-cancun-durante-la-navidad"
+ },
+ {
   "d": "2026-12-24",
   "h": "",
   "ts": "2026-12-24T12:00:00-06:00",
@@ -16838,132 +16894,5 @@
   "creado": "2026-11-21T17:20:31Z",
   "metodo": "reglas",
   "id": "2026-11-20_merida-14"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Una camioneta terminó volcada tras un choque con un auto en Cancún, sin heridos graves entre los conductores.",
-  "p": "Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "El Congresista",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CajhjYm9COGxGSDlZS2RVWG1UU1RwbEFmYndJbktEOEItdDhYdzFqanRlR295ZkR2cUdtcVRGaGdNNzBxeno3V1A0d25ZLTExVGhuc1JjdUV0YW83Z292VnRuVTl4X2YwV0h1YW9WMFVENlp5?oc=5"
-   }
-  ],
-  "creado": "2026-11-20T19:58:20Z",
-  "metodo": "reglas",
-  "id": "2026-11-20_cancun"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Unidad de transporte público pierde el control y choca contra barda en Puerto Aventuras",
-  "p": "Puerto Aventuras",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONzNaV3hWWllyVWpRZEgya0w0d3d3RUJCa0ZLWWNpZURKcjhjNlNtaWtFb29BbElHNXFUbnY2M1VLQTZvSnpNS2ZjYWE5ZF9jSmgyODBrU0VqTUhnTndSbkI1Uzh5Y25iNnY0UUItMW1DOUdqVWNlN3IwY0NFRmVVTm1pb2poSGwwcGdvTkhlb3dNazlIc1FlV0NHenB1TmtfTUNGa045aExBMWFWeWszekNTUm1KNzFVNVQ3azR4MNIBxAFBVV95cUxNV0I2OTgyZDZqNWdGVEpWdmcwWGJLRmI4c3F0QVU5MDBLUU8zS0U1RHFhVWJNdXE4YWVTVUVJaUZBaTVVckxJOVloNFNJUEhuMGVuU204MUhCNzd4WDFKeW55Tm1Kb0xoVERFLTVjMHc4UVhWTl9nR3VnbnVkTFdiRW9zd0l3QkR1ekVxbmtlRDNMM29LNFlLT1lWUDZoaXRvVk1EUWNFay0zVFNwWnQ0bEZPWEJWeHVkcC1GNk9WWDBIZFJI?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T09:36:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-20_puerto-aventuras"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Pintor muere electrocutado en Playa del Carmen tras tocar cables de alta tensión de la CFE",
-  "p": "Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVzRDZlBpNUZOV1p2a015aEVUVkdqcC1Jdzlkbk1va185MXdrRFgwTWdnU1IwSTJlY2hORklzcVV4NjJtUzJmeUV3NDA2NnUya2xYN2QteTg0ZG5oR3JIel9JYXZrYk5yblNNdG1nRzBhT1J6RnFIYjNxZWtSX2Q4aGNHSDQyUzVlZFZxRXZBeFQxQko3WWRkSkpsdUhDa1ZGX2VQYlZONzBscWFfaVZUdlhtODVwcEdoSVBxbExNUVBmU2s5Nmg0N1RidXJoZGPSAc8BQVVfeXFMTlc0Q2ZQaTVGTldadmtNeWhFVFZHanAtSXc5ZG5Nb2tfOTF3a0RYME1nZ1NSMEkyZWNoTkZJc3FVeDYybVMyZnlFdzQwNjZ1MmtsWDdkLXk4NGRuaEdySHpfSWF2a2JOcm5TTXRtZ0cwYU9SekZxSGIzcWVrUl9kOGhjR0g0MlM1ZWRWcUV2QXhUMUJKN1lkZEpKbHVIQ2tWRl9lUGJWTjcwbHFhX2lWVHZYbTg1cHBHaElQcWxMTVFQZlNrOTZoNDdUYnVyaGRj?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T09:36:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-20_playa-del-carmen"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Mujer de 69 años muere tras atragantarse mientras comía en Chetumal",
-  "p": "Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXhYckpRckhFbHlfVG1sa0wwSEhVOVpSRG1VMmEzV29oSV9wZjVGRGt2WXNUeXpVQlVlWlN3UzR4bHVHLVpCNmFoczVFWkJ1cGFVSVhZaktvNGFKVklZcWI3emxwRUtBckRtdUVUVjdpYmswR1I1YVY1OFRqenQtb1NsRlM1N3FsMUY0TA?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T09:36:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-20_chetumal"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Conductor choca por alcance a motocicleta y deja dos lesionados en Chetumal",
-  "p": "Chetumal",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbzVqZ2NMWVRTLUxaQ0poTkRremJwR3hDRXRCc0czZHVtM1pXVDBjeGNRckoyNjlUVENvQ0kzRHgzUklCWVJqS20tWnBYY2dDUktWbjBRWUxxNnhBdndYMHpXYXloVVFCaDFBdVY2dlJ1N29fRFdYZElRV0tLLXJmZnNTYzRKSzVOWmV6c0dKZmIwalRjT1dNSUJwT01aN0Q3elVfUTZiMA?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T09:36:22Z",
-  "metodo": "reglas",
-  "id": "2026-11-20_chetumal-2"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Volcadura en la SM 63 deja personas lesionadas",
-  "p": "SM 63",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Periódico Sol Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTVXU5OHNFVURLUHRUQ2F3RHVQQWhtQ3hySjgyNUZVdkFBdjdWenVMRWl6X1lvdE9zbjRlZTg2aWhkSDJ1Z0lHV1JlbjJQM0tDRXJ3TGdyNDR2VTlqV1drVHNnR0NoWEFLLUQtR2dxbjNLZzNZOHp0R0lhUkFfZ9IBhgFBVV95cUxPMnI2WGE2MEhKakgxTy1tTDlIZlRaVEtDdHZZbHlxZ0VpWXNzaEwySXBlVnVucGNGbEtDMkowYkJvWVJOLVRxTG9iSU1Ja29Tb09ZTGdEc2UxcVFDSVp3MXNXb2kteWpUNXNsenRiOG5PYVJfejdvS05sTWxHTVZ2d2sxbUlHZw?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T17:20:31Z",
-  "metodo": "reglas",
-  "clave_lugar": "sm 63",
-  "id": "2026-11-20_sm-63"
- },
- {
-  "d": "2026-11-20",
-  "h": "",
-  "ts": "2026-11-20T12:00:00-05:00",
-  "t": "Hechos am peninsula incendio en playa del carmen: vecino rescata a un menor y un gato de departamento en llama",
-  "p": "Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "TV Azteca Quintana Roo",
-    "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQUNhTWxfYU1TQUk2QXVJeUFiQ1hQUWV2QkMxOGxXS000V1BubVN5a2lBak16V2R6d1lvQ2xJeVFWMFA5VVNQa19RVDRmUDFFT3FYVXFRYnZKSWdKRXpLYjhjemZEVUJVbzVxLTFFejFzQzVDYnMxZHJSUG83c08yZV8telVMb2tCbnFJWUhnTXdIVHI0VkJ1ZDFKbl92clR5Y3VWZUFIUjZJaE5WRWtMbktGUERFanIyWGh1cE9rcU1lcnhINl9Wc0p0T0pPUUZTLWZGSDNReGdCUHFaak5ZNUlaMHFQSW9FZEs2TXQxal9VRGlOMTIzc3hEY3djQQ?oc=5"
-   }
-  ],
-  "creado": "2026-11-21T17:20:31Z",
-  "metodo": "reglas",
-  "id": "2026-11-20_playa-del-carmen-2"
  }
 ]
