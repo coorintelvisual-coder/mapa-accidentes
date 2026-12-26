@@ -19,6 +19,100 @@
   "id": "2026-12-26_avenida-felipe-carrillo-puerto"
  },
  {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Hombre amenaza a peatones con pistola de juguete y termina detenido en Mérida",
+  "p": "Colonia Cortés Sarmiento, Mérida",
+  "estado": "Yucatán",
+  "tipo": "laboral",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/yucatan/sucesos/2026/12/26/hombre-amenaza-peatones-pistola-juguete-termina-detenido-merida.html"
+   }
+  ],
+  "creado": "2026-12-26T16:13:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "cortes sarmiento",
+  "id": "2026-12-26_colonia-cortes-sarmiento-merida"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Hombre muere tras volcar su auto en la carretera Escárcega-Chetumal",
+  "p": "Carretera Escárcega-Chetumal",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQm9GM1hYQ2dGemYzSnZ0T0VvRHBHdFFHWC13SGNkWE5ibUcxV0Z6a2dKOERENXV6dmZHdUd0YkRBRkJ2aldiODdvNGN5SXlQUTZFZ2NyS0p0SmNMWHRJYmRKa0VaLUZCdU9ka2ZTcVk2cGJKWE93NGxielhCTlM2U3I5ZHV5Q2FmbWpfeFpkQk9iV1RLeXpZ?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T16:13:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "escarcega chetumal",
+  "id": "2026-12-26_carretera-escarcega-chetumal"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Choque en el centro de Mérida termina con una camioneta volcada.",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk5kMEY4d2tkRXdFbm5ucEJTWmRaR1dPTWRQSGNZVUVkU1NvQnhRMG92RERCZnh3eGZvN1FYb1Zna1dXOVgtU2dOTGxvbVhCRUFmOHU2TWJiWVRabmhmQVhzZzlVQmpBQi1vR0QyMWc0cC1jTkUyajVwRGxhX2lMOEVkczlYSmpvQVZ5VGVPUW9idjVUNFZQTUhUS0J6dklHbGNBS0MtNlY4d00?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T16:13:59Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_merida"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-05:00",
+  "t": "Incendio Moviliza a Bomberos en la Colonia Magisterial de Bacalar; Fuego Inició por un Guisandero de Plástico",
+  "p": "Colonia Magisterial, Bacalar",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeENnTnB3VXZzUmwxU3lNTWkzaGhxZGpRX2dLdEhrZlFxc1BWV19fR1FJNlZWWjJBOEZiTGtENXV5ZFdUMm1nekNicTA2NlFjT2wxM1d4Rjlkb01xNFhhS09CdkFHdXRuLXNXcGdnNFNUaURac0ViMEJkODN2Ni1LeDgwN1dZSDQwVkwxbkhRTGI4SjBIeG43aXR4dVRDdmtOYTFWLVFYWTBGQndMeHBZanVDbVd2Q0toaEcyeVIya3ZlejNyWUtJTjg4aWxyTzJl?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T16:13:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "magisterial",
+  "id": "2026-12-26_colonia-magisterial-bacalar"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-05:00",
+  "t": "Vuelca Automóvil en la Colonia Colosio de Bacalar Durante la Mañana de Navidad; Solo Reportan Daños Materiales",
+  "p": "Colonia Colosio de Bacalar Durante la Mañana de Navidad",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1g4dUtiaXREa2RNX1BPSjdhQ3IzQktDTlI0MjlUUVBXekppTXBpSlJkS2hYTHd4UHpCSmhld05MdnVDT1ZqOXJpc1ptajFhQ01pX0oyTjVaS0prNVo5RmNRRTNXZk11V0ZNWkJQcFVNenlEVVMwdkN2YXE1X1dyUjRjdG1WNHZGWEFFRFpVNEdMNzRzS1V4ZkR2SmFpOFdfTUpnSEZEOUFaVkRQdTE2endfY2tSRU51bzktbE4yYzhzTm1RNi1JZmpnS1FOY29mSVE?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T16:13:59Z",
+  "metodo": "reglas",
+  "clave_lugar": "colosio bacalar durante manana navidad",
+  "id": "2026-12-26_colonia-colosio-de-bacalar-durante-la-manana-de"
+ },
+ {
   "d": "2026-12-25",
   "h": "",
   "ts": "2026-12-25T12:00:00-06:00",
