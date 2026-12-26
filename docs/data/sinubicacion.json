@@ -56,6 +56,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/yucatan/sucesos/2026/12/25/incendio-kanasin-moviliza-policias-bomberos-rescatan-cuatro-perros-gato.html"
+   },
+   {
+    "n": "PostaMx",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX18wN21OR2pXTmxPNzUwQ3ZJRUhncDRnUmxKVXBUYXl0YXdiMUJLcFZzdVpfam5mTkpoU2ZQYkM0Y2xPakRNakVYSDR6Qzhwd1RfR2lyTXRneFVrVzdJX3o0bzZEMzVzV0phYzNsTjVVVnF6c3hEX2dqdGUxd1hIZVhoLURPZ1VqelJFQXFWc19waktQcU9DUGZoRkNlUklPWnZ1VGhkLU9vc1NPNUJxLUNIS2rSAboBQVVfeXFMUGUtbzJZQk41Y3VFVFVGbzFoMjQ3dHQ1cW5BRndYMmtDdkJ2bGR4aHJTMkhkekdpTmtWWFhMTHdwYmt6MXR3TzBzeENXc1pxbm01TVhWRGlpTFRhcXNla0VjUnNmR2ZlRFNWOEVNUG1UZklQbXpkTXduZUdBUmFoOUl5QkhaVllZR0NmN2V2SzlKZDcxVmUxSDJJeEJoejZYaC11YXVwT29kQXlNWVM0SFZHcDllaUZKWHB3?oc=5"
    }
   ],
   "creado": "2026-12-25T22:44:09Z",
@@ -147,6 +151,60 @@
  {
   "d": "2026-12-25",
   "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Navidad termina en tragedia: pierde la vida en la Escárcega-Chetumal",
+  "p": "Escárcega",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFc3b0pVRnFxOG9acVQzWkNCQWpVcEkwMU5rSnNHUkQ3c0c4Sk42bHFEUC00NVVQMmxjR0lVRDliRzZGSkZJZ18yLWlfVWRYakFKVGhLaUY5RlhXak5MdzFBZFNkdHNCd3NEcmdCNW84TnV2a0QxX0E1TGtNN2dFMFVkLVVBNERHcVFnaWVSckFHTVhVc3JjZXdTOWozcWtZV3hib2RFUUhEZmswUUpsRA?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T02:53:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_escarcega"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Muere conductor de vehículo compacto al salirse del camino y terminar en un maizal en Hopelchén",
+  "p": "Hopelchén",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXVCaHJ2c1ZkZS02NVBGUFNaTHFDVXRqZXV1N0NwZlR0Y3Q4QjgtZFROajJoMTFPUExNMlVvWld0Y3ZhUi1ta01QQzFPenZFYmVXOUJJcW5VS283YUJUZWgyNGg4ZG1kY0FzQ2NWN3VaNzFscU4wVHAxa0lNZFpidWF2WnRWdmljUFNxRlpYUnpPRnpzNl85SE9xVm9DdzIzVEE5TzRNOU96NWh5ZncwSmxGcnNRMzJYUXRfMDUzTUjSAcYBQVVfeXFMT2tYSV9RYWlHYzV1RU51UGZkLUNxbkhndEhqX2o2dldpczBmY2daeUlodVJ0bElfSHhOZWUtc1MzNzlvdk1FYmY5VEZLYUhmYTBxTlJhWllRNThFR3hVcXVOLVFnVG1PZ3N0US1lNzJwNElCd3NYV1Nud1RhTlVidjhYa2RJNkVXdWttZ0F6ek1Ba3B4MTNORy1GUW5ZbnJsSmFpSUxvekhrSTdWR1FmM09XcF9QQnZsZVI1RG9VTWNCNWFuREhB?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T02:53:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_hopelchen"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Conductor abandona su camioneta tras chocar contra un poste de la CFE en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGNWRmRCSmhlcms1d2dtbkNEX0JKVUFPZnNNWHdyNnFZZ1V4SFQ2c0ozSkVMbExSV2RjQTIzV2FwMTRxN0o5NVQ3MUFlWmZtUWlqZ0xrbHktS0lmZmNwMTJSR0Zna3g4M2d5Y2RqM1RNUTcyS0NnM1owcXUyOGZFbkFnMHR4WW82S25jNk5VZGhmNktPaDBCZ2JhczdQOExEOGZRYWRqRm9MbTgybVIydWVkU3FHVUFiNzdoVEgxRdIBxAFBVV95cUxPYTV0bTFHSjNqVVBYX0tic2NaZzRNLXdhbmVKcHhJNHMzU1FLZE5jT0QwcDJhZ2tvbkJQY04xQmMzcHlvMGl1TjFEalZEUjVPcWxkcTZpLWt3X3d5ZHRNNVhKU1lfSFZNUGplek5YTHkyM0FtaHZwYS1DeS1iaHpSOTRYa1lyLWtTT2NEZFNYbmdzOXhNMk1PbzlpMnVfWEkyQVNiNVVBZkN0UE53azJldXZDQS1zRFQ5MW41N1JVMnkwemJ1?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T02:53:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
   "ts": "2026-12-25T12:00:00-05:00",
   "t": "Incendio consume vivienda en la Supermanzana 73 de Cancún durante la Navidad",
   "p": "Supermanzana 73 de Cancún durante la Navidad",
@@ -179,6 +237,10 @@
    {
     "n": "DePeso",
     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlF6d0F6MHhjeF9UTXhPRFBNWGdGY3RIdXgwUkhsVUx3YnA4ZElqR2l1c08xeDZUNk1WdzBESUdrOHJOVXNyNnVpeDFVVzRWNlJMTmlRWS1kS29fZk5IVmMtQ3ZOVWlFMlFZRkhWYlhrNl94WkI2ODdZQ19jUEN0OHFNdHZlZUlVV2Rub1JVRDZoMWNVelo0cU5iZHIyQk96bHFpekhB?oc=5"
+   },
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlZwYVIzeG9VWEZvNUNwLUY1VEF5THo2WVVoM2dtaW5SME40VjJ3c0swcjRCZEFhTkRMZUxIM2QxR3dlMjY4MG0ya0ZqMl9UVVY4aC12TURZc2gwNWllTWJNbGhQVk8yZzNJZDRDemFrOFN5LUw5YVdCYVMtRmRQQ0FoMUsteXltQUc1WHZxT0NaZTh1WTd6NXdUdw?oc=5"
    }
   ],
   "creado": "2026-12-25T22:44:09Z",
@@ -274,6 +336,64 @@
   "creado": "2026-12-25T22:44:09Z",
   "metodo": "reglas",
   "id": "2026-12-25_cancun-4"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-05:00",
+  "t": "Navidad accidentada; vuelca automóvil en calles de Bacalar",
+  "p": "Bacalar",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOElnSGZFOGMwaHVKdDNXNWJFRUE1UlpTdHIyRjF5Wm5FdTlCUHpNRUxIa2dsX2RzYVFRV2JwWk1zQ1RoSjNFSUZ6QVZUY3JYRUJILTJaV2xDdnlBWHJ5WUthSk9JSElZajlBVzFqT2s3ZjQtMWJBZ1ByV0J3MXZHVk13bGEwa0tUMEFhUUUtYURzZ0ZQNm5RQ1ZFWEMxSm41RzNn?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T02:53:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_bacalar"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-05:00",
+  "t": "Balón de fútbol provoca accidente de motocicleta en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWlfYnZGcXBMbWpVNjB5NXY2eWZrS2xKV21aTmhHbTJmbXloa3RlS2tlZ1RNeWFFNnc0VUFNbllVSHhiMTlvSmRlRWJrdGdDNjI3ckhBQ3lXaF91Y3FlekRfN3lOZlRlZGdmSzhsSTNYdWF4WGhQeW5IcHZaUnM0WjBVVjNCYzVoQmhJOW9Jdm13VEZ6ZTlPZFZlQmhFcHBZM0E?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRVYwMlliSzB5czB2R2hUS3VvMjZqeC1NdWE0SlNqdnBmMmRQNWpnNzJqeHFEMkZlYXQ0TEw2bnlvMWFSUVNqU2pTUE5QX3RwbW5TMV9mY2pDMnpBR2hPdE5NcmdOa2QwREJuYU85VlExTFBCdDZJbE1fN0tweFBNcE9GeE8zTVgxT0hUTUtlTWxOUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T02:53:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_chetumal-2"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-05:00",
+  "t": "Camión recolector provoca choque y deja daños materiales en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa083ZmpDQ1JNS3lwb2QtRmFOeHEzbUUzNklPRHJWZW5HQTM5b3hGR1hYcHIzYjgxLTYzekdPc0tKUmNOMU9NSG5sd2VwLTJ6XzU0RDV6cWhMTzVDQlJITEhIV0s3a25DMEU3MEgtR1k1bG8yajRhc3NDUlBTQUdmYzBoUmh2c21oMzVWNXNlSGZIX2cxTWJ0VmlXdzVTZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T02:53:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_chetumal-3"
  },
  {
   "d": "2026-12-24",
