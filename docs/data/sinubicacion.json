@@ -1,5 +1,24 @@
 [
  {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Choque entre Chevy y motociclista en la avenida Felipe Carrillo Puerto en Mérida, Yucatán.",
+  "p": "Avenida Felipe Carrillo Puerto",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ0l6a0lNM1ViWlBwMzNTbktKeVRsWGktaklVd1J1M1dQWmFmTjhCR1JVSjJISXpQdGl2ZXNweGJwSnVUSHUyNm9IbWdpVHA4b2dqZzd3MWlOWVd3YWRPOEE3eDJ0S0VKV2JyV3FDWF9RdXVXM19MWkhJaWJLSEF0LXk4UlppWWt4SDR5OTJSLTJXWk5ZMUdhVDY3M3ZiSWN4RGFVdXJUZWFTUUNUbTlLZlFZenl4ZF9ERVdGdWVuUGRQdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T09:42:52Z",
+  "metodo": "reglas",
+  "clave_lugar": "felipe carrillo puerto",
+  "id": "2026-12-26_avenida-felipe-carrillo-puerto"
+ },
+ {
   "d": "2026-12-25",
   "h": "",
   "ts": "2026-12-25T12:00:00-06:00",
@@ -178,6 +197,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXVCaHJ2c1ZkZS02NVBGUFNaTHFDVXRqZXV1N0NwZlR0Y3Q4QjgtZFROajJoMTFPUExNMlVvWld0Y3ZhUi1ta01QQzFPenZFYmVXOUJJcW5VS283YUJUZWgyNGg4ZG1kY0FzQ2NWN3VaNzFscU4wVHAxa0lNZFpidWF2WnRWdmljUFNxRlpYUnpPRnpzNl85SE9xVm9DdzIzVEE5TzRNOU96NWh5ZncwSmxGcnNRMzJYUXRfMDUzTUjSAcYBQVVfeXFMT2tYSV9RYWlHYzV1RU51UGZkLUNxbkhndEhqX2o2dldpczBmY2daeUlodVJ0bElfSHhOZWUtc1MzNzlvdk1FYmY5VEZLYUhmYTBxTlJhWllRNThFR3hVcXVOLVFnVG1PZ3N0US1lNzJwNElCd3NYV1Nud1RhTlVidjhYa2RJNkVXdWttZ0F6ek1Ba3B4MTNORy1GUW5ZbnJsSmFpSUxvekhrSTdWR1FmM09XcF9QQnZsZVI1RG9VTWNCNWFuREhB?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZU9NVDdubFdHQ3lPQWlEaEgxWkxSYjM0X2IwcmVMV0ZDTDVjMzYtQ1Nwb2VjOHpFT2RjODExekpjdjlXTzFkalhOVzI0M1lpX0xUbXMxLXRWTThZalcyamlnalY1YkFQSjBCd3ExRFZmNUJJOXF4eFdEQWhoS1dHSVdkRDRDSm5kQ2F2ck56RWJPZ0NJUEFnbi1saVhfSTZjOUpKSDhORElmVTdrZVlQeUN5dDQ1aks5dzl3Q1hPSXNBZw?oc=5"
    }
   ],
   "creado": "2026-12-26T02:53:06Z",
@@ -201,6 +224,60 @@
   "creado": "2026-12-26T02:53:06Z",
   "metodo": "reglas",
   "id": "2026-12-25_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Conafor reporta un incendio forestal activo en Campeche en su monitoreo del 25 de diciembre",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRW5nZ3poZ3E1UWd3blBxUmZBcU1YZjUxQXY4WWktelA3UUQyMERqY2c3eW0tdld6MUZrT04tcVB2bTRQbFozVFFDMW0yYVRhdmNzNlZSMGdoazYwSEhQTTJqQjl2SE9SRkY1eGp6Y3l5OUNWQ0ZYb0ZVdzNkSjdHZEpvdWpfLUJ0RG9weF9FOE9VWFFxX2RfZVl2UDAtUjhFQmROTVdLYndNNW53X3dDbTFJZi1WcGhkMUZGMnBTeWtfQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T09:42:52Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_campeche"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Maniobró para evitar su propio choque y terminó estrellado sobre la Mérda 2000; el responsable huyó (Video)",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbnNfNzFTdGJ1MkFDZzZST0NRckFGU1A1NGtEd1JFNl9HclhSdlpRNllMLXFVUWdFckNfQmtHQlhBY2YtWmN2ZHVRVXVUM0N2QWU0dU9QV25iNlR5SFNSc1NnTVJjLWJ0SXpMWGpfeVRfdzljMS15LTlMWEFtVHNBeFFpSHdrTTl6ZG50YUtVS2FTbV9COE1yd01XZnlBczRoMmQwYjhtaEl5MWFkS3AzQ0NlNXpkc3FrMGN5ODREcXNIek1icThucFI5Z0NjZUNQai16OGNFRUpZOE9HT3c?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T09:42:52Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_maniobro-para-evitar-su-propio-choque-y-termino"
+ },
+ {
+  "d": "2026-12-25",
+  "h": "",
+  "ts": "2026-12-25T12:00:00-06:00",
+  "t": "Así fue como el tráiler se llevó una señalética enorme del periférico de mérida; usuaria lo captó en video",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2c5TXhkOUE2bzY4TkpaOHpabkxNOUlYV0tqZ2swRVZTOXRXUnZ4anI0VmZfaFdOSGJTeGFJelNZME1HakVCSnN5YzNLWTAwVWdaLU9FWldRVVBPUkNQemV5WmMwdUVUUmF2NVQwdkd3Ym9wVUJ3QVFQdC1JSXpiNGJMQVdOdVFwYXhGLWw2UlZ2T3BnMGl3d1lmTnZnNUhlWF94aXhvMnBkVEJ6SEtzeGhzZkU2SkpWbHh0ajR6WEtLZFQ0ZDdvOUVZOFZ1TldBNzhaSExYLW1mM1RVQ2Qw?oc=5"
+   }
+  ],
+  "creado": "2026-12-26T09:42:52Z",
+  "metodo": "reglas",
+  "id": "2026-12-25_merida-2"
  },
  {
   "d": "2026-12-25",
