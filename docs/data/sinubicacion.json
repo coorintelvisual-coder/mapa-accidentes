@@ -353,6 +353,137 @@
  {
   "d": "2026-12-26",
   "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Taxi choca por alcance contra automóvil particular en la avenida Cuatro Carriles de Ciudad del Carmen",
+  "p": "Avenida Cuatro Carriles, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGpEaWhuZk9ySm0yLUNoazBjTklQdnhtaWdmbjViNzlzbVJ6MlFQZVNYSFlkWlZDMW5PU2pLT3MyTjAyUFFmQWJnQVlybG14T3lobTdzRGpJN0xnNl90Z3FqS1ZvRXJDRVp6dVZpNmpuUFIxU0tnbHlVcS1lUHZZR0ZaTE15SHg5dXBoZEtpUkw1aDJHRlVNUUYwc1lXalVZV3UybVVsX2lZVkxJRlJzNl9sbVBxcWtRM3NMOFo2R0ZzUQ?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVU5SF9fV3NXdUJ1Tk5RUWpGblVfUkJZZHN3dU1Qa0gzRzdlQ0VrR2FGTzZNd2M4bGRyWkstUXN1YVc2cUVfVkZRN2NOVUlyS3JrcnRkb2dGMmktOGJ3Y05fdGVCOV9qR01MZlliM0JWQk1xbHVjU3c3M0FlanZaWE42QmR1YnozeHpQdnVxWnBhOHhkMzZMN25WOHBxdDgzWUFReGs1d255TkRLZVhEUXp6S3dPdTQyR3kxUFZhc3dHa1dENlFJaGJn0gHPAUFVX3lxTE15V01qZGNTUnByVEdobXNJMTcyZ0IxMHM4VUgyNG5kNHZuUUZYbENhc3JvZ2RZaWNEcmRMLUwtR3lTM0libVVBVUdnTHV1eWRiVWRKYzQtRDZxOWZiRDFMTDZkbWotLW1xSHJJam1OdzZjSXVUSElMZUtxUkRtVGNlS2luQTFuX3Z6RDlSYjQyUXRUczJObWNmY0taVU81Wjh6bFBPcEQ1OGRRdGVlSGtTQmZXemFGN2h5MU5yTW01bHFDTkpIYk1ZSHVZQzBGTQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "clave_lugar": "cuatro carriles",
+  "id": "2026-12-26_avenida-cuatro-carriles-ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Lo procesan por accidente en Tizimín y sigue en prisión por delitos de lesiones",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN29ndGJqRzVBNUMyck5DWnN3RElTa0lPTVJiRmhGVDhaWmRTU0g2MVh6N1YxRHB2V3BtQ1Jianh6YmRnd212SDBwa21pTkx6ZV85dFQyeTdwc2pzX3VmajNFaklUME1sVEx0ellldzhzYmhjd2JxR1V4ZzBZdUFXcXBJdmJZOGZ0RHMxRjhTMmo5a2pEZ0t4MTZTMjFWOHFCeGNNZVk5VDBjQmtrMW50Z0M0OHhKMWhvNmxybnNwNy1sMDBWZEQ1cw?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_tizimin-3"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "¡Adiós al adorno de la temporada! Un incendio consumió por completo el árbol navideño en Komchén, generando mo",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MQnZySElTTXZBYVlmR3p1eDRhNmhta2w3RTE4T0hyNDBSdndVc3p3MGZrY2Y5NjRsZVZwYThudVNKSXRkbTV3ZlF5VEJQQzVOUWVpYUl3?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_merida-6"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Volcadura en Campeche deja a un conductor atrapado y dos personas lesionadas",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3dmRlFrYzkzcFhnMGJDdmt4ZTAxWFJpTFFqeUR6VlVmQmttV3YxN1VjQVdKR0tFa3J6eHk1a3ZRWElFdFJzUjFhZm9JakFzb25QZlVFSF8tcjVlb2hLT2NvSlo2c083TDBiMWM0anJRLTlkSFRtX3NYaTlUQ3Q0dnZkbEl1YWFQNFBNWTRtVnF6aFh2bVFoTjZzRDhFZkk0azhkYUVjcjdGZll2OURyZ19DaTNjQdIBuwFBVV95cUxPcUx5U1dOd0VwWWcyMFJYZm8wYkN4R1Atcl91TzRock5OSUtoRm9uWnRjMnRXYWg5SFNVazJMbS00cktjXy1DYzNKeUhTdlhUWWJxanNadDJsZDZqamFveTU2emdZRWJVejJCVERmRTZDQ0NEVG1rSzJIdnZPQnhUeVJYdWlvYnVtUnpjemRkMzRXeU5WMUxSY0J6cElhX0JQLWYzS2ktaFlqV2duakZpU3F2X3ZhX21lenVv?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_campeche-3"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "¿Aluxes? Tráileros viven experiencia paranormal en plena carretera en la Mérida - Cancún (Video)",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWXlfYmIwaWtFSmpITEdiZzljbkJVY0c5OU5tYW9LRVpRSUJtOXBkTlRKVFNVMlMwaWxrcVlGX3BicWgwWl9zeUxpbmJiM0NfZGxjLW1WNHh4Wi1VRjRBcnQwLWZrM01GTFZna25zQkVBREx6UHdhc1Rra0V5Ynl6a2N6RjJ6VlMya1FIQlpPVUpuSVJoQTg1ZVk4eGlzRTNMeU5TVU5wTnl1RW95d1I0WEpYTjhZeGJ6VHB5a2lmbm1fb3MwR1JCTnNIOA?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_merida-7"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Auto termina dentro de una hondonada tras aparatoso accidente en terreno particular",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclRIRzQySjRWOEJUeWo2M3VtWnFYeHRtVEkzaDQ4OEVwME5mRXV3RTVwOXl4VzFtSzg0X0NZenYzTXFJNExiTGxBUWtZemdNUXgzaTFLd244UTlkSGVtdnNKU1FISWlZLU1HRGR3MFBMdTZDM2FVVm5ac050djhtNzV3QnkwU2gtWkMwNnRyQ3FPbGFnWEtoUFJpT0ZKTGJRMW9MOHpfQW1aWkJPa1ZtaW5UdUhqaVZfZ0MzcmV3dVI1UQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_auto-termina-dentro-de-una-hondonada-tras-aparat"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Aparente explotación laboral infantil en el Ayuntamiento de Kanasín",
+  "p": "Kanasin",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTExPTGpTQ3BkblpyUEtzQWVKOGd4cTRiSmttNmstRzNDT1RROWxSOGx2MThjQUtaU1Q4OVdRaGZ5dHRQMkJ4WC14dlZxdXdfM0RHSmdVYXZyT1JVSnRhbjlvUDQ2SUpYX0JzcE9RZjdZVm42Ri03RFpUS3Fhc1BrZUpCTHB3eEQwUHM2Z0d2dE1MY0xq?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T07:00:15Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_kanasin"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
   "ts": "2026-12-26T12:00:00-05:00",
   "t": "Incendio Moviliza a Bomberos en la Colonia Magisterial de Bacalar; Fuego Inició por un Guisandero de Plástico",
   "p": "Colonia Magisterial, Bacalar",
@@ -381,6 +512,10 @@
    {
     "n": "Diario CAMBIO22",
     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1g4dUtiaXREa2RNX1BPSjdhQ3IzQktDTlI0MjlUUVBXekppTXBpSlJkS2hYTHd4UHpCSmhld05MdnVDT1ZqOXJpc1ptajFhQ01pX0oyTjVaS0prNVo5RmNRRTNXZk11V0ZNWkJQcFVNenlEVVMwdkN2YXE1X1dyUjRjdG1WNHZGWEFFRFpVNEdMNzRzS1V4ZkR2SmFpOFdfTUpnSEZEOUFaVkRQdTE2endfY2tSRU51bzktbE4yYzhzTm1RNi1JZmpnS1FOY29mSVE?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcW9sakw4OWpTb3hzVzRod01HLU1rQnhsdnRpQmttd2lCeDBuN2Y3NDdMTmVDeXk5MVpqRmZ1MFh6S2t4UTFUa3ZZdWpYTzVZNktVZ2diQ0hjeUJLcVNRdUJGOU44Z0kxSFNjU25qRUlhLTJZOE5GdGhfX1N4Mll2eWpTWmJwV2dpZzlub2ExUU5odUhndXdV?oc=5"
    }
   ],
   "creado": "2026-12-26T16:13:59Z",
@@ -404,6 +539,14 @@
    {
     "n": "La Revista Peninsular",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXp5WXl3X2VfLVY2aU53TE9LYnJBNUU0azZlWVB1QmdEblhQSVJDQ0lQeFA5cERDX2Ztc1JIY0NqSUMzYTZlYkVNQXNQVWVmX1gwTEtURVVmSDZYVTN1Z19KeVJLRmgxbVhUcnBWcUhLbHRjT1A2R1ZGd3dLQ3NQNlpPTnhfLUNSb0VUeTIyclRlWlNsZm42RjY1T3JST3BKcEhZeW9ZbnFBa1V0elo0cDdnUXRWcHI4MDR2WDRFRkUxQQ?oc=5"
+   },
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb2xSd09BTmI1R05mUDNBNl9iTDRRR0szcUpMeHlQTXQ5M3NpTkgwVng2TnRqZ2JQdkozbzJ4U2FtQnhweGRFYWZDdTRjTDJSM3lVak5qVktqQ0ZQczU1OC15ZDR0MHFONk0wekpZbDM1VnRmMUVNanBNWFZ3b2VXWllrY2hxa0RPWjlLRjJDMXdEeHd2b013TWdoQU5lN0RLbmc?oc=5"
+   },
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkZZX0N3NmFjQmpsYktTQ2M4bjI4emtWZ3J6OEF4SDlGQUczLVkzX1JaUWlFTXdzdWN6TU1nR0Y3UHFyR0Q4MFRmOFg3TVB3bzRkR3pYVTMxQXN2QVljdUlJd1BzdVBQbHhxX3NtZWZzdVdpa1NiOENoUkpZSWNhY3FSU0VTeEhZaFNWTnNhWElXcVRLS2U2NHpR?oc=5"
    }
   ],
   "creado": "2026-12-26T20:45:53Z",
@@ -506,6 +649,14 @@
    {
     "n": "Noticaribe",
     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUUloU3NVSDdqQjBkMFB5ZzltdmJOak5YRUlwNndNMlUyTTNPVkphdlZLb1hYLUdTZEQyLVo4aUVWR2tQZ2FYaVk5empWNktBSWxZbFNnZ0gtb3FfZzE2bjJFczZtVmR5a1RGeXFEa2hIbEpQbGllODZLZkJhQ3hvYi16V01mZjRSWnZUZDZaY0dHRGEtM2pHb0t4Nl8tSFZDc3ZsS3Y1VGFyU0V5Qk9jVTQ4djVFZ05YTzhwcW9CWkFyWHE2eVJmN0ZQaE1uUQ?oc=5"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0NDBDZWt5MDJaaWNjdFBPYkV2N2xMWDBZTEdVTVZoQXJMY21BSzZKWlFJU21yT1M0UlpxUjcxU2RSUjlsZXlqZm1qVzJMM1BCd1g2SzlWSHRCZm5lSmFSb0w4UW5VTzdZN3dkeXFkOVY3YWx3NWhF0gF_QVVfeXFMUHJGeTJ3eDZETXBTUGFYenRvdFNiajJCVzR1bll6djZkeU9Sak5BRDBLWUNNZDRJRm9NdDRiTERFelRPZkdrYnE1ckpOVEVmMGJEZkM1eFNyRkRscVBuNEd3X2dXMlktV3RYTFNqakZJUU8wMnBrT3JVYjZDMlBOQQ?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2ZHTXR0NlM2TFRlM3o1MlVDQjl3WVdESjhLS2tlaGwzY05rQTVVQTkwUk5HODNtZUxUT2NZa1lPWFBpbFgybzYxRUJFMktjcFN6YldIYjJSckt6czdMcGwyQVV2cDdaTkU2bUR4S3pOLUFRZlAtY1ByTXUtUUFLYmticEJ6R2tQSjJXMnMtZ1BmZGNZWk1KYURrTUNyYXZxdXg1bnJLZjRfZFBldXBxWjczSURuTDBvYTZuUUJaaC1tdw?oc=5"
    }
   ],
   "creado": "2026-12-27T00:33:51Z",
@@ -583,6 +734,10 @@
    {
     "n": "El Diario Venezuela",
     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MzIyWDN0V0tWYkJVUHg2TGxxbmQ4MEtjYWxINk1BNlRzSjVzRkF6TUlxcGdieVB3cFAwa3pPNUhBdGhPTFBQMWJuUllWeUljRjQ3a2Z5c2praV9xSVg1MGhmLWQ3SzlEMmowanNuNF9xZzA?oc=5"
+   },
+   {
+    "n": "Yvke Mundial",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnhTME9yaG5zV3VUZlF2S3JfaUJMVmxILWJVNFJjSmRZQTFWV1ZKeTZYMkJZTGJQTlFaUGkwUy1BeFFkRnRLSlREVGU5S2ZZVkstOFlweW55dDlHTURDZW5ZOTRaQk9WYkZIMjYzQUlIaU1GR09BUlhsTTc1RUhkcnlCaklYdDhpYzJka1J0WVZLSWE1WkpxUDBfQWxCZVgtOEhkN3V6dUI5OTF5?oc=5"
    }
   ],
   "creado": "2026-12-25T17:37:14Z",
