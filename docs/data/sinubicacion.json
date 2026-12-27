@@ -39,6 +39,14 @@
    {
     "n": "Confirmado",
     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHpiQlVQVzl5YTMwNkdCMkVuQ1YyakNwTDVEY1hkZGJvdGx0MkxXNTYwTXFXZnJfOU5iNVE2ekF5YV9uNFVvUUVxbGx3cXpJVWl0dWJIYm9lbURaV3o0RTBNdDZpOEM3Y0Jsa3BDTmJ6cVEyWk9qNS1qVkdJZzJSWmctVXBqMkI0elBPakVZcEc0UXM0N0d2OE5ZT1dVdndCREwtVEdVT25UbWRmWU8xTXR5T2QyQkd0NWhvaWRuaTRLWVg1MmlhVHd5VUc?oc=5"
+   },
+   {
+    "n": "Extra News Mundo",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RmRHZnVuNkVNWHVFbHFmM1lIRlZoU0o3N25fNUFCSTNXZjhwQzBoZmxfMEZtcVA1M242czJIWFpyN0pDd1pTYkVad1VZTWhOOWJQUTJxVGdwOTRDbUhjNzk3QzY3LU50S1NNTEw5R1lOcVFMT1E?oc=5"
+   },
+   {
+    "n": "Ciudad Valencia",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBreUlnUVh2ZGJPQU5MVDlRLS1zc2NKdWVYc2NndzQ4Y3hsb0NaRDVsZFVkS1dod3dDOWJzcEdNRjVXWHp1QUIzOWFyOTR3ZUZuNmRKa3Vob1d4NTdWdEI3a1NUWmdfbllfVG4yaWlTQTRQWXA4?oc=5"
    }
   ],
   "creado": "2026-12-27T14:24:22Z",
@@ -140,6 +148,153 @@
  {
   "d": "2026-12-27",
   "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Dos motociclistas sufren accidente en el entronque de Moquel, Champotón",
+  "p": "Carretera Champotón-Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/27/dos-motociclistas-sufren-accidente-entronque-moquel-champoton-2.html"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "clave_lugar": "champoton campeche",
+  "id": "2026-12-27_carretera-champoton-campeche"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Taxista y pasajera adulta mayor quedan involucrados en volcadura sobre la Costera de Campeche",
+  "p": "Avenida Costera del Golfo, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/27/taxista-pasajera-adulta-mayor-quedan-involucrados-volcadura-costera-campeche-2.html"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "clave_lugar": "costera golfo",
+  "id": "2026-12-27_avenida-costera-del-golfo-campeche"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Yucatán: tras discutir con su pareja, pierde el control y sufre espectacular accidente",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUN0NlU5QXIxelZGRndPQmh4czdTdTNZZ2dZSkNadDh2a05OS0lzN3VrazFwemw5S2tCQTE2X0NyTGQxaWljU0tkWXNncW9ZTlF5ZUhtUEJIQnlCRWRYaEFhU0Z5S1hRLXpzVXNVZGE1aUtZTTdIUzU2bWdGT3ZNWDYwcjFxc29yT3ZEUjU4SlNsZkt4UmkzWDFzd3NQeHZVQ015YXdUdkQ5S0tNX1lzM3lCd094WDQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_yucatan-tras-discutir-con-su-pareja-pierde-el-co"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Barda de piedra en riesgo de desplomarse preocupa a vecinos de Dzitbalché, Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXdib19vRzRxNXdDX01RT2lFd1RTOUhuV1BDcVBIRGpQbWVaajNaLXNNVXJqY1E2bFF6NGVFMzU2bjN6dlRHQnA1SlB5OVcyc3VhMDFlRjV5ejhFWTRJRHNHdXRvTGg5amV1TDJrN29QS2F5WHlBNTgxS3lOa3ZUVTU3R0tyY2Nnd1ctWWZPWk1ZUTA3VndNdFByWTFaREppS3YzVWNLSE1BNHlBVFNtYzB6NmQ0akNPRzBv0gHAAUFVX3lxTE55R0lEbXN3RXk0RlFYUjQwRFlrVllXMjRIR3NQQTVNU1BGSWppRHdWZDU0TmZHcUs1cXp1QlVzQnltR3g1cC15X0JUckwwV0Z1MW1BcmpiNEZMek1jaUtkUVNjbWxKdEwzSW1tY29iM2hXSFJxQUxKbktoYS1mSWhfdUtDc1NwcE1iM3hVdFA5RkN1U3F2VW5odHphRTg3TEZZd2h6bTVBOTZFR003ZW1UUHQybFltNkRWVklQNTVxaw?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_campeche"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Controlan en su totalidad incendio forestal en el municipio Rivas Dávila de Mérida - Venezolana de Televisión",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Howl.link",
+    "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwdktzUWMydHludDVNUnNiQ1M4YUdKLTJuZUU0aEJ1NzQ1elZTRUtPR3R6YXp2UmNLVldJ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_merida-4"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Autobús turístico sorprende en sentido contrario y colisiona con camioneta en Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckRqemk2UUh0THlEZlBUSnpjS3FJV2Y5Nkd3blBHaW5tbXZ3OVROejJVZ1FGMUxMNW1INkVsdldkOXpIYnZ1SURWTFNiTWpaOU9qdGMtcno2S0VvV0pMYkRORHZtSkNKVEM0aVJELUlmNTlzdG1sMzdHNDYxSi1qbzNwR1VqUy1ycDF3cUxnY0kzcTZ6U0lvbDF6eUFaZW5xcy1EVUtBUGl6QmNSRWozQ0xmTkNBTXZaQTB0bEoydUROVmR1ZlpDdlVVcmdsSjRlYUxmeGRCNzA5SUs00gHiAUFVX3lxTE9hNGloZnRObF9KV3NoQ252ZTdaLUZrd3NWVGxOOWpGZF94TmhIYWxpN19NNW5YVGRpRndUajdEanc2S01fRzQ1SjdsT2RJY0hmZWxkd1Jqcm1MT3pTald6TUJ2a3hhaTNxVVptRVZkcUhsMVRmSGdab21taFU4MHd3ZXFBMVBtcUVVV3hpclM2d2gwcFM0NGtWbVlDSDZ4a3BvUjZVNTdaWUhfbkgzTEFTbERTem9sdlFxUGJwZGsyMlVSSzdubldoN05ZS05kWGFJcFRpVnJMZkFSN1dnMl94clE?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Discutía con su pareja dentro del auto y terminó CHOCANDO contra una pollería en Dzidzantún",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeVpiYWtYVjZuQXBWNWxRbmszRW5pUlMyaUhnZWxfbUxRcTd0WGZjQTBXUFZzSTNGamoxakw0REs1cTlDSk45Y1VtLVhaNGFheWs0bHdZa3owQTV6R1lJR2toWmpEWm1TTEdXNjduY3ZHVkdwSE9YOG0zcEN5dkt4akRpVWlxZU44TzZZbW9kLWVUMEg2QkdDM0VVaVVMR2Zscm83SzRCeVN6dXlyMHFPX2xoRlRaTHZucG1QMV9TZFJMcHZUUjVuanYtd2Y?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_discutia-con-su-pareja-dentro-del-auto-y-termino"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Incendio de Refrigerador Moviliza a Vecinos y Bomberos en la Colonia Emiliano Zapata Oriente de Mérida",
+  "p": "Colonia Emiliano Zapata Oriente, Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUx1OWFNVEh4aVZTMTJvRjMwUk5hTXZpRzJPeE8tRk5NQV83R1ZyWG1iMWt0dExrU2lMci10T091R0FTTG04T21HSHlJWGlWWEx0eElZVEg2ZjhoeW1WRlp2dmhNUG5sZURScDVQeTREV2hody1tUEdONE1DSjRNNV9VTEg2TUM1ajRQVHp0UVdvTnYxeUgwWGk0QXRheTRWLWZTdVJSemZGTzRveGQ0QlM1b3haSTN5c3R4eEdTMmlFa3ZUVm9fTQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "clave_lugar": "emiliano zapata oriente",
+  "id": "2026-12-27_colonia-emiliano-zapata-oriente-merida"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
   "ts": "2026-12-27T12:00:00-05:00",
   "t": "Vuelca tras choque en Cancún",
   "p": "Cancún",
@@ -157,6 +312,14 @@
    {
     "n": "DePeso",
     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEtmTEZCWW92Ml8xcWtxa0dqa3VuckN6ejRxYnl6Z1dmbTV2VnduMzJGUld6VklDbDByREZ5emdVNHNSVnJTVzhsQklHakktdnRkRlIwT0lDSTlqaTZtMDV1QVNmWU1vOTh3cVFQM2pTRWEzb2NBRVRmTXdONHV2NWlrOGZHS1BwOVE3Zk9sX2VoYlprZEVIa2JrcnZLUnh4RlFsYjJNdw?oc=5"
+   },
+   {
+    "n": "TV Azteca Veracruz",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXBVZnYzcUdMMHBabHhCbnl3UnQ5bUQ1QlFGUlFSWlotMGpwakFzYnZYY2NXeUt2cGp0dy1NQ3VZSy15dWhvbGc4TDZxeHZkNDVnSG1SSnFjbWV1NWJTOU5lakZZcWlRYTlBemQ2U3JwY2hCclBpV2l1ME40c0Nsb0xmNVdxMTQ5cFhMNGtwcEV2ZUZXZGtCNGRTdUc0bi1Sb214UGt4MFJxY28?oc=5"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGc2aDNDOXduWW9KWWZ4eEFfWUxHcjZlR1gyNVUyT01QQUNnZVFmUk90dWlsNGFRV3Fjd3lNR3BjMTNLalc1TUVWMFM4QlFiV1F0YlhheVJxSzVFdXNCX3lGVV9MYmhVWkZuWDB0RUhLSkN4dGtRd3N5WVE5XzN4T3QtZ1NqenR5LXQ3SDNTcDJ0XzFYbGVTdkFvNVowalpKeWVtZXpWemY2TEFuaVFMVmFpSzZuVTRLV2w0?oc=5"
    }
   ],
   "creado": "2026-12-27T14:24:22Z",
@@ -199,6 +362,24 @@
   "metodo": "reglas",
   "clave_lugar": "supermanzana 103 dana dos autos",
   "id": "2026-12-27_supermanzana-103-dana-dos-autos"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-05:00",
+  "t": "Motociclista muere tras chocar contra autobús Del Valle en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2JUdTZwTlh1SU1OelhDbmFIWEVZdlZOVjhoOU9jSHQ5N2tVTEY2N0kzaTlVVW5GOEhVM3d4TVJTVjNRd1Q2bmdlMDdHZmFFRENIM3duQ1U2ZmFMM2ZEbzFWUnN2eUo3QkxzaG9ZaUtyVnJpd0oxYzJFRzdzRlpMZHhEVk8tamxrX3E2R2syLWZuTmp2dy1wdHloODlZUGkyaXE5NGp6YlhpQ0pDX1JKYVZWVUxEQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_playa-del-carmen"
  },
  {
   "d": "2026-12-26",
@@ -364,6 +545,10 @@
    {
     "n": "El Impulso",
     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORF9oeEthSC1MQTRlR0Fmc1QtdnE4STBMOU9HZnRoU3JiMlQtNWNzSUlTTVBJU01lSTMyQ3BhYVIwQkxhRVpmWHh0b1hZSVJTRV9fUTJUU1V2dFlyRE1FU1F1djZwb1J5MmY4SGtLaFFTQldkeHl3ZDQybnVZY3BVcGdmM0FQZkFzNHFhZ3dxNlNDWTNLeVdxQlhZN1ZwdlZwekxDN1lBWUpQUmRxTlQzbGxQRzFsOU42V0J3bkpGc29pMGh0SGJhNk5XWDBwQ1N6U3g4RFZCbkZLenc1STBxdlZfNVg?oc=5"
+   },
+   {
+    "n": "La iguana TV",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZUN2VkdhMkE3R25yMENhbnNDTmFOQ2tRd3RxVDE0bkttUWZzOU4yeDlhOERYUEVROTg1NmJSc2lBRnY5VzRDdzVyZm5xZWtOUmRqSFVrSVYtNjNmYllzaHV6RVduU3RGSDZjZUJGSmhxZHE1R1V5MXV0al9oQjQ?oc=5"
    }
   ],
   "creado": "2026-12-26T20:45:53Z",

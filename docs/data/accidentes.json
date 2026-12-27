@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Muere conductor de una Toyota Hilux en volcadura sobre la Héroe de Nacozari, Campeche",
+  "p": "Avenida Héroe de Nacozari, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/27/muere-conductor-toyota-hilux-volcadura-heroe-nacozari-campeche-2.html"
+   }
+  ],
+  "creado": "2026-12-27T23:41:19Z",
+  "metodo": "reglas",
+  "clave_lugar": "heroe nacozari",
+  "id": "2026-12-27_avenida-heroe-de-nacozari-campeche",
+  "lat": 19.793095,
+  "lon": -90.502182,
+  "pr": "tramo",
+  "sev": "fatal"
+ },
+ {
   "d": "2026-12-26",
   "h": "",
   "ts": "2026-12-26T12:00:00-06:00",
