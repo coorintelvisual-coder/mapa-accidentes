@@ -1,5 +1,45 @@
 [
  {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Reportan extinción de incendio forestal que afectó páramos entre Mérida y Táchira",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Runrun.es",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3U3SjhWZW1mV1d1RXlKbTNzN1NNVXlpMnZEdnpJZGZjOFJCc2J4Z19sNVlaY2tMMTl1S0ZQMXFNMF9aajFUXzFXTTdkdUFLWC1UREZJaC1GMGxJQ2FkRVo3UW5JWUFTQUI2QlAtTHR5eHpoUE1leXYyRVVfV3k1TDhPQk9PTlRaTVdvYjBjVnlmendCNlpoaUZDTXhFa3E0dnM3V2VIY3g3by1KdjVTekU4Q0Eyd1E?oc=5"
+   },
+   {
+    "n": "Curadas",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40dE53Nmc3RW1jc2FRTFVGaWpLamx2NktoSHMtd1ZVbGdLTGlpc1JuVTNpS0lxYVNzeWFmbk1ELWNwOXFpN1IwR2Nfa2pTMWxCV1Rqc1JIV2traXNBN1h0OG5nZlFIVXZBR3VfMklkUkhlSjkySFUyaTM1bUpiQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T14:24:22Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_merida"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-05:00",
+  "t": "Vuelca tras choque en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hYi00R1NIa2pqRV9ydUtlUFVyQ09IdFhVZzlmLTJvbUlaZk9RdHFUS0Zoc0FxampLVmgyUGlWUVZBSE1LZjZhN1JuQXFaVm5PMXVfcGtxbGY4eko3QjZWYWFNa1JyZ9IBbkFVX3lxTE5Qcnd1OU10N3lpeFNoNm1VVm1TZUxCU254SjQ4Tk80d2xDTzJnTjVERUY2OXJWRjhBOTlsc3FLZmJ5UmJaVlZXdFVRNmZ0dXc2M0htcjlNQ0VHa0JLdWtMQThtR2x5SWJxWlF2U3hB?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T14:24:22Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_cancun"
+ },
+ {
   "d": "2026-12-26",
   "h": "",
   "ts": "2026-12-26T12:00:00-06:00",
@@ -236,6 +276,10 @@
    {
     "n": "La Revista Peninsular",
     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWlaakJ1MDN4YTVEUXRGVWlDVUpjQzFNUkpBbDBTQy1yMjhwT1RxdHZ5cnRyUjVjeDBSS2xhdldFUXVfbWJVdFJkLTNiYUI4WnlyTnZENXpGaU1KMVFueTRhcG5INDFQOW1LU1prSFgtSHdZMnhudVI3MkRZWVllRDJwYkFSRlhUejY1ZVlUWTlobVJQc192RFZlWG54RTdGSTNOTUlvRmlCdWlBa2c?oc=5"
+   },
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXVRaW5xa1VxN2gxZWxjODhVaE9Sa25HekxzMFhtVTdmd0t4TVFnaVNjek1BTjRQbzBQZGx6OGhveURKTk5ZckFXRjRzbGpLeWZ0UVJOMHUtTWpUa3A5Q2tqcm4zb0NaMHFpWUlzUWYzb2phZGpfS0RENmJUaWw5cTJlSENiVkVVRVlWMG5naHEyeFlJanQwQnItOWN5YjhEVGRDVWZIS19XYnkyVDFpODd3TmhoaEU?oc=5"
    }
   ],
   "creado": "2026-12-27T00:33:51Z",
