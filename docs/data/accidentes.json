@@ -25,6 +25,29 @@
  {
   "d": "2026-12-26",
   "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Detienen a dos motociclistas en presunto estado de ebriedad en Champotón",
+  "p": "Avenida Echeverría, Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/26/detienen-dos-motociclistas-presunto-estado-ebriedad-champoton.html"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "echeverria",
+  "id": "2026-12-26_avenida-echeverria-champoton",
+  "lat": 19.336108,
+  "lon": -90.731122,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
   "ts": "2026-12-26T12:00:00-05:00",
   "t": "Noche de incendios en Cancún: arden departamento, automóvil y tienda de abarrotes",
   "p": "Supermanzana 15, Cancún",
@@ -84,6 +107,10 @@
    {
     "n": "Noticaribe",
     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeVpoTWVDQll5OTlXLTlsc001My01enlNWVQxeUNKQ3JieTN3RWRjMmJNcVpsMTM4dUhVQ0hLUEM2dnAzcWdHZWRMTWFMcWhTZTNMaHJxLTBXYjVTMzFaQkNKeUtieVg3d0h6eWZuYVc4Z2Y2M0lXVnVnSElfd1JpcmhzczdpY2xNLWp4TVhjdzhmNG9KMHpRSE9vLUZ6dm5iOFBWbGJ1czJBWGpWbGw2V3JITDIwZ1hpZUlwS2lnN3FuOHJQWnlfM3RIdjNoMFk?oc=5"
+   },
+   {
+    "n": "el quintanarroense",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVktETVZtRVlNQk1vOUR6eVlsVWlqWkFQWXd0N0ZpUmVOUDcyYzhoWGZnemNBSXR0bVVuWG4wUnEwTTlYdzhNdzRLLU9hb25FMDVGaUpQTTJwY1NHMlZwZ2FJbkN3aHI4NkJ5N05uQ3VpQ0dwMDRPdDJaUzhYS0hiNzBndlB5VkJrQUhXOG1XRFN1YzM1ajZlQlpNX09UV2FGa1FhOGlFWXdadDBqd1czcm1UZXZqUzZ3SmVIRUdGejY2MzdTS1pqMlpGcmpzRFNGMXNoWXZyWjFoVzlEc1JzbnJxWjZTOUNr?oc=5"
    }
   ],
   "creado": "2026-12-26T20:45:53Z",

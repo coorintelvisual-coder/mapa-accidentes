@@ -159,6 +159,10 @@
    {
     "n": "AlbertoNews",
     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVY0YlNjLUVKVmUzSExiOGNWM3RuN3BzT09PTmREaTN4SXdZQmNNcWYyVEdJMlV6aHJtenpCMUNMTWl4dElYcFZGV2ZJc2NKUkw5UV9tQ1lCVkdGdFRueWJ2REhTRGhESUtUdmowTXJUUVpla0t5OVExVFNuY1dId0hDeDZhSC1wMkRXanRuRUJaX0RvMmx3R1BVRU0?oc=5"
+   },
+   {
+    "n": "El Impulso",
+    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORF9oeEthSC1MQTRlR0Fmc1QtdnE4STBMOU9HZnRoU3JiMlQtNWNzSUlTTVBJU01lSTMyQ3BhYVIwQkxhRVpmWHh0b1hZSVJTRV9fUTJUU1V2dFlyRE1FU1F1djZwb1J5MmY4SGtLaFFTQldkeHl3ZDQybnVZY3BVcGdmM0FQZkFzNHFhZ3dxNlNDWTNLeVdxQlhZN1ZwdlZwekxDN1lBWUpQUmRxTlQzbGxQRzFsOU42V0J3bkpGc29pMGh0SGJhNk5XWDBwQ1N6U3g4RFZCbkZLenc1STBxdlZfNVg?oc=5"
    }
   ],
   "creado": "2026-12-26T20:45:53Z",
@@ -200,6 +204,151 @@
   "creado": "2026-12-26T20:45:53Z",
   "metodo": "reglas",
   "id": "2026-12-26_campeche"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Navidad dejó saldo rojo en Hopelchén; un hombre murió en accidente carretero",
+  "p": "Carretera federal 261, Hopelchén",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/26/navidad-dejo-saldo-rojo-hopelchen-hombre-murio-accidente-carretero.html"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal 261",
+  "id": "2026-12-26_carretera-federal-261-hopelchen"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Funcionaria pública tiene un accidente vial en Dzidzantún, Yucatán.",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWlaakJ1MDN4YTVEUXRGVWlDVUpjQzFNUkpBbDBTQy1yMjhwT1RxdHZ5cnRyUjVjeDBSS2xhdldFUXVfbWJVdFJkLTNiYUI4WnlyTnZENXpGaU1KMVFueTRhcG5INDFQOW1LU1prSFgtSHdZMnhudVI3MkRZWVllRDJwYkFSRlhUejY1ZVlUWTlobVJQc192RFZlWG54RTdGSTNOTUlvRmlCdWlBa2c?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_funcionaria-publica-tiene-un-accidente-vial-en-d"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Autoridades logran controlar el incendio en la localidad de Bailadores, Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Noticias Venevisión",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHl2RWNzTzJsVGNtWGVBS3JPSDgyRVV0TlJGZVVpejE1UkZ4VDdJNExjdVFTUF9Sb2ZyTHFlNWY1b3J1Z0FOMUVXX1VXU0lOVWtfcm1kVENxajc2MG12Y1VOOV9tTVhPZk9UQi1PSHdYTU1wVExZcGVEVnd6cm5QQTR5X2VxMnpaa1NqMTREM0p5ek14VmNYWHdzbHJoSmVaVElnUzNHWG0tX0hfNHczVTMzQlh0QVlSaEU2dnRLbkhneE1p?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_merida-4"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "¡Alerta en la Mérida-Cancún! Trailero reportan ataques con piedras desde el puente de Tahmek durante la madrug",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iS25leHp1dGtVMzY4NjJta3hlOFdHRGhUVkxKTUtBX3lQMVVVbG1NbjhHRmQ2TVlRaWh4eTYwMWMtcGlONVVHc2piY0FCMHJiVERxbVJ3?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_merida-5"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Hombre pierde la vida en brutal accidente en carretera de campeche; así quedó su vehículo",
+  "p": "Carretera, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVV81cVUzQ3ZwcTd4THlIdlY0VlhXWkw3YWxMb1d0cjJLRlZ3blBkNEpIdy1BaXpyQWM5UUlocGlMT2ViUlZZa2dXOVNtb1dJaGpNQXdhS1BWamJCeUlWUno5TG1MNTV1ZzhFSkotaEQ1clU4NnJfQzB4c2hfMmozTE1ScjlHSXZEbWZuZ1RZdnhqa0NqRHp3dzBxWkViOHpfWlpNYU0wM2RzVnQybENtZDZ0WmxzRTNzN1hoUmtFdUxjSURNcUpB?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_carretera-campeche"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Abuelita CHOCA contra dos vehículos estacionados en Pacabtún; este es su estado de salud",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0poSkx3cXI3SmVRN1A2T3g1Yjc1YlVab0VPX1dBQTU3dWtNTzE1QWxhTVF3RmhMRERmRGVXblFwLTUyUEpYdFNVZkVMZjhMWFoyekdEZ1dSYml6ZG9adUFZWFJMN0doOVh3YzZIRDF5bGNDbnNhLU9NWHluVHdoSzM4dHRTVW56OFB6LVNBY3dPbjJQTmdJalJVd0V3aHJ5cVZpcV91Y3FPOFhXWHRPX29rcWJFRW51V09zMEI1UnpXamNxTUFJ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_abuelita-choca-contra-dos-vehiculos-estacionados"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Oleaje y fuertes vientos dañan la barda del malecón de Progreso",
+  "p": "Progreso",
+  "estado": "Yucatán",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWNPTGRGQzczOXhLY3A5am1Pb0Rkck5HeVZmWlNEZENERHE1czhXNFMwbU9md1c2T1A0QWg1TkZ6cDRfOGpCOVdyVGwyZl9WanZ1dld5NGZ1TDJ4RTUybUJ5ZEM3NjduUnFZdjNaSW9NZkhoMVR2TWNGWXZKQnhpSHltNV9tN2NqQ2U2b3g5OC1xQkJRaXpCSzNzZWJOdTFO0gGmAUFVX3lxTFBucHV1SUtaTUVweU5Cd0VyQS1vN2xiNnhWN1RMalZKazNlN01fWEFHR20zQWdiOXByRUV4SFFuT3RaWF8xQVMzTTZtZDRKT3pBSXlUNzY0bGk3eEhVUmNSRERNZTFUMjBpdzFzMERySl96STFjOG93N1lFeUVvOHZSMVI1eDdyM3IwTVhrRFg2SndlRi03SVhWNXhrM1pzSXNyN1dGM2c?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_progreso"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-06:00",
+  "t": "Tras celebrar la nochebuena, una persona pierde la vida y otra sufre heridas leves al volcarse el coche en que",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcDU2QTFIMHdpWGNvUlUxbEwxRzVKQ1FFUVA0WVJUU1NkWUl4aXcxY0VRcmItV1AzdEtzekpIeUhNMTNXamxHa20tY3Q0d1JTOF9SU3FKMEJCQ1UxenZtWVFFcUEzeElwYUtjbzlPSTlQNGU4MjhWaFRuV0tURHdDQjFJS1RkMWUwLVpvLUUzdEY5NGFDa0xoY2VRemZwSmFkeXgyTnJUbTBwX0w3OV9kTlNYaHQ4dVRIWFZnRWhoemhRdGtnVVc5OGFNT0dlT3B2MFMxNEpDMlVxZFotSktPUThBdEN2ektIR1ZrQ1NQcFlnYTBkWGMxZnN2dUhZOWxCMDBmR3IxZmctZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "id": "2026-12-26_campeche-2"
  },
  {
   "d": "2026-12-26",
@@ -251,6 +400,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/26/explosion-tanque-gas-deja-mujer-lesionada-prado-norte-cancun.html"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXp5WXl3X2VfLVY2aU53TE9LYnJBNUU0azZlWVB1QmdEblhQSVJDQ0lQeFA5cERDX2Ztc1JIY0NqSUMzYTZlYkVNQXNQVWVmX1gwTEtURVVmSDZYVTN1Z19KeVJLRmgxbVhUcnBWcUhLbHRjT1A2R1ZGd3dLQ3NQNlpPTnhfLUNSb0VUeTIyclRlWlNsZm42RjY1T3JST3BKcEhZeW9ZbnFBa1V0elo0cDdnUXRWcHI4MDR2WDRFRkUxQQ?oc=5"
    }
   ],
   "creado": "2026-12-26T20:45:53Z",
@@ -294,6 +447,90 @@
   "creado": "2026-12-26T20:45:53Z",
   "metodo": "reglas",
   "id": "2026-12-26_cancun"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-05:00",
+  "t": "Familia sale ilesa de aparatosa volcadura en la vía Tulum-Playa del Carmen",
+  "p": "Carretera federal 307, Tulum",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/26/familia-sale-ilesa-aparatosa-volcadura-via-tulum-playa-carmen.html"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal 307",
+  "id": "2026-12-26_carretera-federal-307-tulum"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-05:00",
+  "t": "Conductor de una camioneta embiste a motociclista de 17 años en la carretera Tulum-Felipe Carrillo Puerto",
+  "p": "Carretera Tulum-Felipe Carrillo Puerto",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/26/conductor-camioneta-embiste-motociclista-anos-carretera-tulum-felipe-carrillo-puerto.html"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "tulum felipe carrillo puerto",
+  "id": "2026-12-26_carretera-tulum-felipe-carrillo-puerto"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-05:00",
+  "t": "Motociclista muere en accidente contra camión de transporte de personal en la carretera 307, en Cancún",
+  "p": "Carretera 307, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/26/motociclista-muere-accidente-camion-transporte-personal-carretera-cancun.html"
+   },
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkl4MmJ1eEpjU2pQYldhOFZ5RUlydUxjemZ5ckJjZlFmamhjcEJwMVJuWnFMalAxMG12YUx6encwdUpzN1R3dG0zenVQOU04S0ZfN2I3R1otT1RnWEJtWGNZNUVySFU0c0ZVZ09KaXMzS25rWFhKWjgwMU94R1dicUpKMlg5M2Y3X2VlOUFoR3M2a0RsM1F4NTU0N2R2anhaclFtMW9zNmhvMkpHc19uTg?oc=5"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUUloU3NVSDdqQjBkMFB5ZzltdmJOak5YRUlwNndNMlUyTTNPVkphdlZLb1hYLUdTZEQyLVo4aUVWR2tQZ2FYaVk5empWNktBSWxZbFNnZ0gtb3FfZzE2bjJFczZtVmR5a1RGeXFEa2hIbEpQbGllODZLZkJhQ3hvYi16V01mZjRSWnZUZDZaY0dHRGEtM2pHb0t4Nl8tSFZDc3ZsS3Y1VGFyU0V5Qk9jVTQ4djVFZ05YTzhwcW9CWkFyWHE2eVJmN0ZQaE1uUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "307",
+  "id": "2026-12-26_carretera-307-cancun"
+ },
+ {
+  "d": "2026-12-26",
+  "h": "",
+  "ts": "2026-12-26T12:00:00-05:00",
+  "t": "Reportan accidente fatal en la carretera Playa del CarmenCancún",
+  "p": "Carretera Playa del Carmen–Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVFEbHY4VEtldWQ5ZFB0TlJVUl81Wlh6bV9iUUc0cUJ3LWplX0RtS1FHTHNrU1NxWE1fdHpkcUZMNlIyQ3JsMGNDTm9XYlFMZWNtV1E0NkdFenhBZ1JaQ1g4cVMxSy1rRnZIVWJMUXNvbVdOZnFQS1p6aUhVX2lfbXNiUDJ3cEloUDkxbU1IaXNrYmdOVWJQa1ZR?oc=5"
+   }
+  ],
+  "creado": "2026-12-27T00:33:51Z",
+  "metodo": "reglas",
+  "clave_lugar": "playa carmen cancun",
+  "id": "2026-12-26_carretera-playa-del-carmen-cancun"
  },
  {
   "d": "2026-12-25",
@@ -342,6 +579,10 @@
    {
     "n": "CiudadCCS",
     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMk1jQ0syYUNQaEpzRUFwUFFrai1FOVJwRmR5WVZ5a2xRYWZOaGpIVmtlTW5VczVJU0lGTXdkQjFoTWlFWHFwajZQZW94R3lnVXI0M3NvNElMbVdVODdKN0pEbUxhTV9LWk91alBYMkZSdU83NlhVdTRTbXJ1U19BLW01aVpRRW5BUzZUV2Vtd0dpQjlpV1g5aEJ6QVBTc1k?oc=5"
+   },
+   {
+    "n": "El Diario Venezuela",
+    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MzIyWDN0V0tWYkJVUHg2TGxxbmQ4MEtjYWxINk1BNlRzSjVzRkF6TUlxcGdieVB3cFAwa3pPNUhBdGhPTFBQMWJuUllWeUljRjQ3a2Z5c2praV9xSVg1MGhmLWQ3SzlEMmowanNuNF9xZzA?oc=5"
    }
   ],
   "creado": "2026-12-25T17:37:14Z",
@@ -486,6 +727,10 @@
    {
     "n": "La Revista Peninsular",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZU9NVDdubFdHQ3lPQWlEaEgxWkxSYjM0X2IwcmVMV0ZDTDVjMzYtQ1Nwb2VjOHpFT2RjODExekpjdjlXTzFkalhOVzI0M1lpX0xUbXMxLXRWTThZalcyamlnalY1YkFQSjBCd3ExRFZmNUJJOXF4eFdEQWhoS1dHSVdkRDRDSm5kQ2F2ck56RWJPZ0NJUEFnbi1saVhfSTZjOUpKSDhORElmVTdrZVlQeUN5dDQ1aks5dzl3Q1hPSXNBZw?oc=5"
+   },
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3c3OHJ2NG1oTk9kdFQ1OHFSOE5jRElmTS1uU1phOXgxb095aENWZVAzM2ZoU25MU0o5dTRGZVkxWmdza2RLZzR5LVUzOWhLR295QW9mbkZHanZJNlVYNUZQQ1M2aDFrVFR1cVhCWTgzN05fblhldWowaHplbWd3YlVoQ2VVSFk3VGJncTJ6aGZqSTkyTkROVEstVGVxODUyTUNSSk5zYjc?oc=5"
    }
   ],
   "creado": "2026-12-26T02:53:06Z",
