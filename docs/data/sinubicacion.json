@@ -1,5 +1,60 @@
 [
  {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "Choque Entre Automóvil y Motocicleta Deja Dos Personas Lesionadas en Valladolid",
+  "p": "Valladolid",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQURvaENwTlpha2I2ZDdtRDJXdzlvaEo4YmxZNzlCMnMxREdscXBlSkJ4NmpaTGZ4M2VyZXFFVS14QThQTUZzR2RWVlhCLWpGdWViU2ExZDUtQ3plVVdEclQzZE4zZ0tHZFh2NDgzcTlOSk5welgySTlxR2hQbVhFV3BRU3FKcG5KcG1FUk9wZGtqajJ0MUFMWWFsZkxudHhseWpxRS1CZ1Exdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T16:17:21Z",
+  "metodo": "reglas",
+  "id": "2026-12-28_valladolid"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "Se desploman las ventas en comercios del centro de Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDhMUlJlVzdCZy1tbnpHaTVZM1IwYno2LVA4MDdFbDdUMU1IMnotd083eS1GOGtYRFlsQzlCQ1BuOE9jZ3pnbm13bVdyV3VGNFpBeldjYXMyNGx6MGtDMk4zSk1zSlE5MFlQcWowRkVBTlQ0Z0QtRS0tQW9MTmdMajRVdXZ0dFpzelFaNThB?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T16:17:21Z",
+  "metodo": "reglas",
+  "id": "2026-12-28_merida"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-05:00",
+  "t": "Muere Motociclista Repartidor tras Choque en la Supermanzana 96 de Cancún - Diario CAMBIO 22 - Península Libre",
+  "p": "Supermanzana 96 de Cancún - Diario CAMBIO 22 - Península Libre",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczdKSV9iU2h5MXVLdHhUTHlEZGZ5eWNTc0hxRFVCSFdyb1o1ZjFJTzBockhVZDZDcnZBb2FBUk1yWXpVZGptYnN5cjdRdEVrM0s1UUplUTJ3ZUhzWXA4TEhpRXItRU1CdWZpN0o2dzN2WWZiZmlTbDRBQ1hvQ2EzelZXcUZYUFFkUVN0QUZLbEpsNWhiMmJac3ZJNExZcVhiNFE?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T16:17:21Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 96 cancun diario cambio 22 peninsula libre",
+  "id": "2026-12-28_supermanzana-96-de-cancun-diario-cambio-22-penin"
+ },
+ {
   "d": "2026-12-27",
   "h": "",
   "ts": "2026-12-27T12:00:00-06:00",
@@ -51,6 +106,10 @@
    {
     "n": "Correo del Caroní",
     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRld3TFlnUmx3WXNuZWxqMjV4SXh4Zzl4eEJMZDA5Q3Z4ZUhrX25pbFpLU1hlYUZyLWlQd1hBbkFJdzU2X2dDajhGZF9uaTVuUUtGODdaVHdOWWZBYnU3b2ltU2I2VFJTTE1ydldFSXpzNjREbzRlRmxqWDA4aTB3VjJIYUVLVFRpUjBhMUg1U1JBek5OMXJtQXA4NzNUU3hfdlg3bXNFdktNTWhrdzh4ZnZ3a3hNMjd1?oc=5"
+   },
+   {
+    "n": "Emisora Costa del Sol 93.1 FM",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2wzb1NWTEcxNlZnYU1VYzF4YmZkWXZGZ19DM0JMWmVCSjN3YnM3cjZva3k3VkVIcEU3R3Voc2JjNjNkMHlZQllqTENCZWU5VlQ0X1ctd1VzQlRVWjdpSTJ5VUx4bjh5VVBRNlpDQUQxM2EyUGR2VXNjejZySW12S1phaVV2Q2pnTFpUNk1UTkpqUXlKeG1ud1A5MzRfZDFDb09lQ3IxWkh4ZFpmWmpIbFp3?oc=5"
    }
   ],
   "creado": "2026-12-27T14:24:22Z",
@@ -433,6 +492,42 @@
  {
   "d": "2026-12-27",
   "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Incendio en Peto: Adulta mayor pierde todo su patrimonio",
+  "p": "Peto",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1pqd1BHZy1VcmNZa1FCZmp2aTJrbjREdzdhMzBnUzFPQ0FrYzNnQWNyN3RJa2VscG5nY2J2VGVHZmYtc1p4ZElSMXQ4OGJEQ0RLLWxIay1MdmZXLUNYb2ZiaTBCM0xQQ2dsUHJQUG84aUcyOHFkU1VJQWJJbkpFci1QT05EdDlHT0hIc25nMG5uWVQ1aXNWY29Kbi1iWHhET1NmT0dEbGVlZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T16:17:21Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_peto"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Becerro de 200 kilos CAE dentro de pozo en Motul: así se vivió el rescate",
+  "p": "Motul",
+  "estado": "Yucatán",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmFKdXNUTmlteUhkT2ZiLXdiX1huLTRWRHRGZjRYYl9YMlhVVXZFLWpKU3Ewb01tbmtvVzdYbHJ2Ti1BN1lQNjYxbDl5X3NqWXZmd0s5SDJiS0xaTHVFQWZNcFNUcHlzUzVBYTBNMEQ1Yk9SaXk4WlpEUDl0bXJ5T21wdkg3U0F1SHJMYjJsUno4MFRVVlNycjR0aENBaFM4VkNIdnZtQV9KSWdHcHh6SU53?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T16:17:21Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_motul"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
   "ts": "2026-12-27T12:00:00-05:00",
   "t": "Vuelca tras choque en Cancún",
   "p": "Cancún",
@@ -650,6 +745,10 @@
    {
     "n": "La Revista Peninsular",
     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk5kMEY4d2tkRXdFbm5ucEJTWmRaR1dPTWRQSGNZVUVkU1NvQnhRMG92RERCZnh3eGZvN1FYb1Zna1dXOVgtU2dOTGxvbVhCRUFmOHU2TWJiWVRabmhmQVhzZzlVQmpBQi1vR0QyMWc0cC1jTkUyajVwRGxhX2lMOEVkczlYSmpvQVZ5VGVPUW9idjVUNFZQTUhUS0J6dklHbGNBS0MtNlY4d00?oc=5"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVFZGTFgxbjhOUGdhLUNyR1dWbXNwQzAtcUs4WU00WGNQOWh2Z2Npa25sZFBSeFpxVmFWRDJhS2pzckM0UUZjdW5GUlVYX0xFVTlndXp0RmN2VFpVRXZXOEFuMnpJcnVYZzI3NFljOGlLbnpIUjdnUkVlN1l6SlhFMlBmSl9TRVJTZjd5UlhWeVV3NGdNUGZlcVJGS0FzbmxwTDFLN2hfb3pHUDAwWTZEeVZyMlNpaDNOZmVQUGpIVHZmNUgw?oc=5"
    }
   ],
   "creado": "2026-12-26T16:13:59Z",
