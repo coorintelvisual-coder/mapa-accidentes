@@ -47,6 +47,10 @@
    {
     "n": "Ciudad Valencia",
     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBreUlnUVh2ZGJPQU5MVDlRLS1zc2NKdWVYc2NndzQ4Y3hsb0NaRDVsZFVkS1dod3dDOWJzcEdNRjVXWHp1QUIzOWFyOTR3ZUZuNmRKa3Vob1d4NTdWdEI3a1NUWmdfbllfVG4yaWlTQTRQWXA4?oc=5"
+   },
+   {
+    "n": "Correo del Caroní",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRld3TFlnUmx3WXNuZWxqMjV4SXh4Zzl4eEJMZDA5Q3Z4ZUhrX25pbFpLU1hlYUZyLWlQd1hBbkFJdzU2X2dDajhGZF9uaTVuUUtGODdaVHdOWWZBYnU3b2ltU2I2VFJTTE1ydldFSXpzNjREbzRlRmxqWDA4aTB3VjJIYUVLVFRpUjBhMUg1U1JBek5OMXJtQXA4NzNUU3hfdlg3bXNFdktNTWhrdzh4ZnZ3a3hNMjd1?oc=5"
    }
   ],
   "creado": "2026-12-27T14:24:22Z",
@@ -65,6 +69,10 @@
    {
     "n": "Por Esto!",
     "u": "https://www.poresto.com/campeche/sucesos/2026/12/27/trabajador-sufre-accidente-laboral-tienda-colonia-venustiano-carranza-champoton-2.html"
+   },
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc21aWFNHSDFvWGtXSHF4NkVnVnVTWG41ckl1QXhKN2dkVGlMXzRmaTRlMHZBVzZZbVNFdkNlTFZqN0l3V0UwaXdJTDZvQ0dBUjZIYUN1dlV6d3VqSDhWR3RNd0pyNGJ3Vy1RdUVaQV9MZUd1Uk9RdmhIWkJXcW9hZzFEbnBVQdIBjgFBVV95cUxQWTVqOEt5ZnVwb0U2Nk91blM1blU5MjUzUkxMYWdvR0plYllab3UwcE9NOG1zcEJhSUxtOTlSaklFZGxseDlqd0VWZjlhT0JJTVZqVUhpZlBZVEJQQ09SQmY3M1cwbThOOU1zVExHYlpVRnMyT2YteXlWSHRTbE1SLWw5Z3JkYjlfc0RGMkt3?oc=5"
    }
   ],
   "creado": "2026-12-27T19:36:38Z",
@@ -285,12 +293,142 @@
    {
     "n": "Diario CAMBIO22",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUx1OWFNVEh4aVZTMTJvRjMwUk5hTXZpRzJPeE8tRk5NQV83R1ZyWG1iMWt0dExrU2lMci10T091R0FTTG04T21HSHlJWGlWWEx0eElZVEg2ZjhoeW1WRlp2dmhNUG5sZURScDVQeTREV2hody1tUEdONE1DSjRNNV9VTEg2TUM1ajRQVHp0UVdvTnYxeUgwWGk0QXRheTRWLWZTdVJSemZGTzRveGQ0QlM1b3haSTN5c3R4eEdTMmlFa3ZUVm9fTQ?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3lhYjdkaEIwS0FPTGtvYlZ2dkxsTlJQc2dZdE5BcUJnQTVNNmVTWnhnVnhPb19VdGlWSEVhWktTanVwMHNSeEFjQm5CZTV5MmY4N3E3S2ExUHFrR25fMzhoWWdQWGRyLTZWTzRiT29ub0J0LTFYV2VRVWtwYTJXbDRnMGJVSjlaWEFVWU1oVVJvT0FTNGpPRjRqSlpOc1JqblVXbmViUVN1Y3J6Z3ZYVHQzVlVEeE82NmU4eDBGalduc2czR29KSHU4LVh4X3BlbVE?oc=5"
    }
   ],
   "creado": "2026-12-27T23:41:19Z",
   "metodo": "reglas",
   "clave_lugar": "emiliano zapata oriente",
   "id": "2026-12-27_colonia-emiliano-zapata-oriente-merida"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Mujer sufre QUEMADURAS mientras cocinaba en la Península de Yucatán: ¿está grave?",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbDNIaGotS0lPVlFQN3JpSTEyY0RNVVFUS253YXdPbEE5dW5FOWw3a3dPT3doc09MUEZzdjZiUHh4dFo4eV90bF90RWxGUHM4U1haYkREWTdDbE1HTHZRbzRoRG1Ram9GTWpKWDN2cDFieVVtaXp0STlkdm9ya1BYa0NDbUJFeUJMTHMtdGRsTWRXcm1zSS1IQ3kwRGgxOHJGbU1NNlF6ZUR0MXRQQkhxZ25YOVF0RUMyY1E?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_mujer-sufre-quemaduras-mientras-cocinaba-en-la-p"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Barda del malecón de progreso queda severamente dañada tras evento norte y frente frío no. 14",
+  "p": "Progreso",
+  "estado": "Yucatán",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNUhYa2thWTlveVJJTXJiVU1pcXBWTVZJNFNOYTZvcFRWNDBldjJ3MmNfbFA2R2RSeXNMY0E2VVBhODJZcmt0RWZxRUJCeEZnNjBlT3BsZFBhZUtfTWtwU0x2VlJYckJHY1ppOENGZEt5U1dwUnJxdlUzSkN3VzRzLXpoVk9oTzdhdkxoTGttN3VnY0ppem1PNFl6aUxxbFdwWnlKa0VyVDRKS2dWSnZHb0NnclA0YjRDX2dmc01ETkRNaXRYejZQQXlURFQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_progreso"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Regresaban de rezar y sufrieron un brutal accidente que dejó 11 muertos; solo un niño sobrevivió",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFlBT1VmMWl3NlAxMUhSUGJLOEl1YjlGWFZncWJiRUN5OEF2RzBtV1JPcUNmYzI0Y1I4cFBkY21PRDBZVnJFdnM3Ympmd0U4Ym92cGgwYWlsSGs4SXh3UDBmRUwwbzFYZlpaZEQ5YUIzTHc0OUd1eGI4a1dzZUpHdUtncW5nVmllT3dybjVYVUZob1kxOUpDWWJ3aGhHTXJucXc4eVlLYThoWUJOZTlUYVlPb19vUlVlb0N5MDdnMEptc3F6Nk0tX0x6c0Z1UHlWcm1UTjFiZ25IMm1WYUE?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_regresaban-de-rezar-y-sufrieron-un-brutal-accide"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Motociclista terminó con fractura expuesta tras ser arrollado",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRE15NUdDWmNTOVF1M2lyVXIzRXoxVThjcW5LM3JQS1V4cG1Wc2tNWC04blBUN0hrUFFFdVl3dTNBY05tcGd0NXY4cjltSDAzWUFKZ0Q4UGxQR0lpYTlqejJBR2NWMDZEMXBwQ0FabTVoMldOaTVnbzBPcnFoeVc5Mk9QQTNGbVJTSUlNclpTRDFLYWttam9tNjhmd0FBZTdkOEE?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_campeche-2"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Mujer pierde el control del volante y se estampa contra poste de luz en umán: ¿está herida?",
+  "p": "Umán",
+  "estado": "Yucatán",
+  "tipo": "otro",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPak1wR2kzVER1NUk5TlJYOXNsWlFxU3Rma1UxVGIyOVBGa2tJaHdCeGFvUkJPTlBENVZCQVV0dklTS0lQWEZlQUFvQ29zSFE0QmlpY3FwbFZONml0MEt1Y1ljWnlRc3JSWjRyR09fVV9kWmtfV1A3OXFiTklaU0hRRGtqVW1BQ2h3YmRLeVVHSnV6RlBEVjIyZGw1WEVBdnVPdlRXcFhZMVd0TzRaMG5pRl8xdmNiaTZNMlBwZUF4bVNxZjktUzJPZg?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_uman"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Choque en Hunucmá hoy domingo 27 de diciembre del 2026",
+  "p": "Hunucmá",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVZESjEyX0JMMU1Dd1dYdjA1R0xmN1ZucXNmMmQzMnlDQnlaUUpManFVZjZMaWREVUt6Q1JObTFobTJ0NEtDcmZlMl9rdEQ1M1dpWk1xVlV5dGpabDYzNElIVXNXc0ZCUk50MXZWNmRmaHJabmRNajAxTGZwSnVTV25NUXY5LUwwMl9pTVl5QV81SF9SRU95NGM0aWxzSmU0Yzc5MXI3cE1BZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_hunucma"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-06:00",
+  "t": "Ministro de Ecosocialismo asegura que controlaron incendio entre Mérida y Táchira luego de 12 días",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Nacional",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM0JhcDI3Qy1Kbm1JYkR2dV9JR25hT1YxRl9iQ0MxVmFCN1ZCTi1hVFhJQU9oTm11c1U0aUdtc19pT2R2bDVIbkxyM0IteExxa1hzSGtJVUJvQlJ4Z1FvT3o5Rl9QRE9yUXVOMEhKaTlPeWpUMG9GYXBySFF2LTQ2MnZialN4Z203TGEyNy1zdXdLaVR3czQ2T3BSTDg3enZZYkxZQlM3alFTSmoyNkZiZ0Y0cnlNaUpxSzFacWN2S1ZqUXY5REhnSW5QQnVaYWM?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_merida-5"
  },
  {
   "d": "2026-12-27",
@@ -320,6 +458,14 @@
    {
     "n": "Noticaribe",
     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGc2aDNDOXduWW9KWWZ4eEFfWUxHcjZlR1gyNVUyT01QQUNnZVFmUk90dWlsNGFRV3Fjd3lNR3BjMTNLalc1TUVWMFM4QlFiV1F0YlhheVJxSzVFdXNCX3lGVV9MYmhVWkZuWDB0RUhLSkN4dGtRd3N5WVE5XzN4T3QtZ1NqenR5LXQ3SDNTcDJ0XzFYbGVTdkFvNVowalpKeWVtZXpWemY2TEFuaVFMVmFpSzZuVTRLV2w0?oc=5"
+   },
+   {
+    "n": "sipse.com",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0poUmNsTHVYaTZUcTZXVzBoSWdjbFI0VzR3eTdqOVBLenVGZWZYUURjaVlzUTZ6Y25mUVBmV0l2cjZGVkZGV1pHOUJuRHIzYl91QUJFel9pTmpPUnA2YUs3aHBhODd2RGZhMzhkR3NXVDE0U0xoNVBpTVkzTnZZaXM4RHVPeEdSazNFcVoyd0R6bm1WcFdkM1A5TG9FMEt6TWZvYlVralZka3k3UjNCag?oc=5"
+   },
+   {
+    "n": "Quinta Fuerza",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHJuRnRyYVV3NzZfT3JvSDg3VjJadHJWa0JUaTFGZnJVUXBXV3drMjUzMGpLU2E1clJMRHR0ZEJ0TXZ0ay1oMXBJWUltVEhkZk1KODdQeWV5TklKbkJLSS1mV1hDejRXdmNFOUxhdHBYaW4teGtwNWhtSGtXUXdIRnhTbjR0RGd1M1hFNGNYZTFYSjlVQ0ItNmNzbmdvVEp4OTNRU2dwZDFwUFp1VzdhYw?oc=5"
    }
   ],
   "creado": "2026-12-27T14:24:22Z",
@@ -380,6 +526,60 @@
   "creado": "2026-12-27T23:41:19Z",
   "metodo": "reglas",
   "id": "2026-12-27_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-05:00",
+  "t": "Mujer es lesionada con un cuchillo por su esposo en zona continental de Isla Mujeres",
+  "p": "Isla Mujeres",
+  "estado": "Quintana Roo",
+  "tipo": "hogar",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/27/mujer-es-lesionada-cuchillo-esposo-zona-continental-isla-mujeres.html"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_isla-mujeres"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-05:00",
+  "t": "Mala maniobra termina en choque en la capital",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CUlVGM2g0VDFKZ3JpeFV4TVVzal9ZeE9MOFRPUUFwdENrcWE5SEJubjN0cXVPV1R0NmJvODViV3ZBU0g1T1hGeUlQVVQ0cnFIRFNEV1RLMGZyY1hFZVNCMFNrV2ZIWWxXTS1ocHpQZWlGT2FUd19xZ2ZrZTPSAYQBQVVfeXFMTm5LMFUyV3dvdWNjQ0E5QVI0RDZRRGlVRzJqME9TYnlZc1NuUUpja2lVTXNINFdDUl9JNHZ1Q09oc2d6YVJKS2VyelRzb3gwbVVxWWhVQUl2bjFNaUtsYy05aTBWOFlaVDc0TnN4d1NKVjU3WTBrVzlKYmxwQUlyMnYtN2ZK?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_mala-maniobra-termina-en-choque-en-la-capital"
+ },
+ {
+  "d": "2026-12-27",
+  "h": "",
+  "ts": "2026-12-27T12:00:00-05:00",
+  "t": "Vuelca camioneta en la 307 y deja varios lesionados",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0Flb2lWRjFrZFdWV1ZELUdXb2Z5eWdIaFZOcjV0Um52S0Z3QzMtc1pXSTdvQ2wtcXVWQ283QWF4c0U2U0N3a1AwQjJ4Y2VDMnNPNTlPaV9KUVNaaUdxQk1jemhxOVJ3VkxjaXZjeDdmZk9kZ2tkZDgzUnMxRDlrQS1MdGfSAYwBQVVfeXFMUFg1QzNNZHZjRko4a3o3eXFzSERnTjhKaVNqaGFqWTJXTlRHME1QbFlkWTkwODlxY1FFYkVGTjlNMEgzckZTbTFqTTQza1pZN0xHTUlyWmlXY2xLbmZjRWVLY00ybUZkdEVmM19xM3JjbnFKWjhWUW1UZ252ZXJsTDIxaVd5TmU4STFTOFQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "id": "2026-12-27_vuelca-camioneta-en-la-307-y-deja-varios-lesiona"
  },
  {
   "d": "2026-12-26",

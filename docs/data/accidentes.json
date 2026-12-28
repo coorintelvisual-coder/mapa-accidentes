@@ -1,5 +1,32 @@
 [
  {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-05:00",
+  "t": "Trágico accidente cobra la vida de un motociclista en la avenida Nichupté de Cancún",
+  "p": "Avenida Nichupté",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGU5WmJqWE5RcVRPb3NjZjI0N1VDMGhuTHR2MkVtRzJ0d2RpbmE1RkZydzZwaDNSNW1nR0hOamNhRzdlTk5hQ3J5ekZfNU9HZ09LYnRDQl82U09VYmQyRnAwZENfQlBvMDQzbkdnUkVmUTdPN1Bldl83TWN2dWVUMzZfYndKQ1k3UjZ6bHc3OGV1QzlLemFrbjJxV2ZhdzhOb0hJTGk1UlZlaFd1Y1FrX0ZlY0NBV1l0a2RVMHRkVW14Z3fSAcgBQVVfeXFMTU9QcU4tN2FMa09odjdVWm83YzFTNEpkdzh0TFp2cFVMUDFPVXp4Ui1MV09EaUxsSHBoLXNZemRxQkNaTWxxMnE2NE9XS3YyaUNHZUV4Q1poZlVPanVMck1zUjIyaEs0clphQUEzbUhvQ1daMFZHOWVwZWtXbjM5b05TQ0ZLdXJqSVBnV3VpUWZ3clFPUXVPMld6QWstMlU3T1JCeVlzREs2UkJGQjM5c1Fza25pQ1E1Qm1LWG5kV2RkcjNDcS1aUXo?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGRrRENXZklPendYMFpWaGl4OU9RekU0V3lJcDBSWDExa052UnNXSU9kQWJIV3plSmFzckZSMFVGLVlDTHU4c19GN1dXUnFlazZwN2VEQ1F4a0FIbnN3NGI1UFhmMjFVekhxZjFiWGJyVUNJeF9UYzFoSlpsVHFNai1GT0xfZmk0LUN5V3UtWmVMb0VlNEpLQ1B6c0oyZ2ZCdEZFX3QzNW81aGZNYmVmdlF4STBUTzFUeVZV?oc=5"
+   }
+  ],
+  "creado": "2026-12-28T05:58:14Z",
+  "metodo": "reglas",
+  "clave_lugar": "nichupte",
+  "id": "2026-12-28_avenida-nichupte",
+  "lat": 21.139804,
+  "lon": -86.854019,
+  "pr": "tramo",
+  "sev": "fatal"
+ },
+ {
   "d": "2026-12-27",
   "h": "",
   "ts": "2026-12-27T12:00:00-06:00",
