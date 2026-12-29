@@ -1,5 +1,55 @@
 [
  {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-06:00",
+  "t": "Pipa de agua potable choca con camioneta en la avenida Isla de Tris, en Campeche",
+  "p": "Avenida Isla de Tris, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYy1LaGVIaUNRQm5hOUZ5TEoxclgyRmF6TkdyRkNkb0pzbzRRa2kyZWdsSlpGRkc4dVhMNFljUjJxeHJmYzFuaGMxTzZaVU1FN2tPYzBOTnhiY0wzQ0ROMm9KMmlVSExxQUFjZXdwQjZyMFJQb2poS1NVRUwzNHBKWW1rcTE5dmg0aTNIQ3NMNE1CQ0hPNERfdzIzQXU1RENMRlozNkIzLVlnTEVpaUJ1Z1B3N1pKYVpXb3RxSDUzcWE?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGxoQlA3NDhNa3NpYlRZaFlyNDBKcDA4aHE5M1VHMm95MjZkNGhjU0owNzhJaXNhSEh5ZzJ1ZEE1S3pwOHo3QmlSY2plWlBWWlBmRFg3VW1QM1FNSlZabEpWaXlmSnF5S2dIZ25yQk5JVFoyUWJQZC02S0prYnpBVE92LUtXTnM0ZVhsRTRZRUstZlFkd1p6N3FmdFowelhYOHBKMdIBqgFBVV95cUxOTGo2Y2hRaTJsR1RmY0xSQzM1ZlkyRnRaOUJETTR2ajVRYm1kcThnbDUwZ0N6R2J4TXJkdVR1ZGFVOU45M045V213WEJZaHg1YUdHWG15cjVyOGY5QjZTSzR1YWcwb0gwLXB6X1IzRUl6blZ4a1FuM0tlVUx4dWhSaXhKanQ1b3p4UVVRWE5hMkZVTFc3azNWRThGdEpQRjk0TWVReG0ydlJpdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T16:29:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "isla tris",
+  "id": "2026-12-29_avenida-isla-de-tris-campeche",
+  "lat": 18.658348,
+  "lon": -91.776911,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Detienen a conductor de camioneta por choque que mató a repartidor de DiDi en avenida Nichupté, en Cancún",
+  "p": "Avenida Nichupté",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYmZ6R0Y0OWpoNVdpSHBVQ05QNG5ObmRhaWdQQlVES3A0MGxJbmJnUHVwUjNLay1IeXVfY3NIaXdCYWlhQngwUk01VVowLVhXY2NTMXUyQTR4a2h4SUg4c3lnODhWeUo0dXBqbFFJTTJVWDIxX1FaOHU1RllXVmpzODRxcnhWUHZ2WXZ3czNtWDF2WXd5TExRMHdTMDJDMjFCMkw1S2R2VEFDMXloaWZoQkRjTnlCbzVWZmlrVV9Rb1FZbHBabDBWOA?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T16:29:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "nichupte",
+  "id": "2026-12-29_avenida-nichupte",
+  "lat": 21.139804,
+  "lon": -86.854019,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-28",
   "h": "",
   "ts": "2026-12-28T12:00:00-06:00",

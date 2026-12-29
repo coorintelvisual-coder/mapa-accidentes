@@ -1,5 +1,60 @@
 [
  {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-06:00",
+  "t": "Liberan a presunto responsable de accidente mortal en Progreso; familiares exigen respuestas",
+  "p": "Progreso",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVlhSbThnZ21vRTNaU1JtWExja2F1NGdyVkpXYjhadFVwTWcxQjByZFU4V2w1aEY1VTBjV0ZGUUJpTHJNLVZwTWRBRE10bG9hQmxNVEYwcndPZjU2T1ZqY21KdC1wc1lfemxYSDVERVdNTmJ1TzdCcjNXNEJpOXUwMDhBek44RnVTNVFLQnJ0SWFwaEh3MUM1TktCeTYyUFpvVmx5emVndy13eUJ6TmJ1VVR4RVB0OFR3bEczTHBZS0xDQXlfR29CRWZPONIB0AFBVV95cUxQbm9zS3J5OUJYS1lrS2I1OEpFSmdNcWN4QTRiX3NydWRESU45bnJoWGZMMENJQW1XaHR0VzF1TURtMDR6VWd6cXJNcE5mVHpDV1dKMUNueGFFZlczblIxMUVYSlFKeGQ2QU5sU1RGc0NCUUlnRjFoeHVhRUd0NzFycTdmV3FxWUlOZTlTY0Z3U0I5LWRwdV9TY3hZc1oxcGFBNENUMnZpbzNQSk1EcGx1a3F0MDBPZGE4QWVuTnd5VHZ1bklHZllFRkdNR0Y1YVVq?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T16:29:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_progreso"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-06:00",
+  "t": "Chocan combi con pasajeros y automóvil en la colonia Tecolutla de Ciudad del Carmen",
+  "p": "Colonia Tecolutla, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanh4aVc5cG1ZYUZhUFV0eTlxVWxwZVFBTy1JU3plVW5oVjAza2tmVW1oRHR5bjZIakNJLUVYUGR0cEUwT3IyVmdkR1dseFdhNjdFSmIwekZ0SDFjSkJNNFFMQ0hsVFBwRklXUFBreFpRYjB4QzBtT29WV09zd2UxU2k3WHRMZ2trYnItdkR6TXlfd0FUNlBwS1Z4STB2VHVSLWNHNVNpUDRRTnQ0UEZYT1NvUdIBuAFBVV95cUxPaGN1U0x3V0o1RERjbTlfNm9HSGlpYm9TNmQxS29YdWRkcy16VkRZTVY3TUdXMEZiRXV4cjdsVUVLX09CVWZTVXNCMEV5enNrQ255T0dwUE5Ddm10R3Bxa2kyYnVvNzhPZXBTV3NQek1mcm1CVjE5QnlqS2FQNTJUYmNWeG03bmJiWG5VRWlmTERkNGxTQUhBc3lNSXBBSWdfUTFkbGhHdDRlSFhCVldhWHY5VUFObnVn?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T16:29:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "tecolutla",
+  "id": "2026-12-29_colonia-tecolutla-ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Accidentes simultáneos dejan a dos motociclistas lesionados en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXpxTGtBUE1MV3Y5TXctNXc4VHBXTGtWbEM5ZExabmlJZEpxQ0lRZTdHd3MxMEpLU1M1NHU0VXhpcFhkVEMyWnUzcXN3RnFGMUJTV1djd0lrb0dtR3U4dUJhZXRrc2ZGWnVoLWZ6bl9QaWZUNjNwUkwxVW16NmVFejV1czZNUGNnLVBpaDVMUUpZMzE0cTVub1BUTGNHTDNQZ3UwM01kVzRjN3IxTEE?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T16:29:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_cancun"
+ },
+ {
   "d": "2026-12-28",
   "h": "",
   "ts": "2026-12-28T12:00:00-06:00",
@@ -840,6 +895,10 @@
    {
     "n": "Diario de Yucatán",
     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1pqd1BHZy1VcmNZa1FCZmp2aTJrbjREdzdhMzBnUzFPQ0FrYzNnQWNyN3RJa2VscG5nY2J2VGVHZmYtc1p4ZElSMXQ4OGJEQ0RLLWxIay1MdmZXLUNYb2ZiaTBCM0xQQ2dsUHJQUG84aUcyOHFkU1VJQWJJbkpFci1QT05EdDlHT0hIc25nMG5uWVQ1aXNWY29Kbi1iWHhET1NmT0dEbGVlZw?oc=5"
+   },
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2MwUGxEa04xQVBxM3dfYm8yRzI0eWxQMEM4a29kYzdXWlloZEIwQ0x2cWROTU8wSnM3aS1MclZkZ0JMbTVvTmhCbU5XNGo2c2hiZmdGcGRReVBpVTNydmZEVzBpeDNPQk51OWE3V1VFbHJ4TjdGczhYbDZtdldLclpHZDFleDA4MzAyQXZHdk8tb0l0ZjBrQm9WNk9tblAweXExMw?oc=5"
    }
   ],
   "creado": "2026-12-28T16:17:21Z",
