@@ -50,6 +50,33 @@
   "sev": "sd"
  },
  {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Choque de motocicleta y mototaxi deja un herido con exposición de hueso en la Supermanzana 247 de Cancún",
+  "p": "Supermanzana 247, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/29/choque-motocicleta-mototaxi-deja-herido-exposicion-hueso-supermanzana-247-cancun.html"
+   },
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2JCNTdraWZqSm1zX3ViTkJ3Q01IZEtPYmpPSFpxRWFHcjdSR0lfckFMQVZXZTROSjhod1A5VFduLTA2d3g5WUg5Wm5EUjhNRWJ6YXpFNkdHUHBNUktRdHVRQmNVYzFweEdxclFlakhtd19OUkJ4cHVjdmNqa3pITDdoZmV6X2hjUm90dHZtQXAyQXA2bWw1ZmJKdnZFdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T22:39:54Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 247",
+  "id": "2026-12-29_supermanzana-247-cancun",
+  "lat": 21.196732,
+  "lon": -86.857562,
+  "pr": "colonia",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-28",
   "h": "",
   "ts": "2026-12-28T12:00:00-06:00",
@@ -2171,59 +2198,5 @@
   "lon": -86.86798,
   "pr": "tramo",
   "sev": "sd"
- },
- {
-  "d": "2026-11-24",
-  "h": "",
-  "ts": "2026-11-24T12:00:00-05:00",
-  "t": "Cortocircuito provoca conato de incendio en una imprenta de la Supermanzana 92 de Cancún",
-  "p": "Supermanzana 92, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "incendio",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaVE5NlFWd1BURXFkOFIyaDNhbEphMmhHcWJDT1BLX2czMm5pcjlncGpTdFJnZjZ3VVdVcGc5RzRhNlVqY2toNjNRVzFwSjhyY3MydUVGWWNvdTNLYU1KVk5Pa1VSaWJHZXZxRF8xMUZsendDSDdNek5HcUZmX3pzSjg2emhNM05Hb1JHeldFNGtVa1VrMEdoSThrMUt1SFQxX1JibnhYaDk1V09Qd00ya1pFQVFiWlJ0dEhIX1RrTEhkWmY2Z2JzQURqd9IBywFBVV95cUxNaVE5NlFWd1BURXFkOFIyaDNhbEphMmhHcWJDT1BLX2czMm5pcjlncGpTdFJnZjZ3VVdVcGc5RzRhNlVqY2toNjNRVzFwSjhyY3MydUVGWWNvdTNLYU1KVk5Pa1VSaWJHZXZxRF8xMUZsendDSDdNek5HcUZmX3pzSjg2emhNM05Hb1JHeldFNGtVa1VrMEdoSThrMUt1SFQxX1JibnhYaDk1V09Qd00ya1pFQVFiWlJ0dEhIX1RrTEhkWmY2Z2JzQURqdw?oc=5"
-   }
-  ],
-  "creado": "2026-11-25T02:14:49Z",
-  "metodo": "reglas",
-  "clave_lugar": "supermanzana 92",
-  "id": "2026-11-24_supermanzana-92-cancun",
-  "lat": 21.1679,
-  "lon": -86.852302,
-  "pr": "colonia",
-  "sev": "sd"
- },
- {
-  "d": "2026-11-24",
-  "h": "",
-  "ts": "2026-11-24T12:00:00-05:00",
-  "t": "Choque contra ambulancia deja a mujer lesionada en puente de Playa del Carmen",
-  "p": "Puente, Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DRV Noticias",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUZ2TEhtUFN6bXc2Ml85LXRnVUZiV3pwLUI0RnB3SjZaLXpONnZmMGNqSF9ZeUJ1N1NXam5XYThBRjV2b1NyZDZ6b0sxdnE3LTZ4V05PYUQ3U2laVm1RemlqQTNhM1ZTczAtQ2gyZ3BvUkNPSkxWZnFxdFIyOUdPWXJOdTNfbGN1OXZ2V0p2a1NuWXNVY1Ayc3R5UEN0UUFvbUZNSg?oc=5"
-   },
-   {
-    "n": "Noticaribe",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdzFadlJmMFc5TEMtcFdJT0Q2M0I0QjVQUkViT0dKUXNaLTRsMzBzTnVVb2pKTF8zWEJjTWR0ZnVqbDFNMzBNOEVoVUNIbkgwQnVUWnptNTctbE1NMDE1NWYyaVhOMWo1dDU4cDkyY1NpZ0twNEl0UUh1MFFGeVhNMTZTUk1abURQVHZvUEhNZm1VZE9YNHdhOEdXS1dHSzdMNkIwZDFOZmU?oc=5"
-   },
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTzI0aURCRUl2OVM0bi1jRG0xZHFKekpJRm54aGhybVUwVFRHVU5iaVk0YnVNVEJTdVRVS010UU5kN0wtVnJJMFVUb1N3dy1Id3R3VlZpMDl4WlNuVHQxeUI1WlpKTnluQi1ETEw5dDZNeTBUV3U2QnUwcUVGQlotQ3FsN21nMDc5WEZzSHc0bjUtY3ViTWFqMUJLTTVEM3RNNXE4RmxLdVFJdjJ0TTh6LVN0Q0dxTmNOY0pPTXNjT3JiUEJPYUQ3cnJR0gHKAUFVX3lxTE1PMjRpREJFSXY5UzRuLWNEbTFkcUp6SklGbnhoaHJtVTBUVEdVTmJpWTRidU1UQlN1VFVLTXRRTmQ3TC1WckkwVVRvU3d3LUh3dHdWVmkwOXhaU25UdDF5QjVaWkpOeW5CLURMTDl0Nk15MFRXdTZCdTBxRUZCWi1DcWw3bWcwNzlYRnNIdzRuNS1jdWJNYWoxQktNNUQzdE01cThGbEt1UUl2MnRNOHotU3RDR3FOY05jSk9Nc2NPcmJQQk9hRDdyclE?oc=5"
-   }
-  ],
-  "creado": "2026-11-25T02:14:49Z",
-  "metodo": "reglas",
-  "clave_lugar": "puente",
-  "id": "2026-11-24_puente-playa-del-carmen",
-  "lat": 20.659246,
-  "lon": -87.076495,
-  "pr": "lugar",
-  "sev": "les"
  }
 ]
