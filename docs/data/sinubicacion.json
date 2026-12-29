@@ -229,6 +229,80 @@
  {
   "d": "2026-12-28",
   "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "Publica la spsc el momento del accidente en el kilómetro 14 de la carretera campeche-mérida ¿y los pormenores?",
+  "p": "CARRETERA CAMPECHE-MÉRIDA… ¿Y LOS PORMENORES",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObFZaVTdqNUVvQld2RDNpZzgwVVd0Tl9fb1RkZ1lOX0NrY3BfUFhnbXd1ZjdQbmNlQkpyUmsyNHNXVVBHQlZhU3JkX24wZF85Um5JNUdPUkNWZDFYNkw0MXpZajZMUzJiNW1YeEgzOTNhZ3BSMTYwNVlhb2pDdjNJbXpqUHV4MHg4RW9CWlhZR3pIb0J1OGlhSDRsdW05ak9xQ05RcElhX3JPTDVCVTdPN3QwdVFTY2tDSnUyVUFwTF9kY2VoZDJ0eG9NeDdQMWd6VmRHd3NHWFp1d1M3WVRiMQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T08:06:38Z",
+  "metodo": "reglas",
+  "clave_lugar": "campeche merida y pormenores",
+  "id": "2026-12-28_carretera-campeche-merida-y-los-pormenores"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "¡Momento exacto del choque! Un autobús se accidentó en el kilómetro 14 de la carretera Campeche-Mérida. El per",
+  "p": "Carretera Campeche-Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Md29QSlZfYWZzZlFCSjEybkE5WC0tamFhWWF6UVJZNVExNkRESml0OXlhV0lQaGlNYnJNTVdTZ25HMk1ZS19oSzZPZHp3bGRncXpFZGl3?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T08:06:38Z",
+  "metodo": "reglas",
+  "clave_lugar": "campeche merida",
+  "id": "2026-12-28_carretera-campeche-merida-2"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "Joven alpinista muere tras sufrir una caída en el Pico de Orizaba",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTI1Y193b0hsdnU1azRkeHUwbnFtSEM4RU1YYUFVZ3ZPSkUtdktnNkFCdkdENWtjRF9PZWlUdkZ6UHdnNUU3SVVlM2tFbmJHeEhEQjNfai1paWNoOGRncUVkaFJNc1hGRFFMN0lSTGtDZEtyVC1XdUNzRkUzYlNZbnlzSmtFSjRsLTc1SzM0U0lDU1Y1dUI3V2R5NVFVMjlObEZ3NHRUR1V2S2JkeVllOVBIR0RaQQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T08:06:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-28_joven-alpinista-muere-tras-sufrir-una-caida-en-e"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "Accidente en la Campeche - Mérida hoy lunes 28 de diciembre del 2026",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcDQzV2w3Ry1fZ1lILWR6SjFaeFdCMGRUWUV4Mnpud2xSSDVCZlBUTXlRWmU5cE9hemVCTUFFRFRIYkRLU3VSUDBQYjMxYW1nRDJPaGtPN05fYXZXbFNQcTQzQkNTRU9xdTlCRThFUDlISEc0QTM1VC0zNmlseWVzWXhKX00zYWcyWTA5UmhiclotR21LdzItbEd6eEpmazhNenZzc2dnY1ItcHRJTHY2N0RVUldzenctcl9vMnU0U1RoOW84LW9TY1ZFaVEzWWc?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T08:06:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-28_campeche-4"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
   "ts": "2026-12-28T12:00:00-05:00",
   "t": "Muere Motociclista Repartidor tras Choque en la Supermanzana 96 de Cancún - Diario CAMBIO 22 - Península Libre",
   "p": "Supermanzana 96 de Cancún - Diario CAMBIO 22 - Península Libre",
@@ -262,6 +336,50 @@
   "creado": "2026-12-29T00:57:21Z",
   "metodo": "reglas",
   "id": "2026-12-28_chetumal"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-05:00",
+  "t": "Conductor de camioneta queda a disposición de la Fiscalía tras accidente en la Nichupté de Cancún",
+  "p": "Nichupté",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcnpHdkw5V3pzUllPeFdqM0FEMTJnMmluM2kxM3RsOWR3Qnp2NGxoVnlZLTlBV0dJS1YyZE4wRzRabElOLW9sYkxuNzFHd1RVVUFzbFFjdG1XX3VNM2xHTlNBSWRsTVpSZl9tRHg2c3BZam5QSDNER1NiUnlQdVNITlJMb2lhczZBM3hTdlJpMnpEeEVhQlNrQzB4eURuQUliaDZxS3dEQ1MtcGlwM1JpanJSanFPVXl5cktWSk5yOVlXQ19XemZST0IzaGxyQ19jdGhfWG5ObWJzaml4cDQ4ZVBn?oc=5"
+   },
+   {
+    "n": "Caribe Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNktoc0pHa2ZmMUxxdkhQcnoyOEtWTGRqV0ZrRTRWUGNxQmpKRU54aTRxekZvSlhzUThUUGFENGF4YmZvVldsS3VqMWtUM1hsdlUxVzg2YjFmbXg1bTVUMlRydDdIdEYyQnFXRVRhTXItSVdycmhDaHhWX0NQNThYbG52S09yVWkyNEJqMF9GYjE?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T08:06:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-28_nichupte"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-05:00",
+  "t": "Accidente entre motociclistas y camiones de basura en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDMWFJOVByeUFNMkdnYWNPSkJFUVlsUzFhTUF4bVJuUXdXdkwzTDM0bnFNUkpfN1lPaDFveVB6SFk2Y1lSdmxiZ2kxV1prQUk5Vm1Bek9KdnREU2tKcWI1M29sbU5zRmlIVWlRUGNfUFNOM1cxUll5V1ZSdllzUQ?oc=5"
+   },
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVGE3eEFZTkt0LURUenM1UU5vVVNPa2U1Z004NVlWOFpmYmx2N2VZc3o5YVhZYlM0Wk5lbmRKU3FlTmJyRE1RYkgyS1Z1ZDF6Z2VWNkxDMkJQMWN6Vm5LSFAzVDM5WDBIVmlDOF8tWVlCWUVZXzBMczBOS19oS2R5Z1dIQ3ZtMURCZFFKYm1FSlBSRnJmMmI3UmV2VWlqVXlXMU9veGdNVms2Zw?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T08:06:38Z",
+  "metodo": "reglas",
+  "id": "2026-12-28_playa-del-carmen"
  },
  {
   "d": "2026-12-27",
@@ -397,6 +515,10 @@
    {
     "n": "Aporrea",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuMzVKLU9aM3VsSUItMjMweGJxMjlwdWJrMHRleFdYSGpJeEwzWWJJTTBPcDIybUN6SDZBMld4LUM4cng1eU5faVh0QTN1OHZmdldmaVhGcEN0QQ?oc=5"
+   },
+   {
+    "n": "Prensa Oriente",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjdDbHdpaTlMTkVFaWwta2hocENaSUswRkNDa3ZBeTg4WGpkUmJPZDRDcUNZQnBrX24tSHo5bFMxdjNTNTlTNXJkWmo0cldaelJwX1FmWF9wNWNiUDYyN0x4cFZkSkdLMkJWYlVrQ3kxV2RfR3VYM2ItN2oxb1RuNlJmUGJ1TXJJWWx6aE9FUmZWSEdqbVJ3el9MRDZvd1BGcVNFUThFUVQ2Uk1xS3I2am13?oc=5"
    }
   ],
   "creado": "2026-12-27T19:36:38Z",
