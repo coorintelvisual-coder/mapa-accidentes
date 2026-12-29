@@ -2,6 +2,33 @@
  {
   "d": "2026-12-28",
   "h": "",
+  "ts": "2026-12-28T12:00:00-06:00",
+  "t": "¡Inc3ndio en hotel de la avenida Itzáes! El fuego habría iniciado por un flamazo o un posible cortocircuito; a",
+  "p": "Avenida Itzáes, Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Instagram",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DM3lHcXhTczVEOXlra3hDNzZjaURsY0lMMWdxelE0ek1uRl9WQ3Z6QXpPWmtLZ05jcTNvb1ZZU1Vyd0Y5ekxqY0JFRWxnREhSSmc?oc=5"
+   },
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWmp1VVIzQmtIcXdRN0hsMjNJODNWaWhkRFZOQncwZFVxLTM5VEdpVkxiX0RZNXRodUVXR1FTdXJWWDZUYTRfeFlBZkFzdTBTUWN3LVRkNnhvVWpXRHFJZEN1aURERFFGMnJfeU5rdjZHUXpUd2dqOWtzR0JOMC1YRWlfYk1KXzdJSGZ0SmVIRjFteGxzbktUTS05VHZMaFUyVmdmTlRHbmlBUENObU400gG0AUFVX3lxTE9Rck10d1EtcDVpQWo4QWJZbTZKWWMybkVkMG1EOE5acGZjS05BSm80TXVBNGFENGJGTkhyMTdYSUJFUTktaGJuMnF5dnFEbVdDVlVjTU5vcGhMaEhzTmhFd2dmTlk2OXN2OWxNbzh3Q2djeXRMdWNLZElsUWxBZHNZcE1RNWk2aGdzUDNId1cwQ05DRWRMb0Nvd3ZlNkotZWlOU051RlF5NlR4dUdzOHNQTV9rNQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T00:57:21Z",
+  "metodo": "reglas",
+  "clave_lugar": "itzaes",
+  "id": "2026-12-28_avenida-itzaes-merida",
+  "lat": 20.952772,
+  "lon": -89.64537,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
   "ts": "2026-12-28T12:00:00-05:00",
   "t": "Trágico accidente cobra la vida de un motociclista en la avenida Nichupté de Cancún",
   "p": "Avenida Nichupté",
@@ -19,6 +46,10 @@
    {
     "n": "Periódico Sol Quintana Roo",
     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tVGFZZ3pYLXo0Nlp1aXdTVDBXcjJsbDdJbE1xazB4M1N6UWVuaDBUU25mM0M2QU96QUJhMDdzNWJFNXI4ME84cWdBa294YmpsV0N0Y3R1cGNQem5RNzcxWVBVSEF3VVZib19PVEJNa3k5aGvSAXtBVV95cUxNSDIzRG9CNnpyS2dRa3FxblU1a2VKajNlS0dhdFpmSXJrbDIycGpPUUJFOEtOeGdURUFiQWxoNFNPbDZ3ZTFfUU1TWGU5TlRYYkhrNzAySXljbmxUX0ZuZTVoMjZvNUZMbTdDS0Z2TGJWZThndTNFMFZEaVU?oc=5"
+   },
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUJxU1hzMXlDM05SY1pxUVU3NEptdHVwTy1kak9aYmw2aklKWXpTc0pBRkpiQWpZU2puWHJCSi1lcHhMQktwNXNKME5udzdtNS01VkRyNjdOT09iTFhncmRjUE1qVmxhX2t1MlRuVDA1Wkt0WV9panlLdThqWEJHTVd2NWVoMWkyV01IUWN0ajU?oc=5"
    }
   ],
   "creado": "2026-12-28T05:58:14Z",
@@ -29,6 +60,29 @@
   "lon": -86.854019,
   "pr": "tramo",
   "sev": "fatal"
+ },
+ {
+  "d": "2026-12-28",
+  "h": "",
+  "ts": "2026-12-28T12:00:00-05:00",
+  "t": "Una familia pierde su vivienda en un incendio en la Supermanzana 73 de Cancún",
+  "p": "Supermanzana 73, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Palco Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVIyTlNhS015RzQ1aVdDVmFGT01aLWFKb05fa1NWRkEtNXNYbkd0V2RIalNYZi1IMmJIbXN1T2JkcDFUbWJYcmdtaDVkT1JCOXpDNmdxNVBPV2taNE9LaThTU3NvbG5sMlNzbTdBcEVHd3RPU0RMU2ZqZnVhT1J5eXFpZTRxOGhRbXhQQURfcWl2WlRfRG5pZE1XRS1tRjZVUncydE5zaTV0UThlYXcyRHp1ZEtTVXgzVXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-29T00:57:21Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 73",
+  "id": "2026-12-28_supermanzana-73-cancun",
+  "lat": 21.174907,
+  "lon": -86.841302,
+  "pr": "colonia",
+  "sev": "sd"
  },
  {
   "d": "2026-12-27",
@@ -2112,64 +2166,6 @@
   "lat": 20.659246,
   "lon": -87.076495,
   "pr": "lugar",
-  "sev": "les"
- },
- {
-  "d": "2026-11-23",
-  "h": "",
-  "ts": "2026-11-23T12:00:00-05:00",
-  "t": "Cinco lesionados deja choque entre camión de basura y transporte público en avenida Tulum",
-  "p": "Avenida Tulum",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Fátima Vázquez Digital",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUWxYLWxKSkJKZHVuOVY5SmtEZkpaWTR6c3VzZ3pmUzlzb3BGTDRXRnZ6d1hfQXk3Tk9SM0x2QzRHdktUS1l1U2UzSlh0WDl4UkpGOUZ4SXlmWFI2Nm1FOGgyY1p4XzVqbEpvZWFYYUJXdUhMelNzc2Fjdm9WZHVvUFVHanVUOU9GX2p3Q0gtYUwxVUNZRGVpVldjTkVkMDR0bVlEbkZwLW5kR05STF9FRE9yRXV3SzBWVGFQRVhpNkxsQ0ktVmFfUkI0XzBPbXpOOHZSZEFFSQ?oc=5"
-   },
-   {
-    "n": "Turquesa News",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDQ4TkNHU1hMajVNY3B2Q2FSUzhGRmFjaWlNeWtLTkRjRHk0TmN4akxPWldXMWVuOVlxYUlxUG5VZW1EVzBkUWRqTzl2QmFZbzdtTnhXWnIyZXMtNXpFVUdVR0VxbVY2RUhIU3YwRG10VVhtTXhVSFZhTWhoZlJjQm9STTdvTGVLdDk2T2l4X2FuUEtqVEVnOWtBR05CNVNvbDJCV1VIUU1iWFliV0hkS1lNSjByeWs4SWxGOFozcm_SAcYBQVVfeXFMTVlTYlVuNUZuS2d4V0xXZTFLbF9xNExsQXZRRG5CSEstMzZjd0hLeHJVbkM2NVNKTGY3UUhZOG93cmRaRmZBNDJDNHNrODFkS2s4UnJULTBxUlBrbUtVMTQzeTE3ZXNtMjFNUS1PMVhUX0QzUWVzM2I2emltLTVpVlZSMzBvbWpUNzI5Ym1uU0VQSmJtX0szYnZHZGl2aVpoVFk5VGhSWDdGZm4wWXhmQ2hjTUdmYm1fci1wanh0cnNjUDU4cGxn?oc=5"
-   }
-  ],
-  "creado": "2026-11-23T21:12:12Z",
-  "metodo": "reglas",
-  "clave_lugar": "tulum",
-  "id": "2026-11-23_avenida-tulum",
-  "lat": 20.207887,
-  "lon": -87.473117,
-  "pr": "tramo",
-  "sev": "les"
- },
- {
-  "d": "2026-11-23",
-  "h": "",
-  "ts": "2026-11-23T12:00:00-05:00",
-  "t": "Choque múltiple en avenida Colosio de Playa del Carmen deja a una mujer lesionada",
-  "p": "Avenida Colosio, Playa del Carmen",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "La Revista Peninsular",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFhXY3d0QW9hcDlVMUtMbU1QTHphX1RWdjExVl9NOXotN2czY1BKZmRTRHU4QUxSNDZSdm1TX2JUSTNFUXY5QlN1aXJIdTRQeUpUcHUwVjFXZ3BVU3dmdzRtZTY5c2NWNGtMc1VkNzM2R2xiTkkwaDdjd0JuRGFqUG93dXZWZEhuRWdIZ29FNElLSk1DR1BlVklSS3MzV3AwUm1HVlI5dnZSUVhBZnBwYi1pQXdvZXZXTWhUR0M4dVE1UQ?oc=5"
-   },
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEZzVTZkckFHOHh6NzZ5RVhLMWZRVnBITXBKWU1hRlJlQ1pjRU5fZGdlemhrVEMxQllhOG9vMGpXMGZMbjZhVm5tMUpoSVBRTFROdEgtTDV5UHZLRU41UG01YU1uYU5BalVhdXZCd3NiZ2xHRmdlMHd6aW9ZM2d1bm81N0hod2xzTng1M1lyb3J4QUhVT3I3bzdyV016emplM21FVmlVYmdVUjl3UERYQl9GNE5JVXlLTTNPcHpRYkdqUdIBxwFBVV95cUxNT01rTmhLYlk4NFl5ZnVhQkY1NkVwMnZ0akxucnRkQ0liQnJkWVRrWkllM2lYLWRSQ0s3M0RRRVVUVTVQN3N1bXUwOWZFN2RaX2dpWXhBSFhWNjBjQU5WMUtiZnF5NzRpMDh4NWNtMGV6X3RkLXR6S3NrS0hPem5KQ2x6Tm1KSy1jMGZwVXFvWklRWk9kQlNCWGFPUVlZWk42R1ZrdGxqcUU3M3pFN0NjRW8tS1g5dF9yX1U0S0hXekVCTEhhRmVv?oc=5"
-   },
-   {
-    "n": "Noticaribe",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVl6S0ZFY0QxSWJXbVIwU0dRek1hWS1BMHd1RFYyTEpaQ0Z2UE9pT0tMekMxb1ZycllscktxM0F6dFNSMlNBRjVTc0x5NlpSVWZiZVYtUGhlb0tlVEE1bDVtWWFjbkIwekpvM0cwZEh4NFY3SU9BRVZ3QTNpQkRIZ1FaVFYzV2xKTVBOU2JhUXV4TjVFYV9hWjRndVVXOXZ3MGRkZjRtejAxOEJJbHRlbjBUd19HM1d5NENj?oc=5"
-   }
-  ],
-  "creado": "2026-11-24T17:28:55Z",
-  "metodo": "reglas",
-  "clave_lugar": "colosio",
-  "id": "2026-11-23_avenida-colosio-playa-del-carmen",
-  "lat": 20.638419,
-  "lon": -87.064016,
-  "pr": "tramo",
   "sev": "les"
  }
 ]
