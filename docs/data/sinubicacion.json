@@ -1,5 +1,27 @@
 [
  {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Embarcación abandonada con registro de Miami se incendia en la Zona Hotelera de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa2RzN0dLbkVLVFJUbEdDUjNVUHhUVkFHYzNWZ3czek9TSjhyMm90TUVZcHhxQ2k4MU9TSEY3NGZ3ZVl2LWtiLU9fZWxWMUJHdUZKd2JXMFNrZlVpRjh0c3RhaE1VejE2WVprQnpicklldzBEb1JQdmZZTFVOandnaFVjWWRIa2U4UEhwaWhmamxnRllrOXRFU0x5dzBJVVkzaUV4UFIyUThTU2d6alNsZGxIRHY2M05ST3pfLUVJeXhYQQ?oc=5"
+   },
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVVGMmVDQXlLMWdnVzdxODY0aXZWZWsxYzR1XzI3ZTJMb0hTZm5iamtyUGFzb1pQODBkVERkMlFVOHRpWFg2dk1vUHZUdTBYblhPVjA1MmhFY21FQWdKdjRYZVJiUVRjQnlkeEdMTkNuQXFSQjBXUENhOE5STl9RaFpaaHZzREhNNzFRZUJWcw?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T11:44:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_cancun"
+ },
+ {
   "d": "2026-12-29",
   "h": "",
   "ts": "2026-12-29T12:00:00-06:00",
@@ -93,6 +115,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTM3UXpwQzk0LWQtMkpuNl9vM1B3RnR4R3Q5U0JkV1luWTB0QXZ0clgzMmlUTXhtUlFwVGZReW9wZGl2S2hiOWEycjd2eFNmVWJISHhtZU5EUVA4OVY3QTRRQ3ktWGJMa0dkRDF0MTNXRGdDd1Q0MlBjZ0xHODM2N0JENldCaGVyOW81ZEprZTBHalFLVlFjdzE3dU9IQmVHcDg4NmxibmxLSDRzMGtidnVOZmVkRVNKUW9YaUdpdFRkQU9uaEpQedIBzgFBVV95cUxOTi04dldpSEVZMHVOWkpFNUdFR1gydmNBVzZRS0tESHltX2FQM25TQmVROHdVS0hubG1hUVZnbnhQV1hqOWJkdTkybDFiNEdyNW1DNVJSbTBXQm1IbjVCNmJkVE1ZX1BWeHBGMmVyVzF0SmVZcWhaU0lSLTNZZ0V1SDRGa2dyaFZDc1d5M0ZMbVBtdXgwWUhiWkc0RU15eS1rQmd5NDhuX01ZNzR2RkVxcElUNjFNb2JxTkZXZlV0Wm1iMDZfSS1oMGNiZS1hZw?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSURYeENpVm9yWV9RQzBxZDNUTDlLcENzRGtJTmNUTWRsanc0ZWdqYXhkRThuOUJxSDlodHVfVk1ZMDQ2OUZuWGcxYmhwMC1sMkQ2Nm1UNDA0QXZzellENXJJYXd6OVByUEhWa3FTMTVMQl91NEdCbnNGYkRaY3R5Z1Y1TkFQX2praTJ4dW9QcmpIMXRVbDZiaUhJSUc1RGRjbldjbFA3bnJyUi1ZMzl6RFFYQQ?oc=5"
    }
   ],
   "creado": "2026-12-29T22:39:54Z",
@@ -242,6 +268,24 @@
   "creado": "2026-12-30T03:26:23Z",
   "metodo": "reglas",
   "id": "2026-12-29_campeche-3"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-06:00",
+  "t": "¿por pirotecnia? vecinos de tixpéhual se quedan sin árbol de navidad tras fuerte incendio (video)",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGpkX2xLVjAzOXFIZXJsS3JrSFRFRVpnUDVPMk1nSS1wZjROeWU3UU41VFJaQWhVeHpfMjE1QUdCVWhrYlVuSWdfc0YwRC13VEYyM1IyeFo0THNEYkoxUjRqbm9jTkZTTEk4ZVJxVHFkUTZseDA1UFB3WW5DRlBKZGpCcmZJczdCU1I2Nl81V1I5UVdkc0ppc241R0hYbXNKMkpZZHRJUDJKbGVoWTJHVGpROHJTV1pGaExNNGZrd29sX3BfWFdLOEVMamlDUzQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T11:44:55Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_por-pirotecnia-vecinos-de-tixpehual-se-quedan-si"
  },
  {
   "d": "2026-12-29",

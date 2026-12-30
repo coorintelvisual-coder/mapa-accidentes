@@ -100,6 +100,29 @@
   "sev": "sd"
  },
  {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Incendio en la Supermanzana 103 de Cancún deja dos vehículos y una moto afectados",
+  "p": "Supermanzana 103, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Galu Comunicación",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHlVVDA1RWtfeVFnUmE5TkIzNjN5eU5keXZkRzk5cWRUZk43eWRjbXhFV1BlR29PTHpyZDBld18wUWE3czU0RnhMSDdlY1l2czl3VXNCSXEwUC11RGxYVnh3VWo0dU9BZk1kZXZ5QlBTalcyMjNFdTFUYkh3dDB4ZHdBejBwRUp4UV93amU5TmdTZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T11:44:55Z",
+  "metodo": "reglas",
+  "clave_lugar": "supermanzana 103",
+  "id": "2026-12-29_supermanzana-103-cancun",
+  "lat": 21.10226,
+  "lon": -86.765321,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-28",
   "h": "",
   "ts": "2026-12-28T12:00:00-06:00",
