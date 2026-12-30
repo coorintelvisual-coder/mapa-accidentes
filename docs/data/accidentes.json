@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Choque provoca caos vehicular en la avenida Gobernadores de Campeche",
+  "p": "Avenida Gobernadores, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/30/choque-provoca-caos-vehicular-avenida-gobernadores-campeche-2.html"
+   }
+  ],
+  "creado": "2026-12-30T19:23:56Z",
+  "metodo": "reglas",
+  "clave_lugar": "gobernadores",
+  "id": "2026-12-30_avenida-gobernadores-campeche",
+  "lat": 19.842297,
+  "lon": -90.509252,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-29",
   "h": "",
   "ts": "2026-12-29T12:00:00-06:00",
@@ -2199,50 +2222,5 @@
   "lon": -86.881346,
   "pr": "colonia",
   "sev": "les"
- },
- {
-  "d": "2026-11-25",
-  "h": "",
-  "ts": "2026-11-25T12:00:00-05:00",
-  "t": "Carambola en la Av. Portillo de Cancún deja un lesionado",
-  "p": "Av, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "DePeso",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOC1wT1FuejBTUElxeUFBN2VNcnMtTU5nQjFXZm5ZdG1lUXdwZnFjSGNDalZ1U1hwVVJrbW9SdktJT3ZHQ2M5cm9tc3JoTU1JQWxYamF6WlB2OHBWNzdUQnZ4OU1kT1hrWmVRazRNUGdfNWpNZndXVk9NRFNpNW5saW9XZzJqNDRGaGp2Q2wza2FuQk1pZ3hTb25rNA?oc=5"
-   }
-  ],
-  "creado": "2026-11-25T22:23:43Z",
-  "metodo": "reglas",
-  "id": "2026-11-25_av-cancun",
-  "lat": 21.148945,
-  "lon": -86.854494,
-  "pr": "tramo",
-  "sev": "les"
- },
- {
-  "d": "2026-11-25",
-  "h": "",
-  "ts": "2026-11-25T12:00:00-05:00",
-  "t": "Mujer motociclista sale proyectada por exceso de velocidad en avenida Kabah de Cancún",
-  "p": "Avenida Kabah, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHIxa2dzRUNWUTM2OWtDN1lTSjFkVmJpWFczRjF6enRHUlBFSjVGT1J6elg1WXF1Y2xIUDZUS2hwUGEteDdGMm9GZWpmQUVvaWw0NnlPUXhzNTlNeTdCV0ZsRUprOFBBX2FSeGQ5WXk3QlRuYjlOVUtfdm9hOGVKRmtMc0F0b3BQaVJ5azBTcGxFZWF4eGxKNlp0NFM1RnFXcGkybHN0SEV3Tk5vcGdWV3hSN29nNHJRbHJlRVpUVFBqZV9pYWw5VkxLVDHSAdIBQVVfeXFMTmZnTE5MZ0pBNDVFanRzS2trbHVkZVNLbnRmMFFybzk4bnR1dXU5TDJ0RFR5QnZkY2ExTmhULWtOVzlEbnNKZFF1WU1wT1RQVFhBc29ISUVIdk1vTWJ0YVNOVk9pRURsODV5LWJaQzBKMTlDWjNLMUNwNzZCZEtlY3RaZmxJd3FaRXJzdWpXYzk3MnNxM1RzVWpicHFoWWhPZ2Zqa29jZGRXdVVhb3AtbkI5RFp4X0FWLXM1TWJ0UGpxdUNrOGpVOG1hUEZJZzYtdFFn?oc=5"
-   }
-  ],
-  "creado": "2026-11-26T04:54:47Z",
-  "metodo": "reglas",
-  "clave_lugar": "kabah",
-  "id": "2026-11-25_avenida-kabah-cancun",
-  "lat": 21.18728,
-  "lon": -86.86798,
-  "pr": "tramo",
-  "sev": "sd"
  }
 ]
