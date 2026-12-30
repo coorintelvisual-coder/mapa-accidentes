@@ -77,6 +77,29 @@
   "sev": "les"
  },
  {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Motociclista sale proyectado y cae sobre un auto tras chocar en avenida Nicolás Bravo de Chetumal",
+  "p": "Avenida Nicolás Bravo, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGszaTlEY0ZwZW5sRTJsT1oxVW9seWY0ZXF5Y3loVFMxeHFWSjA0cEVWeDJ3NzAyLWNHQVdrQ2xYbkhMRWZxN01qVnY4Q20tMnpicTFHR0tvOWd5cWM1Z3FnU2duNFA0djUyMGlRd0p4ZUNGeW02MDlycmt3bmd6SlZNYjFPdC1PTnByVWVnbkRfcEZNU04xOWEyRFN2dThLdHRYUDZ2ZlF0anBrNUx3ekg4cFpxVjJkSjNrQ1NILTZtMF83ZGo0akhjYnY4Wk10NVBR0gHYAUFVX3lxTE82ZFl5WHh3ZkZ6RnpMRzJQQ2c3RXk5M3BQN2JqckcxV3VCUE5QS21tS0JfZHZuczh5WVB0MkozV2l6cHVjaURaY1lVYk1QS0tNWno2VlpyVWtYelUtN3NKcFZQVG56WEppamlqZmNZMUg4aERuQ0hENzl5Z0kwT0xST3h3dE1vdjZTSkg3aVVoRjhHN3lEWk5McEVfZWRaQktHdVVOWFpUanN4X2M2T05aZ3JZdmdNeTZRMjBPcUd3b3AyYjBJTUV3MVE0MW1HaDZaTnFaZndjWQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T03:26:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "nicolas bravo",
+  "id": "2026-12-29_avenida-nicolas-bravo-chetumal",
+  "lat": 18.535725,
+  "lon": -88.305447,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-28",
   "h": "",
   "ts": "2026-12-28T12:00:00-06:00",

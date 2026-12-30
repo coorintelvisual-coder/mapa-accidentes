@@ -210,6 +210,42 @@
  {
   "d": "2026-12-29",
   "h": "",
+  "ts": "2026-12-29T12:00:00-06:00",
+  "t": "Motociclista pierde la vida en trágico accidente carretero",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc041RTM3NHNBUFZ4M21LaW1vX0xqdXFrSFFfVHBLNk82Wmd4V0RFejh0UFk3ODdqZXhjTElfdDk4T1lYVDJEQ1lHUkI2LTBwLW14VGt3ZUtld1BQT3N0VTl4LUVzSlNTMXVpWkgxQlNoeFJ5R0lqclB5TjVZQVZVWWlMRjU4LWk2?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T03:26:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_motociclista-pierde-la-vida-en-tragico-accidente"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-06:00",
+  "t": "Llama Alcaldía de Campeche a prevenir accidentes en Fin de Año",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Jornada Maya",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWoyR05sczFDdWNtQ3N6MEJwTDVCZUdpN1VUd1U0RWQ3dnl1QXhMaU1kNnZnYlVTbGRDQkd3Tk5pT0tqblZDc05sNExUV2Y4bmlOaWhiWjJGemdqMnJ2STRUakdlMFZ2T0JxMGw0STdiTFFtVnAwMzZzdFhJb0hPZ2xLY0JqUEV5Q2dYekp0VjNCQ2ZoUEtRVlQ4bHl1OVpOZkFHbGxzczNVQjQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T03:26:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_campeche-3"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
   "ts": "2026-12-29T12:00:00-05:00",
   "t": "Accidentes simultáneos dejan a dos motociclistas lesionados en Cancún",
   "p": "Cancún",
@@ -404,6 +440,42 @@
   "creado": "2026-12-29T22:39:54Z",
   "metodo": "reglas",
   "id": "2026-12-29_benito-juarez"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Moviliza a cuerpos de emergencia incendio de embarcación en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVhDd01YX0JVZkRJbmRuRVcyb3RWVE5iY3MxeUwyTXNKbnJhM1dqZHljUWg1bHV0MVVsY3BGRElfbnItdkpCVWp3aEljcFVhTmotaTVQSm40Sk5hYjk5TmxmbTJVQkh4bUoxclkxMm9JeWV4ZWlGZ2x3SUhIZUNuQWZoWkJ6WVd6RldXalp6ZjJtQkdYazJFVNIBoAFBVV95cUxNb1dVUmdOak45SDk4M01vaHZvSTh2MnFDSXVTT1N0dnpucGtYaUpCaUJtbHdLSndYRTdmU21LZmdGYU4wRUJUZG13b2FzT0FPMU4xVHNlNmZsbkF5S0E5YTRjX3daZ2JheWl1endwZktIb2FPSnN2SEc3V21nMEpYdkRtcWlDeWNBTHRtU0tzQlVaX2pjZHlnWXhIZmljb2Zz?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T03:26:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_cancun-4"
+ },
+ {
+  "d": "2026-12-29",
+  "h": "",
+  "ts": "2026-12-29T12:00:00-05:00",
+  "t": "Autobús de Tucsa vuelca mototaxi en Villas del Sol",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmFOeTRZVXUyTGJfekRsRG8zeVpsWF9yME43NXZXQ04xSHNFbHh2VVgyLXZVT09WVFl2NnZ6YkxMczVTdmpPM29IdUV6Y2Z3dF9raXZtc0lKbXRFcy1OZWNaTy00TzQ4dElrQnFPMkRwNm1QNFVsdmd3UV9OWTZGTjJXUdIBiwFBVV95cUxNR0hOWG92eW5MLWdHVENveWVwdlZhSHY4TlBCQ0RpV2hua2NjeE9mVzlnYUVPSGVaZXZxQllVZGxGejI3MFNibjVZVzZoVlBNSWhEVGxuN1BZWEVuaWN0dnVLWm02VTNnc3F5LXRfREY1STdDZ2F3XzlZVURHalpzZTE1RS1DeFBoUE9J?oc=5"
+   }
+  ],
+  "creado": "2026-12-30T03:26:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-29_autobus-de-tucsa-vuelca-mototaxi-en-villas-del-s"
  },
  {
   "d": "2026-12-28",
