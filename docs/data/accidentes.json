@@ -46,6 +46,29 @@
   "sev": "sd"
  },
  {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Una mujer lesionada a bordo de motocicleta tras choque por alcance por la colonia La Playa, en Champotón",
+  "p": "Calle 15 A, Champotón",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/campeche/sucesos/2026/12/30/mujer-lesionada-bordo-motocicleta-choque-alcance-colonia-playa-champoton.html"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "15 a",
+  "id": "2026-12-30_calle-15-a-champoton",
+  "lat": 19.338591,
+  "lon": -90.726364,
+  "pr": "tramo",
+  "sev": "les"
+ },
+ {
   "d": "2026-12-29",
   "h": "",
   "ts": "2026-12-29T12:00:00-06:00",

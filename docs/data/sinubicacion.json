@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Camioneta sale del camino cerca de Nuevo X-Can, en Quintana Roo",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2ZZT29sNTdLUGdIZFlqdnRBYkdjc0NDTW90TURoTmtlTHNHeTNDYWszSE5zS1RzUDRXWVNEMC1EYWRISFczbEVoZk9EUERzRDNkY3J0M2pwODNZWW5LeTdoS29sWTN0cjFfVmotYlB5N2pIcHlrNEVRZlpVRUNrZmQwUXpTa1AwSTFuXzVGR2xPWE5ubktmb21yMDUzM3NRNmNfeHRqNnNoc1dxRHJYRHM5ZGhOOFUw?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_camioneta-sale-del-camino-cerca-de-nuevo-x-can-e"
+ },
+ {
   "d": "2026-12-30",
   "h": "",
   "ts": "2026-12-30T12:00:00-06:00",
@@ -129,6 +147,173 @@
   "creado": "2026-12-31T00:58:37Z",
   "metodo": "reglas",
   "id": "2026-12-30_tizimin"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Trágico hallazgo en la Mérida-Campeche: motociclistas advierten de violento final para un indigente",
+  "p": "",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM2d0Q2ZDbWJNcVpWR1FxSmlVY3pRTF83OFFVS0pUek5fOXR5X3dNNE1pd2h0TWxmcVFodXNEdVBhRWtYUG42cGpyRUVJaHVOWUVQV0R2ajZYWTlsMmt3TC1FNnVkeExUZlQ1Z2hsLXZIalZEaVFrMFIyTVlsNjVJSk52c3lOZktWWFZqREhadWZ5d0lhOUlUQ3JMaERVX2t0RlBLQ2FhamV0RTNKendjTk42VkJaYTd4SFV2eFAxdHQ1NzNJbjh6VGhoX1VZOEwxWTFENi1kLTA3TWZlWl9tU3VB?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_tragico-hallazgo-en-la-merida-campeche-motocicli"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Accidente en Nuevo X-Can: iban de Valladolid a Kantunilkín",
+  "p": "Valladolid",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Palco Noticias",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRkNDcHBTUHdGTDlKbUpaUFl5aHBSZmt4SDhrMWtSbHp2ZjVnWkI1Ymp2UWtQbENTS2h6UTVSOEdGNy0xcmhKQlFkckJ3cE9vTEtHQ2lWSTI4ZlRUcUV0WGhNTU9VNlM0WklhVnp5bDJyX1JGWW5hSzhvOWYwMUp5TXRVRGQ4R0ZPbG5GOHV6VQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_valladolid"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Muere una persona atropellada por un tráiler",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51clZaZU9sSzdsRVpfMlp4NEI0QkFzaTBuTm9xcnpzMDA3OXJYNlNyMndfa01ZYjJ6LUh2aEQzYTUxU1NqS3BkV0YyZDZPWjhweEhBT0pLLThiTzhMaEswcldEMnVnbUFMQXJkWlljM3dfTm92S0E?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_muere-una-persona-atropellada-por-un-trailer"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Volcadura en la Carretera Río Lagartos-Las Coloradas Deja Ocho Personas Lesionadas",
+  "p": "Carretera Río Lagartos-Las Coloradas",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnNEWkFZT1dYUk1ZcXVQNmU2b0NNbXlWLVlqeVlySFlvemExTG1ZbHZxQS1tRmxWU19ITzRPWVdScDJmZzZXTFc5LVVKcm1NUjlRWEVETTRET0JYR1NhZ2RSUjJhUlhQaW8tTi15WFVLS1FFYTRhdDBOUng1YjhNeDFRUGc2SDk2cjU4TVRZeHo1a3BXNlJrOGZXVTJwYTY3cG94M2U5bnZiZGVGWXc?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "rio lagartos coloradas",
+  "id": "2026-12-30_carretera-rio-lagartos-las-coloradas"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Volcadura en el Periférico Poniente deja 2 heridos",
+  "p": "Periférico Poniente",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Sol Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSld5LVF5UEdEYXFSSDVXWWVlN1dDcU04RVN1UmpZUkZ3eDdwQzF3Q2RNVVJpTTlKem54NHJ1QUhPUWdUSGExTXBmWVhZc2VUZkJRVnhId09EUmdsMEVDX2tCejBmenY5c1ZKOWVYUGdtOEpJRExlWDRucGVQdw?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "periferico poniente",
+  "id": "2026-12-30_periferico-poniente"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Joven motociclista termina en el pavimento tras chocar contra automóvil en pleno centro de Ciudad del Carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY2oydS0wU0VYNGNZWm9faGFLdk85aWJ3cnl0eHQzanBwazUtMWtzanE3bUphQkZCUDRMRWt6R3JjZFZuM1pzdDdkbWlVMl82enFmU3RzSmJrLVpNSTNISkk1WVQ1bEFrUzM5aVQxemdlNnFDMFVtWFJwVWtPZjZ6ZXJNc2pYSmlHRTJ4QkdZVGhaOW00Tkt0YjJNSGlYTGlxUHpnS2VkMlBkVlBOd0VQUlNkNHZ1R3NyWlBZalJSdi0wNk1FbkNsYjBhQndhTEhlX01DUFJqNzVWZVZUckHSAeMBQVVfeXFMTnp2MmRJbjZjeks4MjdGdzF2R0R6Ump3V05tT2tyeE1JMmtQbDg0ZC03UTlSRXlpbFE3WmZUU1Buc1d2d1A1NWduVTBSQzVqVGR2TTA5WGxZbDlwSzFDZ1dwQy12RzN1c21iQm9nVUktQTQ4Q3o0LW0xRHpNdmlsVzk2VmFxQTdVWWtIQjVIUDNaN3YyRllTdkdHRTZNaVRoWkpfRlByNWhMNWxSTm5BRDR3eFNWZWV3WEJ6ZTFtTWdjYlNvQ3hSdHdOcTRNaFY4RG9xU3BJMTJJMF9GY1EzWDhkSFE?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_ciudad-del-carmen-2"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Motociclista, hospitalizado tras percance con una camioneta en la colonia Xoclán López Portillo",
+  "p": "Colonia Xoclán López Portillo",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT21Mc01zcEswVlZCSTZqV05WMUIzdlVXemU1VDFhdlB0aWg1Q3AwRlpiZDBuams3T1dDQm9XT2VIVkFobzNZN1J6TndNVDdwMmtFZHJUdzlVYndVVGN0QmpoTkhuZ0M4eG1aSVNoOTNhQXo0cnNrOVJGbGhtZTlvN09NR0JqRTNTdHVEWnlDbHJfcHhRQ0VxWjhFVlJXWVlOYkgwQ1Y5THE2N1QwT3BlVndHMzBsSU02TXplUVdhLXM3cXJEQU5jZjl2TGs5OXlWRnNISFhURVIydUlq?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "xoclan lopez portillo",
+  "id": "2026-12-30_colonia-xoclan-lopez-portillo"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "¡quedó inservible! camioneta se incendia en la colonia francisco i. madero de ciudad del carmen: foto",
+  "p": "Colonia Francisco I, Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2NIdWlvazh5d1ZwR21vSGtjNnRYc1pkbnhTT013dVFlbnpaZms1enBySTc1OFlySTBycXBaM3ZRa21qYWZZdmNWcVU0ZnNXcUVMRlRFWWVSVnhmYklYLWFDZ2c0a3p0OEJnQ1c4RVRlMzJIdXoySVR0QkM2NHpraU51UDFrRlQtbG5xQy1TVF9CT1dEYXBMMjBRLWJYa0tjMGFlVkNWRExrXzhOM0F4ZFBGZXY3Xzk2T0Q0NnAwVllTd1V2QjU5cFRpdG1YbGF0b0ln?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "francisco i",
+  "id": "2026-12-30_colonia-francisco-i-ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Reportan fuerte choque en la colonia itzimná deja varios lesionados, ¿qué pasó?",
+  "p": "Colonia Itzimná",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFJjUmFyeXZiSWdLajM0anJuT0E0U0NKTmNkZENJcVdpeDYwQkxBemlLQ2NKYmNZOXZ5dlFfX3Bma24wS3RZamhCRUFkWEI5ajF5MGQtUktvZHZkU2xYRUx4a0oxYmUtWmxJUkJpQUxQck00SkY0Tjc5NmF3ZXV4QVBjTWVMUHJIenZiWEhLUTZicFNxSGFNaFlYWU56czhudVkxU1FuVnFfdTQycEczeTF6dm9Zby1q?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "clave_lugar": "itzimna",
+  "id": "2026-12-30_colonia-itzimna"
  },
  {
   "d": "2026-12-30",
@@ -308,6 +493,24 @@
   "creado": "2026-12-31T00:58:37Z",
   "metodo": "reglas",
   "id": "2026-12-30_chetumal-4"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Investigan si incendio de yate en Cancún fue provocado",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnR5a3lGNWpfdXJVNUUwaEExSlYzUWN0WXVPWWhJa1FKc0l3aDc1X3VQU1lTTmpyX0I0RENqRFNhcmtveG1aTXQ0NnpuMnBXYUppTWJfRmRyY0lQaTV3X1lldjQ3bzhLclJ4WUwtalRuRWYtR19UdTJodTc4NDVxMUpBM2VVa2daaFN1REwzdFhTVTdXSWZr?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T07:52:23Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_cancun-3"
  },
  {
   "d": "2026-12-29",

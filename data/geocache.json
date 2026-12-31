@@ -695,5 +695,10 @@
  "n|avenida colosio, campeche|campeche": [
   19.830314,
   -90.53674
- ]
+ ],
+ "n|calle 15 a, champotón|campeche": [
+  19.338591,
+  -90.726364
+ ],
+ "n|colonia francisco i, ciudad del carmen|campeche": null
 }
