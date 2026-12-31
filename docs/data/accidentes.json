@@ -23,6 +23,29 @@
   "sev": "les"
  },
  {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Dos motociclistas derrapan durante presuntas carreras en avenida Colosio de Campeche",
+  "p": "Avenida Colosio, Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1NiT25uNHlWMGVfN1Y4dEN4MWV6cGV5UDVRTDBtRThtWXhaOXRENFFwLVZmSEh4bDdjMlZGSEJWZGdEUlhCd0E4aGpBTWxWbmdPV3V6Q1l6dk15VXUyYlJuc2pKMzFUZ3lUNnZoU2x0UmhzcXE4ZXBHZHRnSGx1QjlvRDBVNUR1ck53NS1RWVVwLUpwc1dwc2ZSRW5TbTVLQVU0X0xvVVVWUGdkcXdFMEVjeTRyZ0NIaVhPUU9mcVlrZWtLN2g4S9IBzgFBVV95cUxNWWs3cUJjbGxGTGlldFBITFJIR05nVi01R0VzNWlXLVUtY09QUDFmcU1SdTRYY1h6OXRfUlRnLUJ2NG1USXlDdVBxM185RzhjY2lOaGt2MnVNbHFxZjYwOGpJdV85dXItY0xqMkY0RlFYcXlXenk0X2hPd01GLUVQLTF2aDBWc3NOMmhhdmg4LWxHVHU1eW9JUm9UZXdSWkItcjZMNHNxMlp1dkhFeDRRbHlTaFJjekxIemlLMGVUdmtqS2pHYi14dk4tS1ZTUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "clave_lugar": "colosio",
+  "id": "2026-12-30_avenida-colosio-campeche",
+  "lat": 19.830314,
+  "lon": -90.53674,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-29",
   "h": "",
   "ts": "2026-12-29T12:00:00-06:00",

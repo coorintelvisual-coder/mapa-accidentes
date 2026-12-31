@@ -74,6 +74,65 @@
  {
   "d": "2026-12-30",
   "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Flamazo por manteca caliente moviliza a bomberos en ciudad del carmen",
+  "p": "Ciudad del Carmen",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQazdOU1NVQjJSb2IzMkdUR3UtV3N6TVdpZUI0THlabDZkWlA2RmF0RGZJNE8zRUN0TUJ1Y09tcmxpVjhsTUpUamg2eGNpQnhJUnBLTVNscmtOMVF3bEZGeUhWbW44dVEwcVVkUkhrc0ZTZUtlMUxYREw2QmVvREVBSjY1ZHdndjhTcUlGdmw4ZU5xcEtFS2p6a2NEd2UyNHFRQ3VxbjREOXZGQ0xY?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_ciudad-del-carmen"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Liberan a operador de autobús tras accidente en la carretera Campeche-Mérida",
+  "p": "Carretera Campeche-Mérida",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSW5YelY1SGhrdWEzOHFmX2s0eURVTDNKVV8yV0J6TmllN2s5bzFvWWFmVVU1UHhxVGNhUW9xZnJTSlhsREM4WHdfUmZjdlJpVU8wREI2cm5GbUJ0TEpTQXM5WUFONS04NUN5dUxEdXl1bjdidWEwVk9qRGJHUFVrUDRSSVprUFJWSHhwbVphcUlWdGhlbm5HODZqNTJTVDhJOWJ3X0pFXzlDOFkwWWdad9IBtgFBVV95cUxQYndpMU5NU2lOOHlubm80b3ZRdW1JVGtXWlg5aHFySUJFb2NwcWxpTUE1Zm1NaW1Jb0h4bVZWY1FVSEFjcnY1WHZsaDllbEFZMmhZQmVjaDRQeTduM21pNFF4cEFpbS1XY2tudV9oaXpub0h5WkRWaEFhYmdQQ3VDMmhUdjBSZmZ4YWxEd1hsMVE4M2cwYkRrV1BXQnBZWHFEaWZqRnBNWTNQYWJFazNTUTBQWG8tZw?oc=5"
+   },
+   {
+    "n": "La i Noticias",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQnhUQjk2c3RoWHE0Sk8ybzB0bkpkSVdvMWhjXzRrUWRxa0JGUzdJY0VOcGdaOTZtc1RpN01EajNDcWJaT1VKdlJJZ1JCSkdHREI5WHI1bVctdkJfbTJlRnVWUnZ0WEk0d1ZpdjlTTG51b2p3QzdGRkhIZG1iMmlQelVoQTBtUnJ3eC12WkQ4dWFPdmd4OWhCUWZ6U2VBd1RQeF9OcHNDMloweTZxaWhMczJZR3RreUd5Z2F5RjhnU3BJeTBydGxpODlDXzN5azg?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "clave_lugar": "campeche merida",
+  "id": "2026-12-30_carretera-campeche-merida"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Descarga eléctrica y caída de cinco metros en un rancho dejan en estado grave a joven, en Tizimín",
+  "p": "Tizimín",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEMzZjIwQzZ5X3ZzSDlyekdHRTZldGVkSEExUHZHSXlZNGNoeHRpVlFGTHl1Z3RfZnNKUVYwd3kyQmdkcTByLUlPZ0JwUzRkZDJqZ2ZIRHVUZ2RKOXdGOTZDOWFLYmlFZ2M0dUhIVGh1Rm5CX1ZkaXdOOGsyaHAtYkI1NG9ieVI1R3dhcy0yNzA3dVM2SkVkNzJzWG1JTVdHQko5YkVTSDZjN1NlbHdfZFIxOURxQWtMcER5VDAwTzl1UQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_tizimin"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
   "ts": "2026-12-30T12:00:00-05:00",
   "t": "Embarcación abandonada con registro de Miami se incendia en la Zona Hotelera de Cancún",
   "p": "Cancún",
@@ -95,6 +154,10 @@
    {
     "n": "DePeso",
     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnB1NzFMX2tiZzdITFZSN2NiREVwa002VERQSUN1WEszRkQzcXltS3RUUnM5MkFMTGNrTHRpQklUVUVQZTBjX1BKTkJveDVFakx0aXAxNGRZMzFpNXdtRURjZUYzSFNrY1FnOWlSTWRDLU1GVlcxOVZDbmJwZU9fd1B3cUhvVXVnYTFVYnNFSHpZTlZIZGR6MTVqbGcweVhibmdJTXJhQ1pqNXNUbGtFMkV3?oc=5"
+   },
+   {
+    "n": "Turquesa News",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVlduQVJRcHJadGl6SjE3SDVpZ2t0bjI2OXNhOThKdXlxZEZQc2EyYk02SF9aUng1dUFxbjA1RnVDRDZWUGh2QmZrOHNMVUJ2Znc3WHQxZEFSaDJsQTg5WGlaeWNzandPUGJtcmxTbGZtaDZBd3p5QmVWbmFfcHBQbnZOdGxuUXV5MXFCM2pEbmJIaTktRndaT3Y1a1c5LW8xMER4NXVpVXBrTGFq0gGyAUFVX3lxTE9EZmFvalhaUi1vdTZ1Ri1IOW9tdFgxdUsyQ01wRFRqNzlUb2JkbE52MVVPTmdqRExjZDNhV2pTMTRVSkdCTERTYUNmbUl4SmpMbTNzbEFRWmU5NWp6NWEyaXYzMHRTMlh0T2RSRVhwRkdWaWJLZXZiMG9oeFFFMXM3YUZuMGx4eGF6bDBDdGNzSDhLc3BJTThrYXVNRlJrQXdheTNiVDZnSk9tNUlVVEl1Wnc?oc=5"
    }
   ],
   "creado": "2026-12-30T11:44:55Z",
@@ -118,6 +181,133 @@
   "creado": "2026-12-30T19:23:56Z",
   "metodo": "reglas",
   "id": "2026-12-30_chetumal"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Adulto mayor muere presuntamente ahogado en Paamul Beach Club de Playa del Carmen",
+  "p": "Carretera federal Playa del Carmen–Puerto Aventuras",
+  "estado": "Quintana Roo",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/12/30/adulto-mayor-muere-presuntamente-ahogado-paamul-beach-club-playa-del-carmen.html"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "clave_lugar": "federal playa carmen puerto aventuras",
+  "id": "2026-12-30_carretera-federal-playa-del-carmen-puerto-aventu"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Chetumal: mujer termina lesionada tras choque entre Aveo y motocicleta",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUF9VNmctT2xXMEZMU05GdGNveGk1TWVqbnV0OUtjYVNRLU5wanp1d3pwRlROQVhRUENaQy1BR2RIaHBCQ0NLdGprenprbTVxMlBFVWxtbmdQemlGZVVBVDE3TVl4Q2x4QWpXaTM0OGdNcmpPYjctRFM1VkZOX0VrWUF0Q0JOc1NtOUNPUzByWTJJbHA5Zm51YTlYX0xtaGM?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_chetumal-2"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Condcutor se vuela el alto y manda a motociclista al hospital en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnhEa1I4UDZOeG5USWhMeF9QR0F4cmd0QjNkM3I0SHZPbUx1SThyMmNyYU5IcUFCdVE1UGpnQWRjdk5rWndJZnpDc2owRUtQbGxUbm5WOERhWW9nQVJxUGVNMFpkbXZVMnBOd1VVTGNaQlUyRjkwbWJ4eFpBaGpWRzFWTTY3OWs5VnBmejBlY3VnRWhNRFpIZTJRNzlHdlZsQlZGYQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_chetumal-3"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Incendio en palapa pone en riesgo una vivienda",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MbzN2SGxWaGNkWmNvREFxVkhjRmk3YTQ1NXkybVJYRDNJekpzd05oNjJFWkc0U3oxTDRiOGtfcW04NU0yRm9BMHVqdzVRQnF3dGp5blM1R1VlRS1QQXN5ODRDalBxYnIzYWtCc08yOXdsWDU1VXJBR0pURUVkZ9IBhgFBVV95cUxQOEdsbTllRGlXNnFiNy1mOVdtRWhscDBLbnB6cjBENFR4VVR5NUJPc1ppYkhXMF9WYXBYcUZTQWExU3VzVDluYnpaSEYxOGliMUVEcTRJTFBWREs0STNXdGhOSUhiZjgwQXByNjJheUNpZ005SVhucjl2aFFZV0JNVVB3NE5jUQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_incendio-en-palapa-pone-en-riesgo-una-vivienda"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Choque entre camionetas deja dos lesionados",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uY2tCbHRiQ0JPU280bXhiZFlOQnJGYWdlYk82XzBBRndkc3lsX3BHbXVDN0pEM3ZVNlhrNVhsX3N5ZjNFWEIyME1CakRjYU9kSDlJblJEWmxkZVhvZzVkdTROYkg1dU9jRzlIV2F5aS1IZ0RTRTdvbExB0gGCAUFVX3lxTE1OZ0xRcU5WbTlVM0pGRFd6ZXowWEwxcHBmR1hxWVZpZTlFMFVhT0Ricm1jc19nMjBZNXFCRHB4ZDdaVzNodlpybkhlTGhRWmgtaTNhb3RKTGxjeGZHQUZyS0psUDZVU3BNa0RqcDNHMnVjd01ZbkF3RVlxSVF2NkF1SVE?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_choque-entre-camionetas-deja-dos-lesionados"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Pescadores terminan heridos tras chocan con embarcación en mar abierto de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "MILENIO",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGd5bnA5MkZ6SzV2TXR1NjZ3Y2pMTkd2bFZHUEhoOEdPUDZjMWQ0Rk9wY3RWbWpSWFA4TEx1cWRaeUxfM3RrMl82MUtjNjlXaHYwQ1o4VDh0YWR2NkJxMkRtRFMzRXNWamdoT1JYMTRxaHN5OFBBclhBLUdQMVpTVVFhaGkwMzNTTkJkWVh6X1h3WmtTV1F1dXdVRy1KZG92WndzY3N6SQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_cancun-2"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-05:00",
+  "t": "Motociclista Termina Sobre el Panorámico de un Automóvil Tras Choque en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFNhaDNPWDlXUnhRZFRLRm10Ukt5T21RZ25EcU9TS3p6UWtHeU1vOV9QRTFZeVFPbmNTQ0FYcFF4eTlVQnZhTHRSNmwzbjJjM0FabzdZSXNYTlNnb2dUZ2ZUXzBIR0RMZXVrOGpGYjczbzhSbEJZS05UeDlRc3lHb0xpMFN4d3J0RVhSaFR3X3JmaHZpa21sMGVpRktEQWJwa1NBU0U2bDNKWkU?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T00:58:37Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_chetumal-4"
  },
  {
   "d": "2026-12-29",
