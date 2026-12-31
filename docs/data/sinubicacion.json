@@ -2,6 +2,61 @@
  {
   "d": "2026-12-31",
   "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Carreras de motos terminan con dos jóvenes lesionados en Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkM1alptREs3N2xCWG0yVDEtZHlRQWRERXZlSUctc3JoYkpVaWw2RTMwaXhmdGlrTmVRek4yM3FwazJFdWk4WGpCOXRqVk9xVUdkdnBmNlpkN1FrOENiWENGb1ZSOE43RDhRMGpBdUFIRTFsdTN0cVl3NkdDbWtwMEFFZUlUV0x1OVlEZDBuTGxXVm5YSGlRaU5pNFpnaVhEaHY1dU1Kc0x2d9IBrwFBVV95cUxORlFhRFpVUjdtRnhIbmFnMDJWeTlTVmEtaXhHUmQ3d1FIbDlUdmhaaU80NEJ4U0VDQWpPaDJPWDV3dURFbEhFRVBjeGdBcm5Sbk5hQi0wZVJtcUtybVJnSGVTSXQ5YXN6UUsydlZhbnRTTlhRMk15bmJ1dUVRMDdKT2pzTE1aWlJZUFRRbGxQbVVkcXY1NS15NU9UOGtpTGRLNHI0TjN4RXdwY0FkZ3Zz?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_campeche"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Accidentes viales en Yucatán ya suman ocho víctimas durante las vacaciones navideñas",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaFRnZnBta3h5cVZZWm5FMEpySU1SbHNNRGwxQkY0YlZlY0xXenNxOWJndXBfQ2ctUVdkV1daVmR4SXpsSTREN3hpVW04TjdZS0ItOFFHdGVMc0ZNb0ZnbGM2T1MycW40Mk82dWlyaFhsTTc1ajVWcWF3d2diRXBBUEVWNm40MXgyMDZ3WkJlbHV0ZDJHLXNtSFRzNHJMSmE1bjNkUnpSMmRpbGZfWVVDTjFB?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_accidentes-viales-en-yucatan-ya-suman-ocho-victi"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Un tráiler atropella a una persona en el puente del Periférico hacia la carretera a Campeche",
+  "p": "Puente del Periférico hacia la carretera a Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSS1YbHNYV1o4aXhoaEM5dEVKR0hHYlFuY1hmbC1kQ0pDY3NaVUJIYW1kbWJLZ2pFaDdfNGFxcC1aemVZMF9Ta3FfUzh1LTFjTGNoYjlvSTJ2T1Uxc1Mzc2tST19PMHhkYWNqRHJQVDQ2cE0yLXJDVVZ6SXpzajJRMkdGOXRTSUdFemFZbzFkU3VVeGR5czhVcERCdnhnX29yU0VqN2FhSDI5NkVuREdfMWtEb3hBZ2cxWm8zLWxGcTNuZw?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "clave_lugar": "puente periferico hacia a campeche",
+  "id": "2026-12-31_puente-del-periferico-hacia-la-carretera-a-campe"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
   "ts": "2026-12-31T12:00:00-05:00",
   "t": "Camioneta sale del camino cerca de Nuevo X-Can, en Quintana Roo",
   "p": "",
@@ -16,6 +71,60 @@
   "creado": "2026-12-31T07:52:23Z",
   "metodo": "reglas",
   "id": "2026-12-31_camioneta-sale-del-camino-cerca-de-nuevo-x-can-e"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Tres Personas Lesionadas tras Choque entre Motocicleta y Automóvil en Chetumal",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXBhM0ppeHJWeDFzTUZuQVB0SWtJX0JKcndYcEpLLTZSMWJHdThWaDBnLWg0cDRlYTBqRUZIbFZZU3U4Z1hyRVUxbjlnMTJYeDlVMVNPUE1TX01YWnUxc0VyblFVUURfclh0RU5vb2cybTN6UExPQ2JUSXhLbGN2UEpwM2NuNDJJRlA0TnFrSWpDYWNmUk5xQTNOS2pqNHZwVGdpMnM2MUY?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_chetumal"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Muere mujer tras caer de un balcón en Playa del Carmen",
+  "p": "Playa del Carmen",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Digital News QR",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHluUHVCZ0FNQWppTERMQjRZTmNoQ05fRzJWQmJMQ2RKNWhoY0hSUVEteFJiaXpBVzhYcVFGcEk3bjh1WU5RWHpVOEpZSFhYUm1qNkJxYW14MWRSRjlQcnNGdVNTOUUzdnNBekpXVVV5em1yMnlRdlRQWHRYYldIZWFKWQ?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_playa-del-carmen"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Detienen a un trailero tras impactar una patrulla en Tulum",
+  "p": "Tulum",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMG9maG1GNDAyTU9WNFlwZFRmOEZMRE9uZW53NnEwRFJtSU9pclE5TWlkVWE5UEJ0cEw4MnBaWi1GVzZRNHRzdzRlRGlmQTVhalBmMlQ0RWxxcEU3QkRyeUdrWGlZMWxoM1VKYV8tdVcwWmpCc1JodVpaVEN6OUVjZ05iN0p0UXR1cktUcmtvMWlZRXhkbjFVUG1CWlA?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_tulum"
  },
  {
   "d": "2026-12-30",
@@ -314,6 +423,42 @@
   "metodo": "reglas",
   "clave_lugar": "itzimna",
   "id": "2026-12-30_colonia-itzimna"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Recomiendan medidas para prevenir accidentes durante las celebraciones de fin de año",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Momento Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDVIQVVoVkFGd1B5dXFEQS1uQUN6MEVnb3pDVFhleHhVZmsxZGtsOHZIbXgxNGhPZ0NkdkhHNWU3SVZNeTB3cnZPNEhweTFJMXNsSGtBVXVUYjhLMXRybXI1WmZ4RFpjYkRPUTR2R25PZF9OZUtWc2Rlek1wRVUtLUZPQjZCUVdKTHpxcDNtcmx3U0VtWkhSWjhnYnZURVp1dmN4Tms3M01GQmphZzJpaGVjcw?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_recomiendan-medidas-para-prevenir-accidentes-dur"
+ },
+ {
+  "d": "2026-12-30",
+  "h": "",
+  "ts": "2026-12-30T12:00:00-06:00",
+  "t": "Filtran video del aparatoso accidente en altamar donde diógenes vinicius mur1ó junto a su bebé de 11 meses y s",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQXzRFdVRlamVsQ1dLRVM0OGZ2Q29XN0h1MnY4aTRPRGpXTGNUdWFSMGFIUkw2X19Hc1I4Nm5sSTYwbFl3T1VjeEhzTFJoNVNGVUtESUszaEk2UmVHNkZUT084azM0Q1RqazRUUkZTQzczNTBhdmJpVzVmSGtyODY1ZnFJM0l3SEJxNzRjRDE5VHFhcTNyeW8yLVh4bXdzSVF5M1BUZDZEYTM0eU55NVlNQ1Y0cDRKYmVLNkthSmFTcURfWGNfRTVaaDV5aGxLYzFObElpRHIwT1JrenF4a21kUmhTNzhGSktvTmM1UHRB?oc=5"
+   }
+  ],
+  "creado": "2026-12-31T16:17:00Z",
+  "metodo": "reglas",
+  "id": "2026-12-30_filtran-video-del-aparatoso-accidente-en-altamar"
  },
  {
   "d": "2026-12-30",
