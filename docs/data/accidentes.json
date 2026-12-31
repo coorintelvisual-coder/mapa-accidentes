@@ -34,6 +34,10 @@
    {
     "n": "Por Esto!",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1NiT25uNHlWMGVfN1Y4dEN4MWV6cGV5UDVRTDBtRThtWXhaOXRENFFwLVZmSEh4bDdjMlZGSEJWZGdEUlhCd0E4aGpBTWxWbmdPV3V6Q1l6dk15VXUyYlJuc2pKMzFUZ3lUNnZoU2x0UmhzcXE4ZXBHZHRnSGx1QjlvRDBVNUR1ck53NS1RWVVwLUpwc1dwc2ZSRW5TbTVLQVU0X0xvVVVWUGdkcXdFMEVjeTRyZ0NIaVhPUU9mcVlrZWtLN2g4S9IBzgFBVV95cUxNWWs3cUJjbGxGTGlldFBITFJIR05nVi01R0VzNWlXLVUtY09QUDFmcU1SdTRYY1h6OXRfUlRnLUJ2NG1USXlDdVBxM185RzhjY2lOaGt2MnVNbHFxZjYwOGpJdV85dXItY0xqMkY0RlFYcXlXenk0X2hPd01GLUVQLTF2aDBWc3NOMmhhdmg4LWxHVHU1eW9JUm9UZXdSWkItcjZMNHNxMlp1dkhFeDRRbHlTaFJjekxIemlLMGVUdmtqS2pHYi14dk4tS1ZTUQ?oc=5"
+   },
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlpDTG11cFhsMk1tcERvMURpWmxqNzF0RWE5LUJ3NTlhNDJ3QkNacjU5UXp3NFU5eE1YZ3hrVWVXcmJwdE5IcHJ6VTNuSDZsMlA0bnlOTW54cjRQeWpjTllCTkQxbjh5THA5aUhJcFgyOXViM01mRGV5aWdHbzQyNG1pZ2hCZVA1VGpLV0dKdEFVMXByN2pVMlZWUmZEanJrT3RDcGhnY0NLRVlzUF9qZ0ZseENsdWNUQTFicy1NUlliUQ?oc=5"
    }
   ],
   "creado": "2026-12-31T00:58:37Z",
@@ -2245,28 +2249,5 @@
   "lon": -88.161511,
   "pr": "tramo",
   "sev": "fatal"
- },
- {
-  "d": "2026-11-26",
-  "h": "",
-  "ts": "2026-11-26T12:00:00-05:00",
-  "t": "Fuerte choque en la Región 233 de Cancún dejó dos mujeres lesionadas",
-  "p": "Región 233, Cancún",
-  "estado": "Quintana Roo",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/quintana-roo/sucesos/2026/11/26/fuerte-choque-region-cancun-dejo-dos-mujeres-lesionadas.html"
-   }
-  ],
-  "creado": "2026-11-26T23:42:48Z",
-  "metodo": "reglas",
-  "clave_lugar": "region 233",
-  "id": "2026-11-26_region-233-cancun",
-  "lat": 21.149141,
-  "lon": -86.881346,
-  "pr": "colonia",
-  "sev": "les"
  }
 ]
