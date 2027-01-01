@@ -93,6 +93,60 @@
  {
   "d": "2026-12-31",
   "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Viaje de Año Nuevo termina en tragedia en Turquía; reportan 23 muertos y 25 heridos",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "El Momento Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWlPSDlWaVBvREt4ekk2WU9QU3RxNDFqa1pZODluMjZtZXhoVV91TC1vYm9LMFVjcFVHTjFFbTJydWpOM1pGakVwdTJfd2RlSU44ZFJSR2dlSXhYRWExNklHTzlfQk5kUEhxVjFMQ3cyYlJGMk1fSXFBVDhFZEtRUUtSMFowZU9vQnRqSHVVZ2o2ODd5WHdRNHFyOU1OR3d5dG5oelFyUTU5T1FGM0lRVA?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_viaje-de-ano-nuevo-termina-en-tragedia-en-turqui"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Incendio en bodega de pirotecnia deja dos menores lesionados en Yucatán",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "El Sol de México",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWU5VmwzT3NDWFZYSllTOFYwaUQ5al9YRVU4eDNfQkYzSkZLN1lyRmctdjhDeXNRXzhQMzdidmNhT3RJVm5NUTJET1hyOVRKSG91RFBYYWhqdDdEbFNfS3VzemRQb2lwR2VFLUl3N2ZMbmdJNlFlbjBJWmZFZTZFaDZmaHlVN0QxQk5FUjJJY05WbjN3eGpJTEg2Yk5yX1ZCcXFiY1h5anFaYlFGUE42X2xwVmFETFZHX0l3RQ?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_incendio-en-bodega-de-pirotecnia-deja-dos-menore"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Adolescente de 16 años resulta lesionado en explosión de fábrica clandestina de pirotecnia en Kanasín",
+  "p": "Kanasin",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario de Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnEwTTlINFpEMjJDUm1KQzNTUEFaSWN6cTVLbUhQYkV0dFh5UGI1VW9TbXZRUG5FVmNZZnlWelFBSmhNRV9xZGc4TmkzdWpWQ0YtQ0hJbVlEdG5DMG9QRTdHV1RxVl8wWTNUblJwNlV1RDg5N1pNc3gyWFRqQVVkNVQ4LWhZeDZzaVRBOFJXeFFBazlhN3NVT2dJM3Q3UlllMGJEV05jTFFwQnhPcXhidlIwMEg1Nlc0cFh4M2YyRE4yVmI5dFNzM2kxUTQ5Y2dIcE9VQnVFNVZ1VmRZcFliMGxTZnhKTEE?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_kanasin"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
   "ts": "2026-12-31T12:00:00-05:00",
   "t": "Camioneta sale del camino cerca de Nuevo X-Can, en Quintana Roo",
   "p": "",
@@ -286,6 +340,119 @@
   "creado": "2026-12-31T22:36:24Z",
   "metodo": "reglas",
   "id": "2026-12-31_cancun-4"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Muere motociclista tras ser atropellado cuando hacía compras en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Quadratín Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc092Zk15WjBRM2U3dWVMdktyb05DM0VicHZZR0VYUDhSZjctcXBPLWszeTJRdF8wY25HUkVfX2JIUjJjR1NCRTQxUVlHMl84NGVCb3hSTzRRZGdYaGhXRVpVMWkyZmRNekllc3ZZNEVHQ1d5TEhsWHEzN2kyUEJudkROeEh4UGZzcjN1WkF2RkNxR0dFNDhoT21XY1NiSzNadEd6SWVobWEzMkQ1?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_cancun-5"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Camioneta embiste y mata a motociclista en Cancún; su acompañante resulta gravemente herida",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3R4ZXJWbDhoR1F0clZ3Z1NpUjcwM0ZjaDJpejlVM3NuWU9xS3JJSXpheHhjN3FNVWhkZlRCX25JRE92ZWg0MkEtYm1qOWxXT3d6S212a2RYaTFjbEJyTl9Qa2NuWENxcVNoQllSM3RLZnBTMzVmLVdlZFJQbVcySGFtdjBOUDNqNkJvcTExcHN4WTJ3Z2ZRVnBEME95dlp6VEZzOGtrY05VRUJhOFlJM190NWZVTGF3eXRqZXA1Q21kQQ?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_cancun-6"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Tragedia en cancún: sale a comprar en su moto para la cena de año nuevo y muere embestido por auto",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1FVUXN3Mmd1T2N3anJlUkMyS3h2LWpmdnRibDJxQ3dJRDdjZDVpVzExWTA5Zy1EZ3lFaTZZQXBaMXlFUGV5eDhmLWcyQ1FnUldjd0I3QjA1SEJURnFvZUZZdHRNcjRseUUyS3huT3dmN3lOMFhxb1B4SXBzd29EYThPUW12RzFiZG1CUGx4cjc0cGZLSk1yaEVUYlFlNFVUaWRBYk8ySXdyVEZsejNBOFhtMmNaRTJzYVFPTE0zRE12SUVNYmlCaDRTNkpKc1JD?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_cancun-7"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Choque frontal desata caos en puente Nichupté",
+  "p": "Puente Nichupté",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Periódico Sol Quintana Roo",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVdk5SS3pYVnVWRW55WXl0TFZFMFB3aHQyMlRCZ1c3T2drU0tSMXBFZ2tudUpHUXBCODlLVGpYUzhIcEVNMkdOVlNBNWl0OVI5MXctUTJtNzRhTkt6WTIzOTJGSHBQSi1weVBCMi1xNWZiN2FkUGM3d2d0ZkXSAYQBQVVfeXFMT09aQ2ZMWU9LMURZSXlQbVVER0JoMjNZWHFWZld0NzVRZmNJWDFzVjFLYlpZTV9YTGRCUE45aHN1MUtoUldOTEFFNHVVa3RINlphcUt1MWVySDhRdVF5ZmJZby1fd3NmNkpuNkxtMzFzWDZMX1FhYS0yblpPSE5palRhNHNE?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "clave_lugar": "puente nichupte",
+  "id": "2026-12-31_puente-nichupte"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "VIDEO Trágico fin de año en Cancún: camioneta se estrella contra frutería y muere motociclista (Redacción Asti",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "julioastillero.com",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXBUal9UV3JZcGNDR2wzeHdBc2ttTVdZR3Y3NUxMRG9obHF4RE5FaWU5VktuUUdjOVlQOXVXaEtUVEhSUjhyUHdsZDkwOS1oM2VaQjFIczF2VVZvWjJRejRTVmNtWGxTcVluUEsxM2g5V0RlYjgyUUZCQXBZMmtsbGFNQ1JLZ1NKb0t0cGczdWxUZw?oc=5"
+   },
+   {
+    "n": "El Congresista",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORk1ydmxHbnc2OTNQQTBmMHlTR2F2NVk0cmFVMmItN1JFWnZETnRhZEg2SHA5eWpaZ0pvSFlCZnBvY1V0bXJBeV9tZTRqU1dEWEVoVHlFekF5NkVKVVE5ZkFnLTF6Q1ZkNHhQMmdIT3d0NE8ta3ZxSkRYMG5wN2xiak1hMS1XQQ?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_cancun-8"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Turista de 20 años muere estrangulado en hotel de Cancún durante viaje de Navidad",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "People en Español",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkVEcXlBV0ZMNXA3TVFnTFZ2ekZTYWpQWmFtUm1OUEYtdGRMeWlVWnpJUFBwMWpXRlVIVGhSSlVpTGhDR3U2ZERwVjRtSVFyV3ZsNjA2a251WHJqWm5PT0paQkd1NW54XzE4T3d2aTlwdUIxaC1BRy1kWVE4SmJCZEtHOFM4dmtJZWhkMkJaTmlxU0NSSmdhUUdkTFppd2U2aW5HcXg3b0ZyYjN4dHY0Vk1uNXR2dzBLSUQxdQ?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_cancun-9"
  },
  {
   "d": "2026-12-30",

@@ -1,5 +1,28 @@
 [
  {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Familia es impactada por camioneta en la SM 73 de Cancún; un hombre pierde la vida",
+  "p": "SM 73, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Fátima Vázquez Digital",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUJuMGQ5eVktWGU4eWhoV1luTnYxZkVLVU44djQ0TUhwaUtLamxiQjRJZ2IxUU5yRGI2OFhpb1FwVGJlUWJDX200Nm1Dc3d5MjNZLVdjNGVPYmFaZVdzNUdvWGJGLUFDZjdkeVdsU0Zka3JxeTlrbUVfN3hmaHdPRmI3Zk51ZGxpYXVSWk9oelpIYXFLaS1KczdTTmhyY2NiME14eVpNZEN6eDMzS2NjUDZ2YmVGeTdNVDF6cl9MNDluMWo2SWYtNTh1d0Y?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T03:43:17Z",
+  "metodo": "reglas",
+  "clave_lugar": "sm 73",
+  "id": "2026-12-31_sm-73-cancun",
+  "lat": 21.174907,
+  "lon": -86.841302,
+  "pr": "colonia",
+  "sev": "fatal"
+ },
+ {
   "d": "2026-12-30",
   "h": "",
   "ts": "2026-12-30T12:00:00-06:00",
