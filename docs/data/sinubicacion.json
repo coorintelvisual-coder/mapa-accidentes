@@ -1,5 +1,60 @@
 [
  {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Cancún recibe 2027 con incendio en Las Palapas",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Quintana Roo Hoy",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wQmFRVTJWTUlZTS0xaldfbllrQTM0R1JnWjc1MWpDbGtkLW8wRExXR2JWYkY0a2ZzVnRCekZfdDhqdllDYXpIZ2lhaDdpTnhQMUZUbWRxM0RyRC1RX3kwWndVOVp5LWxvUzItcVVBM0VOQzNMdGNvbTJB?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T12:34:06Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_cancun"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Conductora Presuntamente se Pasa el Alto y Embiste a Motociclistas en Chetumal; una Mujer Termina Hospitalizad",
+  "p": "Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTEpNSi1BY0Z5LXZvVXFIRHBGMGV4ZmZ2bUhJRjU5YkxMbEVvS0hGeVJHd1hORzZvQ3VlUGFxUWktOEdUaEl3ZUpyN3ZpYXl6MzFBSGU2MDhlQ1ZOc01tR2J5N3FLSDdaVEl2UFcwVW9oYmpfYkRxZjBaSnl1Tnlsa01JcVRVT0hLVDlheVNaQ05NekRhTVpZYW1uZVptd09MN0Q3X2hRY1dsZWcwejRteElZWHFjSk5oN1Q2aWRYcDZ3ajRvQnBIcFlGSXRkcC1sT0Vr?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T12:34:06Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_chetumal"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Incendio Consume una Palapa en la Colonia Adolfo López Mateos de Chetumal y Sospechan que Fue Provocado",
+  "p": "Colonia Adolfo López Mateos, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaFJXSVVud0pfRFVHM0Nwa1djdjNQSC1GVkRUODBjWHRBeU04OGFMUkJFbTR2bUpyS2plWEh3TXNubW5wTWUydmdjVUZBWExMdjJmNXRLSy11dnRXUEdUSEVUM1RUeHpIM1RMODN0ZXR3NEVJZ3ZDeW95SXZtLTZZUmZwckhkNlZnakR3c2h5eURLNktnM19MdGdKaDFoZkN2ZnM4SUtIMG56aGhqNnVDQkRCdzY1Y3pCd01XWUtUNWpNeTMtMklhd1B3?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T12:34:06Z",
+  "metodo": "reglas",
+  "clave_lugar": "adolfo lopez mateos",
+  "id": "2027-01-01_colonia-adolfo-lopez-mateos-chetumal"
+ },
+ {
   "d": "2026-12-31",
   "h": "",
   "ts": "2026-12-31T12:00:00-06:00",
@@ -143,6 +198,42 @@
   "creado": "2027-01-01T03:43:17Z",
   "metodo": "reglas",
   "id": "2026-12-31_kanasin"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "¿Qué se sabe del incendio por pirotecnia hoy jueves 31 de diciembre en Kanasín?",
+  "p": "Kanasin",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWk1MTF0UkhNSmlnbVMxdHZSd2cyT2ptc2s5RmQ2YklDNmJCd20wbXdFZUJ3eVRLSFd4TEJyRUNVSV9nZ3JrVnVwZ0Z1TDhVVUp0NS1UdnNxYS1wcEpCN3RWcTloMWhObDMxQnFZenZVeHB3UFhpeEJJMGZsZWxPanRPNmNYWWVXSjMweFpjSHNsbjUzc3pab0tRbzRRRkx1VngzaW45T2kxdzk0RU9QcXVuVFR4THdPQ05lRC1nWQ?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T12:34:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_kanasin-2"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-06:00",
+  "t": "Seis meses de fugas: Vecinos de Mérida improvisan para evitar accidentes",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2MzU1drLWx1VU5YTE44RE9iM1BMS0Y0X3RMSkxpdkhEU055WHY0WksxTzNWaVMwbGhRRnZKeEt3ZDBwS2JkRmRfSk94WE93alR4ZTJaTmhPZ2dEV0dhdHdEZjh1WkZjX1FycG9oUm5mSVFKX0lRcVVHUlRxdnBqVEVPSVl6V284SXI4UjI2NlZ2ZlZqblRtTjY0MEdYZ2p5MXRZYUtLYlVxVm1mekxwRw?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T12:34:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_merida-2"
  },
  {
   "d": "2026-12-31",
@@ -453,6 +544,24 @@
   "creado": "2027-01-01T03:43:17Z",
   "metodo": "reglas",
   "id": "2026-12-31_cancun-9"
+ },
+ {
+  "d": "2026-12-31",
+  "h": "",
+  "ts": "2026-12-31T12:00:00-05:00",
+  "t": "Camioneta Arrolla a una Familia en Cancún y Deja un Muerto y Tres Heridos a Horas de Terminar el 2026",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTy1oTkhlTWduTmJ6THJOc2JZWUdmdl94bFNPQzhvWDlFT2YzWXRzZFRFZnVQWkdBVC12WWpmX3ZyLW1TSUYtOXZYTEJGQVNqTkFwWjlORGhMSHVUXzNycEhFam1BOWtMbmppTnJoTF9FZ2ZpcnZOXzVqaGN5MmQzNEluXzdJTjJhZGJ4M01JRFFTNFphNFJaS1JCUm1BeTAzbklsSDBKcVdqQlYxQXAxbDUyR1FCRXFES1JzdjlnYno3ZWstRl9Z?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T12:34:06Z",
+  "metodo": "reglas",
+  "id": "2026-12-31_cancun-10"
  },
  {
   "d": "2026-12-30",
