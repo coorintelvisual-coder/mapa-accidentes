@@ -1,5 +1,51 @@
 [
  {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Automóvil choca y derriba poste de la CFE en la avenida Insurgentes de Chetumal",
+  "p": "Avenida Insurgentes, Chetumal",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0hOOHRFR0dudno0WVBsUW1qMEVyc2o2RlphZVdjM1haMUJUbmd5eHR4YjRySkVUaE5pODlPMkNscHpFSTdoTFNLLWdCWktoSHYwX2NXa2lJRWdnLTJEMnhFWnM5MmNCZm1pWEJXWmRzLWJybENHV3VkRkFlbjFPb01BTWpwZjYwMFJ6SHBKX1gxQzZSdy1oMjZGdmNyMEtza0N0ZzdmZXMtZlR1TkRyOXR3TjVMZGVPSFdwQ1Z30gHDAUFVX3lxTE9Kc1A3X05DYllKLU1Pd0d3RXA1d0JtMWRaOF9hdXFrc19CS1hubVc0OTFhcWJjczJlajh1ZHFPWUJBT1V6VjllaDI2VU9aY0xvcHd0T1F1TThxTGR5cXdZZjZmanJmVkdrQldQVUdMZnE2Q0tyaGxiZUtlN1BpSmQ3MDBmWnFOdml4Z0VwTjZjQ0Y1b2dMb2xmQU5XYlp6SzJFTW5ta1Y2bnYzdUZJODE4MjNndmFzWG15NFRndGRVeFFGNA?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T20:47:15Z",
+  "metodo": "reglas",
+  "clave_lugar": "insurgentes",
+  "id": "2027-01-01_avenida-insurgentes-chetumal",
+  "lat": 18.51996,
+  "lon": -88.291251,
+  "pr": "tramo",
+  "sev": "sd"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Incendio consume camioneta de un indigente en la Región 216 de Cancún",
+  "p": "Región 216, Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLTZBeHFPYS12MV84MGFMOWEzRnczM0RuSnpFRTZuM1N0NkI1XzgydzZEam1SWTJRanVVa2x6VDZOLVZoaEdTZHBiM1dERXpTY0tjRFZpX3NiN056RHU0MEo5bVpSZEZ3cks2cXZ3MUp5YlFtMl9maXA5MGI1Nlk3aFN0UjJKUGR6eE4xZVYxZkpUdldlaVhqN2ZDV05hSjVUM0s5UE04SDAwNVcxRS1TTWJn0gG3AUFVX3lxTFBybXYtdS1qcWZoM05ZOHI3RjN6ZjdnSGZfOTVUOE5PUW1GUTJYS2sxLTJmc3hYd3doaGJMMm5ZR3RPbTJiMHZsMmZYdUFma0RXbGliVVdKdFU1ZXEta2EyUk93OUVkVF9QaW5SeGlfWldmdVViazctOF80U3hZN29YS3IxMzdpbEZ6V3hMV0QzU3JVWlpMRjlxOHVrLTVwYmZiejRZT0xjekZ5WmFoUVRIS1pPNjlhOA?oc=5"
+   }
+  ],
+  "creado": "2027-01-01T20:47:15Z",
+  "metodo": "reglas",
+  "clave_lugar": "region 216",
+  "id": "2027-01-01_region-216-cancun",
+  "lat": 21.149141,
+  "lon": -86.881346,
+  "pr": "colonia",
+  "sev": "sd"
+ },
+ {
   "d": "2026-12-31",
   "h": "",
   "ts": "2026-12-31T12:00:00-05:00",
@@ -2253,28 +2299,5 @@
   "lon": -86.881346,
   "pr": "colonia",
   "sev": "les"
- },
- {
-  "d": "2026-11-27",
-  "h": "",
-  "ts": "2026-11-27T12:00:00-06:00",
-  "t": "Muere hombre dentro de un motel en Tizimín; investigan el caso",
-  "p": "Calle 79, Tizimín",
-  "estado": "Yucatán",
-  "tipo": "vial",
-  "src": [
-   {
-    "n": "Por Esto!",
-    "u": "https://www.poresto.com/yucatan/sucesos/2026/11/27/muere-hombre-dentro-motel-tizimin-investigan-caso-2.html"
-   }
-  ],
-  "creado": "2026-11-28T01:52:08Z",
-  "metodo": "reglas",
-  "clave_lugar": "79",
-  "id": "2026-11-27_calle-79-tizimin",
-  "lat": 21.12905,
-  "lon": -88.161511,
-  "pr": "tramo",
-  "sev": "fatal"
  }
 ]
