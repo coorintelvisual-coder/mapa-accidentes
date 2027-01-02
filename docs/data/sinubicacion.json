@@ -1,5 +1,131 @@
 [
  {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-06:00",
+  "t": "Pirotecnia Provoca Incidentes en Mérida y Kanasín: Adolescente Sufre Quemaduras Graves",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Diario CAMBIO22",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNalFOWVpWU2RXWnVWdHMxMVJRNlNpVkZCX0djdk1yWDhPZkRzRzV1VHo4dld1ZlJqMHV5T3l4dm55V0RITnJDWjhTVnk3THVPbUxJU3dxTXJzWDNCRXExNXFkSTJMeFU4S29udWV5ejU5X0FPal9aaEY1OGJPeXV4c19zV2J3OTZnVlFib0lCRVk1UmVYaHNHdHFJSlZHSE0tbGJOVXdnTEFSODR4RktvVWdR?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_merida"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-06:00",
+  "t": "Quema de pirotecnia provoca incendio de vivienda en tenabo",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMElXSTc1UW5QWVRSOHVodk82Z0NjODdpQVRPdk9xLTd4azN1YTVJc2lLeWEwb1RwaVVtNTFqWi0ySG5VeHNCZjlQMGZGVU5QVTg1cWFpZTRJYTBhQzFJX1hVeXFNZUgxeDM0cDc3YTRrcDloZHZSQjlEYV9UOFpIalhoczQwbDZkWUlidVdqMTBqcTQ0WXVHQ2xuYkxKZw?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_campeche"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-06:00",
+  "t": "Mujer pierde la vid en accidente de motocicleta por avenida heroe de nacozari",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Tribuna Campeche",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0RlZzBsVzJueHlnNk9OVTFWWkhuWV9yWEN1d0dEVEZUdlFPRlRoQ0F0aWxIWUxEbmpVY3FucmpseUdiVThHMWlLcjJiR21DNmxYS1ZXc3NDZVUxTTFEMDcxdWdEcFIwVEwxT051LTZoTjA3c05tNjE5WTIwYmNhQzRYV1ROSFhhZFBMdHE3ZlBjVUxBVE12VGxSWV9wcGQxU0tTNGlDQTYyamhpaFpYaG05VHk3TE5wV05ObGRpLUNWaDA?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_campeche-2"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-06:00",
+  "t": "Kanasín registra 13 incendios en la víspera de Año Nuevo, sin personas lesionadas",
+  "p": "Kanasin",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Yucatán a la mano",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1YwRVdNOHFrSEZHMzZtVEZSZXd3anhWQjN0UEJEVDBzQmgzeTRZWFJLVzRLRV9TVWZudW9sT2dzZzk1TlQzQTM0UzRWbUFzbEg1MVNac2ZTZXRoM3g5N0ZzRGM3TlRVY21ESFFpR2FZRUk1Wjk4MHd2SzQxV0ZPQU95WE5Vb3h4cEE2OUZrQnNNbm5idXp0T0JpNnE1MGlpZFJyU0RndklxODky?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_kanasin"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-05:00",
+  "t": "Se incendia el escenario del Parque de las Palapas iniciando el 2027 en Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "DRV Noticias",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU1ZSHY2aV93ajVGTkNEX3YxMzRIcElSSGFkcmFaZC04QUN2RGp6RHFCbUNBX3B2Qy1COFBxcEFRbWNnUlJMakg0Zk9ia2hSMU5yeDY4d2hYM2lGMFdCMjU2Vi13RXpCS05DQWI5cW5KNllZMUtxMnU2R3lha2FKYUoxeW5YV3FMa1o3OWgwM2R0TkFnS1owbEdWVHFlV2xITGdYYU1n?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_cancun"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-05:00",
+  "t": "Guardavidas rescata a turista en peligro de ahogarse en playa de Cancún",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "agua",
+  "src": [
+   {
+    "n": "DePeso",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVh1U2FFX203UzVoOVlLX0ZHNkMtS3BpUDg3VXA1X2VGOUFDVjhkdkhRdEpSQW1kRjBrMXZuelRUdmFBclcxeHRkeUxRYWpuQ2Z2ZTdfaWtEVXBBbldhSWlWWDNVdEQ3Ty1FamJEa3dNblgwaFNpaU8wS2hPNVpNWlZSaXFTSDdUUVhoRjhScHpFcDE4Ti1HTEJuS2xfaVdodzktNEQ1MA?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_cancun-2"
+ },
+ {
+  "d": "2027-01-02",
+  "h": "",
+  "ts": "2027-01-02T12:00:00-05:00",
+  "t": "Accidente en Kantunilkín: dos vehículos terminan con daños",
+  "p": "Kantunilkín",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Ruptura360",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qQmdFZFFwc3F4Z1BfcjhITDJjeFk4ZjMtazgxam9yUnlyNnBMaVdBS0FNTlNoc29VaEwxd2JLZVVqeXdqSktELUdZU0R6TFJhZmJrcDF6RUhGUktodWdsSHJOWVdLM2FHcnEzNFc3VUhuc0lVbzJsSEFBeFlqQQ?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-02_kantunilkin"
+ },
+ {
   "d": "2027-01-01",
   "h": "",
   "ts": "2027-01-01T12:00:00-06:00",
@@ -298,11 +424,51 @@
    {
     "n": "BI Noticias",
     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXy11WU5qdkhRa0pPN3BsV05MaW1CYTBaQ0JHZWJKT3JkYUFDa3QtemNlUWlYQnlpdUNBRHp6RjJ1NFdoNHhrZ0hKVFFibmE3YV82dmV0dVkwQlZvSUxfbkVlM0EyUWNpS3JQQ2RvVktsMmRXTTg5SzNxOXFtNTQ4b1F5eFJXWmc1V0ZZVUEtNU9JT1ZlSlE5RDhHYy1aTDQwcktYbGpRY0J0dzlwaWpCcW1mRnkyRjkyb3Z3UVJXRWY?oc=5"
+   },
+   {
+    "n": "El Heraldo de Aguascalientes",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TQWFuaWN1X0NRLV9NRlVNSTNjb0twSkJtTnU0U2FFcjhVdmthSEIzNGo1dllzTXpwN3RuRERTYXVmYjVyNXRVQnl0b3VkRmdJbENOSDZ6NkNZV25WMXVZNGRLWXlzU080?oc=5"
    }
   ],
   "creado": "2027-01-02T08:59:12Z",
   "metodo": "reglas",
   "id": "2027-01-01_campeche-2"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-06:00",
+  "t": "¡Aparatoso choque! Camioneta derriba MURO y termina estrellándose contra vivienda en Yucatán",
+  "p": "",
+  "estado": "Yucatán",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSFFWdTRIUGQ3WEFCQ2hIMUFKcDZScWh1b0V1NFp3WndjclVXeDRfMU9vdk5oelY4NDJCZ2xYd1MxZTdEbUZCOUpiVFNqQXRIcWFuUDBFS2RoRTU4bzJIeHNsbE4wM2k4OGNMZmVXc0J5ZTZCekxwbHR5SXotU3VsaWpGNGtCWW1wR2xRUnpfRGttS2JmS2hZanZqVzE1UTVQSmh3QzViUXpoU0NMdzFzNi1scURSaTBKVGhST1FudEtiVnQ3cTRFcXBn?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_aparatoso-choque-camioneta-derriba-muro-y-termin"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-06:00",
+  "t": "Fuerte incendio en vivienda de San José Tecoh en Mérida",
+  "p": "Mérida",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "TV Azteca Yucatán",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa0t4X0VqVW9ZWkJUTWZIZG5jVm0yQUt0SUU0bWk0S1BMTEZHX0hLZllfaGRPM0ZnNFl6bjhBMTRZWjR2MW9lS0VmMWZDYnlYd2xoVDRMRlg1ak9qakZHY0oxSTZBQnctd0pVTWpTSVp1Y3F2SWpBSEFPTDR0STMwX3d0SGNLUzJ2UzNyNGw5WEhCcnlyTmtrLTRGMF9mNmZYbEFuNGJ1VmlxbUE3WVd0SjF6S3VCNkZ2azgwak12WHJ2cTNIOWdjdw?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T16:08:43Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_merida-5"
  },
  {
   "d": "2027-01-01",
