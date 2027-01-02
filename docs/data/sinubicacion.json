@@ -258,11 +258,51 @@
    {
     "n": "La Jornada",
     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTG40WF9tZTZtNjNCX0NrRWRQdmRIUlk4Q2lJYVN6c2M3c3JncWNSN05jcTBXNy1uV3BaVk9tT0g1TWhpeDBzYW5OajNsYngwZ1BEckllV2dmaWowT3BieXUyZkpTVzlVZVptenEtalU0eGRMbkxKNlJJMXozRFJianFZclRMNFhUNkt1ck9jeVFGR2NwSjZ5eGpERGhJdHJTU29SQ21BQ3RsX3VublVBY0o4dnhJSERWQmhOSEhpNXBBNXVNNWRPWmM0dHhrVFUxYjZFNV81c1ZrTThTR285MzZmTEVwUQ?oc=5"
+   },
+   {
+    "n": "Quadratin Oaxaca",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3JLOHRPSDhnellBeTRaMVQzZ0ZFOHc2ejE2WU1SZU0yOU1Idi1tX0ZENGNtU2ZTMDFiWThXOHhSU3ZGS0EyRmh0d1cyczA3RTZKNXJSYnhLWmJ2cUgzd2RaRHRueVJPVHAwamxLTXcyWGhFak5kbjJrUGpxbU82ODlPWUExRjExa1NRUG45Zkk1S2c0SEE?oc=5"
    }
   ],
   "creado": "2027-01-02T01:54:56Z",
   "metodo": "reglas",
   "id": "2027-01-01_merida-4"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-06:00",
+  "t": "Inicia Kanasín el 2027 con 13 incendios; pirotecnia y globos de cantoya, entre las causas",
+  "p": "Kanasin",
+  "estado": "Yucatán",
+  "tipo": "incendio",
+  "src": [
+   {
+    "n": "Noticaribe",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTXg4bDdTbHFhTGgtLXV2cGxndmc5TU9wMW5BVE5YSlZQZW5IRHFFWWN3RGNhQVlJMlpkaXg3ZW5EMjk2NE41SmtnTUEtMkFrYlIzaV9qUVdTVzZIWXMxT2JBcGY4VWJMRS02YUtsQWNXMTVMeHl5bkU0WGZoZGY5b0tTUVoyaGhMUThwSDktQ2dXaGpGTDZMU3B3MUxCVXlvMVBTV1BwWVo1Tk1CM0ZmS3N3QmJuLVZ4S00xakxuNUNYLWs?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T08:59:12Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_kanasin"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-06:00",
+  "t": "¡Los dos aseguran que tenían el semáforo en verde! Aparatoso choque en López Mateos y Campeche",
+  "p": "Campeche",
+  "estado": "Campeche",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "BI Noticias",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXy11WU5qdkhRa0pPN3BsV05MaW1CYTBaQ0JHZWJKT3JkYUFDa3QtemNlUWlYQnlpdUNBRHp6RjJ1NFdoNHhrZ0hKVFFibmE3YV82dmV0dVkwQlZvSUxfbkVlM0EyUWNpS3JQQ2RvVktsMmRXTTg5SzNxOXFtNTQ4b1F5eFJXWmc1V0ZZVUEtNU9JT1ZlSlE5RDhHYy1aTDQwcktYbGpRY0J0dzlwaWpCcW1mRnkyRjkyb3Z3UVJXRWY?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T08:59:12Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_campeche-2"
  },
  {
   "d": "2027-01-01",
@@ -488,6 +528,10 @@
    {
     "n": "Inspector Nocturno",
     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qbjZPQXFMenZSMHAwNXJoMW4zTG5mWlJLanFlTjFZVjhmTXdvMGpIbXdiUGdjaTdRTVhRM0JjaERzMkF3Y0pWdlZIeFlRU0dBekFkRA?oc=5"
+   },
+   {
+    "n": "Grupo Animal",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnNZTk0zTnk2c1lqNGpRUl8tc3IyWVdzNlFZTnRjdVVCdmVXYm1EMWlnT3NNZklqd3ZRaHpSRl9UaGx2SFlid2IycjY2eUYtdGUyTHdXdzVuQzJpYm1zQ1BhdklTRkxTRTFSM0Myc29QT1FQN0p5enFZTlZTY0c2WVRVMTFTeG5MTU5iTmY4WWhDM2E5S1RBMUZlNFE?oc=5"
    }
   ],
   "creado": "2027-01-01T20:47:15Z",
@@ -625,6 +669,60 @@
   "creado": "2027-01-02T01:54:56Z",
   "metodo": "reglas",
   "id": "2027-01-01_cancun-5"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Accidentes viales dejaron muertos y lesionados en Quintana Roo durante 2026",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "Por Esto!",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWdDYWctWjhZZC1JWXRtVk5GVm44V2lTX3ZqNFJkd2pkalk3Ujg0MG9aZm9nTi0yYXR0Z1JiWHZOYmFGUU5GWl9YTEFHZ3o4VkVVVFR0YnExSkhDYzFRV1hGZUdEYm05T3U1aHpiX3JmcnR0OHBObFZvRzljSi1CSWQ4ZmxHRF8tR2h5bFVETm5jcWJoV0pWY1gxLXdJZm1wazFtRmJYa1Rua3lYN2stOWtocXJrX09NbzJCQ3E5LWhFa2xi0gHKAUFVX3lxTFBLWVhFVm9WMVdTblpNRjVYSzI1T244dnQwaTlpMTZ1LTFmcmhYZkZFQzB6bDZZT3lfSTFJVXd6aVpfNFl2dzdqdzBNS2RhSkdGcTh1Tktpd1VIb1RPSHAzampxWDZqWXZhZktDWGFVQjZfbDZ4aUk4dk51Y1BmdG5pZXlUQXEzMkhNX2l6eGIzNTV0QjNXdjNWS0F4cE5WZDNEeHpjcUxMODBOc1hub3VRZG9tdFJJWHJNTUluLWpacGF4VU1uZGF0dnc?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T08:59:12Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_accidentes-viales-dejaron-muertos-y-lesionados-e"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Niña de diez años muere en Cancún tras desvanecerse por presunta detonación pirotécnica",
+  "p": "Cancún",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQnhrQlJtSG4zRkNRSmU3UGpfSkk3WjVnQUFnRDlMbi05TWlMY0tSOEJ6WDZDcEJRYWo0R1hnNVNBd195YWY3bkRuWkRzNmxoZmNqTV9JSTVVTTNjSjFaNUVoa0JTV0pscDVMVk5tWW85RFJjTmFTLWRUSkEwSENKbFdJTWlBQXhhd2FwOWVTZy1KSmUzaUNiUVVPeDRyaHB3UXRYY1dDLVoybGZ0bUFieUZPZEhNdXZtbHJFbmkyWTNDdw?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T08:59:12Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_cancun-6"
+ },
+ {
+  "d": "2027-01-01",
+  "h": "",
+  "ts": "2027-01-01T12:00:00-05:00",
+  "t": "Automóvil pierde el control y sale del Arco Vial en Quintana Roo; el conductor huye a pie",
+  "p": "",
+  "estado": "Quintana Roo",
+  "tipo": "vial",
+  "src": [
+   {
+    "n": "La Revista Peninsular",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0tHc2JUQ0VFbVVJVTlSZFJraFBmLU03NWh4ODJVeW1hajg3RmhpTDNnZ0dGbTk4NE0wNnpZZkdfNk9rUHVUTE90dXdqNm12MFVWeVQtdFc5TFhrVUh2M0tEZHpGazVha1ZFclFrcmN0VDdJUklFTllLZGR5aFdQZ21raUN2NVlMa0lwQkZHRmx5blJJZ1JrM3FEVXBMMXFPM0d5QlBLdy1zamliYUd4cGR3SjdFX3VYdjZHMk9DMFMwdw?oc=5"
+   }
+  ],
+  "creado": "2027-01-02T08:59:12Z",
+  "metodo": "reglas",
+  "id": "2027-01-01_automovil-pierde-el-control-y-sale-del-arco-vial"
  },
  {
   "d": "2026-12-31",
